@@ -1,0 +1,25 @@
+# One YAML per bill (IPC / running bill / milestone invoice).
+# Item quantities are CUMULATIVE to date, in a CSV with the same name (IPC-03.csv).
+number: IPC-03
+title: 3rd Running Bill - Provisional Payment No-01
+type: measured                 # measured (qty x rate) | milestone (% of contract)
+measurement_date: 2025-08-22
+submitted_date:
+certified_date:
+status: Submitted              # Draft | Submitted | Certified | Paid | Part Paid
+mb_reference: MB No. 6977
+
+# Figures exactly as printed on the bill's payment certificate.
+stated:
+  gross_to_date: 227936218
+  previous: 123932728
+  this_bill: 104003490
+  deductions:
+    retention: 5200175
+    income_tax: 2964099
+  net_payable: 95839216
+
+notes:
+  - "Contract summary shows previous work done Rs 118,556,642, but the payment certificate deducts Rs 123,932,728 (already paid, MB 6977 p.28)."
+  - "Cover letter asks for Rs 103,801,255 gross / Rs 95,652,856 net; the payment certificate says Rs 104,003,490 / Rs 95,839,216."
+  - "B3/NSI-6 and B3/NSI-7 carry negative quantities this bill (corrections to IPC-02)."

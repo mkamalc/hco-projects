@@ -1,0 +1,45 @@
+# One file per project. Dates are YYYY-MM-DD here; the wiki shows them as DD-MM-YYYY.
+id: NHA-N75-IMDC
+name: Beautification of 17-Mile Roundabout, Bharakahu Bypass U-Turn, Kashmir Chowk & IMDC (N-75)
+short_name: NHA N-75 IMDC Beautification
+status: In Progress            # Tender | Awarded | In Progress | Defect Liability | Closed
+division: Projects & Development
+erpnext_project: TODO          # exact Project name in ERPNext
+client: National Highway Authority
+client_office: Deputy Director (Maint) Murree
+contractor: M/s NLC Engineers  # party named on the contract
+our_role: TODO                 # Main Contractor | JV Partner | Subcontractor
+location: KM 00+000 ~ 55+700, IMDC, N-75
+
+contract:
+  number: SM-AJK-25-75-04
+  tender_number:
+  agreement_date:
+  commencement_date: 2025-07-29
+  completion_date: 2025-09-29
+  # Applied on top of the BOQ total, in order. Use for premiums, rebates or tax.
+  adjustments:
+    - name: Premium above BOQ rates
+      percent: 9.2
+  contract_value: 388795612     # as stated on the contract / IPC; the build checks it
+  boq_basis: Revised BOQ (as in IPC-03)
+
+terms:
+  retention_percent: 5
+  income_tax_percent: 3
+  performance_guarantee: TODO
+  defect_liability:
+  liquidated_damages:
+
+# Money actually received against this contract (from bank / ERPNext Payment Entry).
+payments_received: []
+#  - date: 2025-09-15
+#    bill: IPC-03
+#    amount: 0
+#    reference: cheque / PE no.
+
+documents:
+  - 3rd Running Bill (IPC-03, Provisional Payment No-01), MB No. 6977
+
+notes:
+  - IPC-01 and IPC-02 are not entered yet; previous work done is taken from the IPC-03 header.

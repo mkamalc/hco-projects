@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "nha-n75-imdc-beautification",
+    "id": "NHA-N75-IMDC",
+    "name": "NHA N-75 IMDC Beautification",
+    "client": "National Highway Authority",
+    "status": "In Progress",
+    "our_role": "TODO",
+    "erpnext_project": "TODO",
+    "contract_value": 388795612,
+    "boq_total": 356039938,
+    "billed_to_date": 227936218,
+    "pending_to_bill": 160859394,
+    "retention_held": 5200175,
+    "income_tax_deducted": 2964099,
+    "net_certified": 95839216,
+    "received": 0,
+    "outstanding": 95839216,
+    "bills": [
+      "IPC-03"
+    ],
+    "items": 56,
+    "errors": [],
+    "warnings": [
+      "Bills before IPC-03 are not entered; retention, tax and net certified cover entered bills only"
+    ]
+  },
+  {
+    "slug": "pcbdda-cbd-route-47-maintenance",
+    "id": "PCBDDA-R47-2026",
+    "name": "CBD Route 47 Maintenance",
+    "client": "Punjab Central Business District Development Authority",
+    "status": "Awarded",
+    "our_role": "Main Contractor",
+    "erpnext_project": "TODO",
+    "contract_value": 47832600,
+    "boq_total": 47832600,
+    "billed_to_date": 0,
+    "pending_to_bill": 47832600,
+    "retention_held": 0,
+    "income_tax_deducted": 0,
+    "net_certified": 0,
+    "received": 0,
+    "outstanding": 0,
+    "bills": [],
+    "items": 7,
+    "errors": [],
+    "warnings": []
+  },
+  {
+    "slug": "pef-head-office-landscape",
+    "id": "PEF-HO-2026",
+    "name": "PEF Head Office Landscape",
+    "client": "Punjab Education Foundation",
+    "status": "Awarded",
+    "our_role": "JV Partner",
+    "erpnext_project": "TODO",
+    "contract_value": 14097819,
+    "boq_total": 13426494,
+    "billed_to_date": 0,
+    "pending_to_bill": 14097819,
+    "retention_held": 0,
+    "income_tax_deducted": 0,
+    "net_certified": 0,
+    "received": 0,
+    "outstanding": 0,
+    "bills": [],
+    "items": 30,
+    "errors": [],
+    "warnings": []
+  }
+]

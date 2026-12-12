@@ -1,0 +1,31 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+1a,1 - Development of Central Atrium,1a,Supply and installation of 20 mm Astroturf over mosaic finish,Sft,945.88,556,525909,
+1b,1 - Development of Central Atrium,1b,Concrete slates (2 in) and circular strip of round cobbles around planters and rocks,P.Job,1,22500,22500,
+1c-i,1 - Development of Central Atrium,1c-i,"Artificial plants, small, 2.5-3 ft, top-filled with cobbles",Nos,20,10505,210100,
+1c-ii,1 - Development of Central Atrium,1c-ii,"Artificial plants, medium, 3-5 ft",Nos,20,21630,432600,
+1c-iii,1 - Development of Central Atrium,1c-iii,"Artificial plants, large, over 5 ft",Nos,2,27150,54300,
+1c-iv,1 - Development of Central Atrium,1c-iv,"Artificial plants, large, over 7 ft",Nos,2,15400,30800,Rate lower than the 5 ft size - check
+1d-i,1 - Development of Central Atrium,1d-i,"Rectangular concrete planter, grey finish - Planter-A (1'-11 1/4"" x 1'-3"")",Nos,2,22250,44500,
+1d-ii,1 - Development of Central Atrium,1d-ii,"Rectangular concrete planter - Planter-B (5'-7 1/2"" x 1'-3"")",Nos,6,24750,148500,
+1d-iii,1 - Development of Central Atrium,1d-iii,"Rectangular concrete planter - Planter-C (5'-7 1/2"" x 1'-9"")",Nos,2,27500,55000,
+1d-iv,1 - Development of Central Atrium,1d-iv,"Rectangular concrete planter - Planter-D (6' x 1'-3"")",Nos,2,32850,65700,
+1d-v,1 - Development of Central Atrium,1d-v,"Rectangular concrete planter - Planter-E (9'-3"" x 1'-9"")",Nos,2,64630,129260,
+1e-i,1 - Development of Central Atrium,1e-i,"Precast concrete bench with wooden top (5' x 1'-6"")",Nos,4,45000,180000,
+1e-ii,1 - Development of Central Atrium,1e-ii,"Precast concrete bench with wooden top (4' x 1'-6"")",Nos,2,40000,80000,
+1f,1 - Development of Central Atrium,1f,LED strip light around planters A-E,Rft,679.7,219.76,149371,
+2-1,2 - Civil and Hardscape Work,1,"Planter construction incl. excavation, foundation, brick masonry, waterproofing, stone cladding, topping",Job,1,100500,100500,Breakdown 1.2-1.6 in contract p.4
+2-2,2 - Civil and Hardscape Work,2,"Feature wall on side of building (brick, waterproofing, stone cladding, topping)",Nos,28,163750,4585000,Breakdown 2.1-2.4 in contract p.4
+2-3,2 - Civil and Hardscape Work,3,"Feature wall on front of building (brick, stone cladding China Verona, marble topping, breeze block jali)",Nos,3,770000,2310000,Breakdown 3.1-3.5 in contract p.4
+3-1,3 - Horticulture and Landscape Items,1,"Trees (Cassia fistula, Terminalia, Bauhinia, Ficus, Jacaranda etc.) incl. pit, sweet soil, FYM, 3 months maintenance",No,10,5750,57500,
+3-2,3 - Horticulture and Landscape Items,2,"Palms (Foxtail, Bismarckia, Copernicia, Washingtonia, Pony Tail) incl. 3 months maintenance",No,10,24778,247780,
+3-3,3 - Horticulture and Landscape Items,3,"Ornamental plants - Ficus grill, Ficus topiary",No,10,24778,247780,
+3-4,3 - Horticulture and Landscape Items,4,"Ornamental plants - Ficus semi cone, 2/3 step panda, spiral",No,8,24778,198224,
+3-5,3 - Horticulture and Landscape Items,5,"Ornamental plants - Furcraea, Ficus panda ball, Ficus lollipop",No,20,10736,214720,
+3-6,3 - Horticulture and Landscape Items,6,"Shrubs (Tecoma, Lagerstroemia, Hamelia, Duranta, Ixora, Bougainvillea etc.)",No,2250,496,1116000,
+3-7,3 - Horticulture and Landscape Items,7,Dhaka grass incl. transport and 3 months maintenance,Sqft,2500,30,75000,
+3-8,3 - Horticulture and Landscape Items,8,"Indoor plants in 18"" pot",Nos,100,5782,578200,
+3-9,3 - Horticulture and Landscape Items,9,River silt / Bhal,cuft,3500,83,290500,
+4-1,4 - Procurement of Planters,1,"Fibreglass planter 24"", embossed with PEF logo",Nos,50,11700,585000,
+4-2,4 - Procurement of Planters,2,"Fibreglass planter 20"" with PEF logo",Nos,50,8280,414000,VERIFY - contract shows 414000 in the rate column; rate derived from total / qty
+4-3,4 - Procurement of Planters,3,"Precast concrete planter (3' x 1' x 1.5')",Nos,25,3830,95750,VERIFY - contract shows 95750 in the rate column; rate derived from total / qty
+4-4,4 - Procurement of Planters,4,"Precast concrete planter (3' x 3' x 1.5')",Nos,28,6500,182000,VERIFY - contract shows 182000 in the rate column; rate derived from total / qty

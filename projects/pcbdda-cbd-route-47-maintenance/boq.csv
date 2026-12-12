@@ -1,0 +1,8 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+A-1,A - Monthly Rate for Services,1,"Horticulture & plantation maintenance work at CBD Route 47 as per scope, incl. machinery and manpower",Month,24,1798000,43152000,Incl. PST
+B-1,B - Plantation Rates,1,"Large tree, 18"" grow bag, 3-7 ft (Cassia fistula, Terminalia, Bauhinia, Ficus etc.)",Each,0,0,0,TODO - qty and rate blank in signed copy
+B-2,B - Plantation Rates,2,"Large tree, 24"" grow bag, 5-10 ft",Each,0,0,0,TODO - qty and rate blank in signed copy
+B-3,B - Plantation Rates,3,"Shrubs in 12"" pot (Tecoma, Lagerstroemia, Hamelia, Duranta, Ixora, Bougainvillea etc.)",Each,0,0,0,TODO - qty and rate blank in signed copy
+B-4,B - Plantation Rates,4,"Planter-bench unit 4' x 4' x 3'-4"", RCC with MS frame and WPC seating",Each,0,0,0,TODO - qty and rate blank in signed copy
+B-5,B - Plantation Rates,5,Dibbing of fine Dhaka grass,Sft,0,0,0,TODO - qty and rate blank in signed copy
+B-PS,B - Plantation Rates,PS,Plantation rates - total (contract price less services; item split not in signed copy),LS,1,4680600,4680600,Remove once B-1 to B-5 are filled in

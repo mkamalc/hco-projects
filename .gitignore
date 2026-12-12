@@ -1,0 +1,3 @@
+# Source PDFs often carry CNIC copies and signatures: keep them in Drive / ERPNext, not here.
+*.pdf
+__pycache__/

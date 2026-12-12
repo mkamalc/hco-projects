@@ -1,0 +1,314 @@
+#!/usr/bin/env python3
+"""Build the project database: validate every project, work out billed / pending,
+and write wiki pages (markdown) plus a JSON roll-up.
+
+    python3 tools/build.py            # validate + write wiki/ and wiki/_data/
+    python3 tools/build.py --check    # validate only; exit 1 on errors
+
+Layout read from projects/<slug>/:
+    project.yaml        contract header, terms, payments received
+    boq.csv             ref,section,item_no,description,unit,qty,rate,amount,notes
+    bills/<NO>.yaml     one per bill (stated figures from the payment certificate)
+    bills/<NO>.csv      ref,qty_to_date   (cumulative, measured bills only)
+"""
+import csv
+import json
+import sys
+from datetime import date
+from pathlib import Path
+
+import yaml
+
+ROOT = Path(__file__).resolve().parent.parent
+PROJECTS = ROOT / "projects"
+WIKI = ROOT / "wiki"
+
+
+# ---------- helpers ----------
+
+def num(v):
+    if v in (None, ""):
+        return None
+    return float(str(v).replace(",", ""))
+
+
+def rs(v, dp=0):
+    if v is None:
+        return "-"
+    s = f"{abs(v):,.{dp}f}"
+    return f"({s})" if v < 0 else s
+
+
+def pct(a, b):
+    return f"{100 * a / b:.1f}%" if a is not None and b else "-"
+
+
+def fmt_date(d):
+    if not d:
+        return "-"
+    if isinstance(d, date):
+        return d.strftime("%d-%m-%Y")
+    return str(d)
+
+
+def close(a, b, tol_pct=0.01, tol_abs=1.0):
+    """Within Rs 1 or 0.01%, to absorb rounding on printed bills."""
+    return abs(a - b) <= max(tol_abs, abs(b) * tol_pct / 100)
+
+
+def md_cell(s):
+    return str(s if s is not None else "").replace("|", "/").replace("\n", " ")
+
+
+# ---------- loading ----------
+
+class Project:
+    def __init__(self, folder: Path):
+        self.folder = folder
+        self.slug = folder.name
+        self.errors, self.warnings = [], []
+        self.meta = yaml.safe_load((folder / "project.yaml").read_text()) or {}
+        self.items = self._load_boq()
+        self.bills = self._load_bills()
+        self._compute()
+
+    def err(self, m):
+        self.errors.append(m)
+
+    def warn(self, m):
+        self.warnings.append(m)
+
+    def _load_boq(self):
+        path = self.folder / "boq.csv"
+        items = {}
+        if not path.exists():
+            self.err("boq.csv missing")
+            return items
+        for i, r in enumerate(csv.DictReader(path.open(encoding="utf-8-sig")), start=2):
+            ref = (r.get("ref") or "").strip()
+            if not ref:
+                self.err(f"boq.csv line {i}: empty ref")
+                continue
+            if ref in items:
+                self.err(f"boq.csv line {i}: duplicate ref {ref}")
+            qty, rate, amount = num(r.get("qty")) or 0, num(r.get("rate")) or 0, num(r.get("amount"))
+            if amount is None:
+                amount = qty * rate
+            elif not close(qty * rate, amount):
+                self.warn(f"BOQ {ref}: qty x rate = {rs(qty * rate)} but amount = {rs(amount)}")
+            items[ref] = dict(r, ref=ref, qty=qty, rate=rate, amount=amount,
+                              qty_billed=0.0, amount_billed=0.0)
+        return items
+
+    def _load_bills(self):
+        bills = []
+        bdir = self.folder / "bills"
+        for y in sorted(bdir.glob("*.yaml")) if bdir.exists() else []:
+            b = yaml.safe_load(y.read_text()) or {}
+            b.setdefault("number", y.stem)
+            b["qty"] = {}
+            c = y.with_suffix(".csv")
+            if c.exists():
+                for r in csv.DictReader(c.open(encoding="utf-8-sig")):
+                    ref = r["ref"].strip()
+                    if ref not in self.items:
+                        self.err(f"{y.stem}: item {ref} is not in the BOQ")
+                        continue
+                    b["qty"][ref] = num(r["qty_to_date"]) or 0
+            bills.append(b)
+        return bills
+
+    # ---------- money ----------
+
+    def _compute(self):
+        c = self.meta.get("contract") or {}
+        self.boq_total = sum(i["amount"] for i in self.items.values())
+        self.factor = 1.0
+        for a in c.get("adjustments") or []:
+            self.factor *= 1 + (num(a.get("percent")) or 0) / 100
+        self.value_computed = self.boq_total * self.factor
+        stated = num(c.get("contract_value"))
+        if stated is not None and not close(self.value_computed, stated, tol_abs=2):
+            self.warn(f"Contract value stated {rs(stated)} but BOQ x adjustments = {rs(self.value_computed)}")
+        self.contract_value = stated if stated is not None else self.value_computed
+
+        self.billed = 0.0
+        self.retention = self.tax = self.net_certified = 0.0
+        prev_qty = {}
+        for b in self.bills:
+            s = b.get("stated") or {}
+            d = s.get("deductions") or {}
+            if b.get("type", "measured") == "measured" and b["qty"]:
+                computed = sum(q * self.items[r]["rate"] for r, q in b["qty"].items()) * self.factor
+                b["computed_gross_to_date"] = computed
+                sg = num(s.get("gross_to_date"))
+                if sg is not None and not close(computed, sg, tol_abs=5):
+                    self.warn(f"{b['number']}: item quantities give {rs(computed)}, bill states {rs(sg)}")
+                for r, q in b["qty"].items():
+                    if q > self.items[r]["qty"] + 1e-9:
+                        self.warn(f"{b['number']}: {r} billed {q:g} {self.items[r]['unit']} exceeds BOQ qty {self.items[r]['qty']:g}")
+                b["this_qty"] = {r: q - prev_qty.get(r, 0) for r, q in b["qty"].items()}
+                prev_qty = b["qty"]
+            gross = num(s.get("gross_to_date"))
+            if gross is None:
+                gross = b.get("computed_gross_to_date", 0.0)
+            b["gross_to_date"] = gross
+            if gross < self.billed:
+                self.warn(f"{b['number']}: gross to date is lower than the previous bill")
+            self.billed = gross
+            self.retention += num(d.get("retention")) or 0
+            self.tax += num(d.get("income_tax")) or 0
+            self.net_certified += num(s.get("net_payable")) or 0
+
+        # item progress comes from the latest measured bill
+        last = next((b for b in reversed(self.bills) if b["qty"]), None)
+        if last:
+            for r, q in last["qty"].items():
+                self.items[r]["qty_billed"] = q
+                self.items[r]["amount_billed"] = q * self.items[r]["rate"]
+
+        self.pending = self.contract_value - self.billed
+        self.received = sum(num(p.get("amount")) or 0 for p in self.meta.get("payments_received") or [])
+        self.outstanding = self.net_certified - self.received
+
+        nums = [b["number"] for b in self.bills]
+        if nums and not nums[0].endswith("01"):
+            self.warn(f"Bills before {nums[0]} are not entered; retention, tax and net certified cover entered bills only")
+
+    def summary(self):
+        m = self.meta
+        return {
+            "slug": self.slug, "id": m.get("id"), "name": m.get("short_name") or m.get("name"),
+            "client": m.get("client"), "status": m.get("status"), "our_role": m.get("our_role"),
+            "erpnext_project": m.get("erpnext_project"),
+            "contract_value": round(self.contract_value), "boq_total": round(self.boq_total),
+            "billed_to_date": round(self.billed), "pending_to_bill": round(self.pending),
+            "retention_held": round(self.retention), "income_tax_deducted": round(self.tax),
+            "net_certified": round(self.net_certified), "received": round(self.received),
+            "outstanding": round(self.outstanding),
+            "bills": [b["number"] for b in self.bills], "items": len(self.items),
+            "errors": self.errors, "warnings": self.warnings,
+        }
+
+
+# ---------- wiki ----------
+
+def project_page(p: Project):
+    m, c, t = p.meta, p.meta.get("contract") or {}, p.meta.get("terms") or {}
+    L = [f"# {m.get('name')}", ""]
+    L += ["| | |", "|---|---|"]
+    for k, v in [("Project ID", m.get("id")), ("Status", m.get("status")), ("Client", m.get("client")),
+                 ("Client office", m.get("client_office")), ("Contractor", m.get("contractor")),
+                 ("Our role", m.get("our_role")), ("Division", m.get("division")),
+                 ("ERPNext project", m.get("erpnext_project")), ("Location", m.get("location")),
+                 ("Contract no.", c.get("number")), ("Tender no.", c.get("tender_number")),
+                 ("Agreement date", fmt_date(c.get("agreement_date"))),
+                 ("Commencement", fmt_date(c.get("commencement_date"))),
+                 ("Completion", fmt_date(c.get("completion_date")))]:
+        if v not in (None, "", "-"):
+            L.append(f"| {k} | {md_cell(v)} |")
+
+    L += ["", "## Money (PKR)", "", "| | Amount | % of contract |", "|---|---:|---:|",
+          f"| BOQ total | {rs(p.boq_total)} | |"]
+    for a in c.get("adjustments") or []:
+        L.append(f"| + {md_cell(a.get('name'))} @ {a.get('percent')}% | | |")
+    L += [f"| **Contract value** | **{rs(p.contract_value)}** | 100% |",
+          f"| Billed to date (gross) | {rs(p.billed)} | {pct(p.billed, p.contract_value)} |",
+          f"| **Pending to bill** | **{rs(p.pending)}** | {pct(p.pending, p.contract_value)} |",
+          f"| Retention held | {rs(p.retention)} | |",
+          f"| Income tax deducted | {rs(p.tax)} | |",
+          f"| Net certified | {rs(p.net_certified)} | |",
+          f"| Received | {rs(p.received)} | |",
+          f"| Outstanding (net certified - received) | {rs(p.outstanding)} | |"]
+
+    L += ["", "## Bills", ""]
+    if p.bills:
+        L += ["| Bill | Title | Measured | Status | Gross to date | This bill | Retention | Tax | Net payable |",
+              "|---|---|---|---|---:|---:|---:|---:|---:|"]
+        for b in p.bills:
+            s = b.get("stated") or {}
+            d = s.get("deductions") or {}
+            L.append(f"| {b['number']} | {md_cell(b.get('title'))} | {fmt_date(b.get('measurement_date'))} | "
+                     f"{b.get('status', '')} | {rs(b['gross_to_date'])} | {rs(num(s.get('this_bill')))} | "
+                     f"{rs(num(d.get('retention')))} | {rs(num(d.get('income_tax')))} | {rs(num(s.get('net_payable')))} |")
+    else:
+        L.append("No bills yet.")
+
+    L += ["", "## Items", "",
+          "Billed quantities are cumulative from the latest measured bill. Amounts are at BOQ rates, before adjustments.", ""]
+    sections = {}
+    for it in p.items.values():
+        sections.setdefault(it.get("section") or "Items", []).append(it)
+    for sec, items in sections.items():
+        tot = sum(i["amount"] for i in items)
+        done = sum(i["amount_billed"] for i in items)
+        L += [f"### {sec}", "", f"Section total {rs(tot)} · billed {rs(done)} ({pct(done, tot)}) · pending {rs(tot - done)}", "",
+              "| Item | Description | Unit | BOQ qty | Rate | Amount | Billed qty | Billed amount | Pending qty | Done |",
+              "|---|---|---|---:|---:|---:|---:|---:|---:|---:|"]
+        for i in items:
+            L.append(f"| {i['item_no'] or i['ref']} | {md_cell(i['description'])} | {i['unit']} | {i['qty']:,.2f} | "
+                     f"{rs(i['rate'], 2)} | {rs(i['amount'])} | {i['qty_billed']:,.2f} | {rs(i['amount_billed'])} | "
+                     f"{i['qty'] - i['qty_billed']:,.2f} | {pct(i['qty_billed'], i['qty'])} |")
+        L.append("")
+
+    t_rows = [(k.replace("_", " ").capitalize(), v) for k, v in t.items() if v not in (None, "") and not isinstance(v, list)]
+    if t_rows or t.get("payment_milestones"):
+        L += ["## Terms", "", "| | |", "|---|---|"] + [f"| {k} | {md_cell(v)} |" for k, v in t_rows]
+        if t.get("payment_milestones"):
+            L += ["", "| Payment milestone | % |", "|---|---:|"]
+            L += [f"| {md_cell(x['milestone'])} | {x['percent']}% |" for x in t["payment_milestones"]]
+        L.append("")
+
+    flags = (m.get("notes") or []) + [n for b in p.bills for n in (b.get("notes") or [])] + p.warnings
+    if flags:
+        L += ["## Notes and checks", ""] + [f"- {md_cell(n)}" for n in flags] + [""]
+    if m.get("documents"):
+        L += ["## Source documents", ""] + [f"- {md_cell(d)}" for d in m["documents"]] + [""]
+    L.append(f"_Generated from `projects/{p.slug}/` on {date.today().strftime('%d-%m-%Y')}. Edit the data files, not this page._")
+    return "\n".join(L) + "\n"
+
+
+def index_page(projects):
+    L = ["# Projects", "", "All amounts in PKR.", "",
+         "| Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |",
+         "|---|---|---|---:|---:|---:|---:|---:|---:|"]
+    tot = dict(cv=0, b=0, p=0, r=0, o=0)
+    for p in projects:
+        m = p.meta
+        L.append(f"| [{md_cell(m.get('short_name') or m.get('name'))}](projects/{p.slug}) | {md_cell(m.get('client'))} | "
+                 f"{m.get('status', '')} | {rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | "
+                 f"{rs(p.pending)} | {rs(p.retention)} | {rs(p.outstanding)} |")
+        tot["cv"] += p.contract_value; tot["b"] += p.billed; tot["p"] += p.pending
+        tot["r"] += p.retention; tot["o"] += p.outstanding
+    L.append(f"| **Total** | | | **{rs(tot['cv'])}** | **{rs(tot['b'])}** | {pct(tot['b'], tot['cv'])} | "
+             f"**{rs(tot['p'])}** | **{rs(tot['r'])}** | **{rs(tot['o'])}** |")
+    L += ["", f"_Generated on {date.today().strftime('%d-%m-%Y')}._"]
+    return "\n".join(L) + "\n"
+
+
+def main():
+    check_only = "--check" in sys.argv
+    projects = [Project(d) for d in sorted(PROJECTS.iterdir())
+                if d.is_dir() and not d.name.startswith(("_", ".")) and (d / "project.yaml").exists()]
+    bad = False
+    for p in projects:
+        print(f"{p.slug}: contract {rs(p.contract_value)}, billed {rs(p.billed)}, pending {rs(p.pending)}")
+        for e in p.errors:
+            print(f"  ERROR   {e}"); bad = True
+        for w in p.warnings:
+            print(f"  warning {w}")
+    if check_only:
+        sys.exit(1 if bad else 0)
+
+    (WIKI / "projects").mkdir(parents=True, exist_ok=True)
+    (WIKI / "_data").mkdir(parents=True, exist_ok=True)
+    (WIKI / "index.md").write_text(index_page(projects))
+    for p in projects:
+        (WIKI / "projects" / f"{p.slug}.md").write_text(project_page(p))
+    (WIKI / "_data" / "portfolio.json").write_text(json.dumps([p.summary() for p in projects], indent=2) + "\n")
+    print(f"Wrote {len(projects)} project pages to {WIKI.relative_to(ROOT)}/")
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == "__main__":
+    main()

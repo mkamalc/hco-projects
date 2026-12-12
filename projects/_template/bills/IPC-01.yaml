@@ -1,0 +1,18 @@
+number: IPC-01
+title: 1st Running Bill
+type: measured                 # measured | milestone
+measurement_date:
+submitted_date:
+certified_date:
+status: Draft                  # Draft | Submitted | Certified | Paid | Part Paid
+mb_reference:
+# milestone_percent: 15        # for type: milestone only
+stated:                        # copy from the bill's payment certificate
+  gross_to_date:
+  previous:
+  this_bill:
+  deductions:
+    retention:
+    income_tax:
+  net_payable:
+notes: []

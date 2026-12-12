@@ -1,0 +1,45 @@
+id: PEF-HO-2026
+name: Interior & Exterior Landscape, Planters and Horticulture Work at PEF Head Office Building
+short_name: PEF Head Office Landscape
+status: Awarded                # Tender | Awarded | In Progress | Defect Liability | Closed
+division: Projects & Development
+erpnext_project: TODO
+client: Punjab Education Foundation
+client_office: Admin Directorate, PEF Head Office, Lahore
+contractor: M/s Nazir Contracting Pvt Ltd & Horti Group (JV)
+our_role: JV Partner           # Nazir Contracting is the lead partner
+location: PEF Head Office, Lahore
+
+contract:
+  number:
+  tender_number: PEF/PROC/ADMIN/2025-26/29
+  agreement_date: 2026-06-16
+  commencement_date:
+  completion_date:             # 14 days design + 60 days build after design approval (74 days from work order)
+  adjustments:
+    - name: PST
+      percent: 5
+  contract_value: 14097819
+  boq_basis: Price schedule in contract (pp. 3-6)
+
+terms:
+  retention_percent: 10        # released after 3-month defect liability period
+  income_tax_percent:
+  performance_guarantee: 10% of contract value, valid 12 months from delivery
+  defect_liability: 3 months
+  liquidated_damages: 0.5% per day of delayed work order value, max 10% of contract price
+  repeat_order: Quantities may be increased up to 15%
+  payment_milestones:
+    - {milestone: Design approval (final drawings and BOQ), percent: 15}
+    - {milestone: Structure completion (masonry for planters and walls), percent: 40}
+    - {milestone: Finishing and planting, percent: 35}
+    - {milestone: Retention release after defect liability period, percent: 10}
+
+payments_received: []
+
+documents:
+  - Contract agreement dated 16-06-2026 (12 pages, e-stamp PB-LHR-4F0D924658EB0799)
+
+notes:
+  - "Contract head-wise summary (p.6) labels 1,276,750 as Horticulture and 3,025,704 as Planters; the detail tables show the reverse. BOQ here follows the detail tables."
+  - "Planter supply items 2-4 show the line total in the rate column; rates here are total / qty. Confirm with the client."

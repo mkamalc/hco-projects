@@ -1,0 +1,35 @@
+# Copy this folder to projects/<short-kebab-name>/ and fill in.
+id:                            # short unique code, e.g. CLIENT-SITE-YEAR
+name:
+short_name:
+status: Tender                 # Tender | Awarded | In Progress | Defect Liability | Closed
+division:                      # Projects & Development | Maintenance & Rental | designscape | ...
+erpnext_project:               # exact Project name in ERPNext
+client:
+client_office:
+contractor:                    # party named on the contract
+our_role:                      # Main Contractor | JV Partner | Subcontractor
+location:
+
+contract:
+  number:
+  tender_number:
+  agreement_date:              # YYYY-MM-DD
+  commencement_date:
+  completion_date:
+  adjustments: []              # e.g. [{name: PST, percent: 5}] or [{name: Rebate, percent: -2}]
+  contract_value:              # as stated on the contract; the build checks it against the BOQ
+  boq_basis:
+
+terms:
+  retention_percent:
+  income_tax_percent:
+  performance_guarantee:
+  defect_liability:
+  liquidated_damages:
+
+payments_received: []
+#  - {date: YYYY-MM-DD, bill: IPC-01, amount: 0, reference: ""}
+
+documents: []
+notes: []

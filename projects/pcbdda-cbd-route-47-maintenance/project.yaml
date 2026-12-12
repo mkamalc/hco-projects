@@ -1,0 +1,39 @@
+id: PCBDDA-R47-2026
+name: Horticulture & Plantation Maintenance Work at CBD Route 47
+short_name: CBD Route 47 Maintenance
+status: Awarded                # Tender | Awarded | In Progress | Defect Liability | Closed
+division: Maintenance & Rental
+erpnext_project: TODO
+client: Punjab Central Business District Development Authority   # use the ERPNext Customer name
+client_office: Director Procurement, PCBDDA, CBD Complex, Ex Walton Airport, Lahore
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: CBD Route 47 (Phases I-III), Lahore
+
+contract:
+  number:
+  tender_number:
+  agreement_date: 2026-08-11
+  commencement_date:           # later of the effective date or Project Plan approval
+  completion_date: 2028-08-10  # 2 years from signing
+  adjustments: []              # all prices inclusive of taxes
+  contract_value: 47832600
+  boq_basis: Schedule D Price Schedule
+
+terms:
+  retention_percent:
+  income_tax_percent:
+  performance_guarantee: 5% of awarded amount, bank guarantee, within 15 days of LoA
+  defect_liability:
+  liquidated_damages: "% of unperformed services per week (GCC 32; % not stated in SCC)"
+  billing: Monthly invoice after acceptance; paid within 45 days
+  project_plan: Due within 10 days of effective date
+
+payments_received: []
+
+documents:
+  - Contract dated 11-08-2026 (22 pages, e-stamp PB-LHR-B6EB10AE830A19A1)
+
+notes:
+  - "Schedule D section B (plantation rates) and section C (cumulative amount) are blank in the signed copy. Plantation total 4,680,600 is the contract price less services 43,152,000."
+  - "Monthly bills: enter each invoice as a bill with A-1 qty_to_date = months billed so far."
