@@ -63,7 +63,7 @@ python3 tools/push_wiki.py            # dry run
 python3 tools/push_wiki.py --apply    # needs FRAPPE_URL, FRAPPE_API_KEY, FRAPPE_API_SECRET
 ```
 
-Pages go to the `Wiki Page` doctype under route `projects/…`, created unpublished.
+Pages live in the `Wiki Document` doctype under the Reports space: group `reports/projects`, with `portfolio-summary` and one page per project. Re-running updates them in place; new ones are created unpublished.
 
 ## Conventions
 

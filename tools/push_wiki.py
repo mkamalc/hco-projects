@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Push the generated wiki/ pages to the Frappe Wiki on the ERP (Wiki Page doctype).
+"""Push the generated wiki/ pages to the ERP's Frappe Wiki (Wiki Document doctype).
 
 Dry run by default: prints what it would create or update.
 
@@ -7,9 +7,13 @@ Dry run by default: prints what it would create or update.
     FRAPPE_URL=https://hortigroup.pk FRAPPE_API_KEY=... FRAPPE_API_SECRET=... \
         python3 tools/push_wiki.py --apply
 
-Routes:  wiki/index.md             -> <prefix>
-         wiki/projects/<slug>.md   -> <prefix>/<slug>
-Pages are created unpublished; publish and add them to a Wiki Space sidebar in the ERP.
+Layout on the wiki (Reports space):
+    reports/projects                      group "Projects"
+    reports/projects/portfolio-summary    wiki/index.md
+    reports/projects/<slug>               wiki/projects/<slug>.md
+
+Existing pages (matched by route) are updated in place and keep their published
+state; new pages are created unpublished. Publishing is done by a person in the ERP.
 """
 import json
 import os
@@ -19,7 +23,8 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PREFIX = os.environ.get("WIKI_ROUTE_PREFIX", "projects")
+DOCTYPE = "Wiki Document"
+GROUP_ROUTE = os.environ.get("WIKI_GROUP_ROUTE", "reports/projects")
 
 
 def api(method, path, body=None):
@@ -31,29 +36,40 @@ def api(method, path, body=None):
         return json.load(r)
 
 
+def find(route):
+    q = urllib.parse.urlencode({"filters": json.dumps([["route", "=", route]]), "fields": json.dumps(["name"])})
+    rows = api("GET", f"/api/resource/{urllib.parse.quote(DOCTYPE)}?{q}")["data"]
+    return rows[0]["name"] if rows else None
+
+
 def pages():
-    yield PREFIX, "Projects", (ROOT / "wiki/index.md").read_text()
-    for f in sorted((ROOT / "wiki/projects").glob("*.md")):
+    yield "portfolio-summary", "Portfolio Summary", (ROOT / "wiki/index.md").read_text(), 0
+    for i, f in enumerate(sorted((ROOT / "wiki/projects").glob("*.md")), start=1):
         text = f.read_text()
         title = text.splitlines()[0].lstrip("# ").strip()
-        yield f"{PREFIX}/{f.stem}", title, text
+        yield f.stem, title, text, i
 
 
 def main():
     apply = "--apply" in sys.argv
-    for route, title, content in pages():
+    base = f"/api/resource/{urllib.parse.quote(DOCTYPE)}"
+    group = find(GROUP_ROUTE) if apply else None
+    if apply and not group:
+        sys.exit(f"Group {GROUP_ROUTE} not found on the wiki; create it first.")
+    for slug, title, content, order in pages():
+        route = f"{GROUP_ROUTE}/{slug}"
         if not apply:
             print(f"[dry run] {route}  ({title}, {len(content)} chars)")
             continue
-        q = urllib.parse.urlencode({"filters": json.dumps([["route", "=", route]]), "fields": json.dumps(["name"])})
-        found = api("GET", f"/api/resource/Wiki Page?{q}".replace(" ", "%20"))["data"]
-        doc = {"title": title, "route": route, "content": content}
-        if found:
-            api("PUT", f"/api/resource/Wiki%20Page/{found[0]['name']}", doc)
+        name = find(route)
+        if name:
+            api("PUT", f"{base}/{name}", {"content": content})
             print(f"updated {route}")
         else:
-            api("POST", "/api/resource/Wiki%20Page", dict(doc, published=0))
-            print(f"created {route}")
+            api("POST", base, {"title": title, "slug": slug, "route": route, "content": content,
+                               "parent_wiki_document": group, "is_group": 0, "is_published": 0,
+                               "sort_order": order})
+            print(f"created {route} (unpublished)")
     if not apply:
         print("Nothing sent. Add --apply (with FRAPPE_URL / FRAPPE_API_KEY / FRAPPE_API_SECRET set) to push.")
 

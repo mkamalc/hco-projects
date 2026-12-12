@@ -275,7 +275,7 @@ def index_page(projects):
     tot = dict(cv=0, b=0, p=0, r=0, o=0)
     for p in projects:
         m = p.meta
-        L.append(f"| [{md_cell(m.get('short_name') or m.get('name'))}](projects/{p.slug}) | {md_cell(m.get('client'))} | "
+        L.append(f"| [{md_cell(m.get('short_name') or m.get('name'))}]({p.slug}) | {md_cell(m.get('client'))} | "
                  f"{m.get('status', '')} | {rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | "
                  f"{rs(p.pending)} | {rs(p.retention)} | {rs(p.outstanding)} |")
         tot["cv"] += p.contract_value; tot["b"] += p.billed; tot["p"] += p.pending
