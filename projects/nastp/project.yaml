@@ -1,22 +1,32 @@
 id: NASTP
-name: NASTP
+name: NASTP Phase-3 (Delta), PAF Base Lahore - Landscape and Horticulture
 short_name: NASTP
-status: TODO
-data_pending: "Emad to provide the bill."   # shown with the red marker until data is entered
+status: In Progress
 division: Projects & Development
 erpnext_project: TODO
-client: TODO
+client: MIDJAC
+end_client: National Aerospace Science and Technology Park (NASTP)
 contractor: M/s Horti Group
-our_role: Main Contractor
-location: TODO
+our_role: Subcontractor
+location: NASTP Phase-3, PAF Base, Lahore
 
 contract:
   number:
   agreement_date:
   adjustments: []
   contract_value:
+  boq_basis: "Items and quantities billed in IPC-01 (no contract, BOQ or acceptance letter on file)"
 
-terms: {}
+terms:
+  retention: "10% (per the MIDJAC IPC format; nil deducted on IPC-01)"
 payments_received: []
-documents: []
-notes: []
+
+documents:
+  - "IPC-01 (resubmission), 28-11-2026: Soil and Malba workbook with summary, five abstracts and rate analysis of additional items"
+
+notes:
+  - "Contract value is not known: no contract number, contract value or acceptance letter is filled in on the IPC cover sheet. The value shown is the IPC-01 total; update it when the contract or BOQ is received."
+  - "The IPC cover sheet (MIDJAC format) is blank: work done, retention @ 10%, income tax and payable amount are not filled in."
+  - "Summary sheet date reads 12-01-2026; this is probably 01-12-2026 (file is dated 28-11-2026, rate analysis 27-11-2026)."
+  - "Rate differences between areas: Medium Palm 24in is 9,100 (NASTP area) vs 9,180 (outside area); Korean grass sod is 30/sft supply and installation (NASTP area) vs 32/sft supply only (outside area). Confirm the agreed rates."
+  - "Additional items (4,443,955) are priced from Horti Group's own rate analysis (material + transport + labour + 35% overhead) and need client approval."

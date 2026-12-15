@@ -25,7 +25,7 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ 🔴 Kundi Home](kamran-kundi/kk-home) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ I-12 Markaz](kamran-kundi/kk-i12-markaz) | M/s Kamran Kundi | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 752,000 |
 | [└ PWD - Assan Markaz](kamran-kundi/kk-pwd-assan-markaz) | M/s Kamran Kundi | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 4,648,510 |
-| [🔴 NASTP](nastp) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [NASTP](nastp) | MIDJAC | In Progress | 18,470,772 | 18,470,772 | 100.0% | 0 | 0 | 18,470,772 |
 | [Naval HQ Islamabad](naval-hq-islamabad) | Naval Headquarters | TODO | 18,465,000 | 18,465,000 | 100.0% | 0 | 0 | 3,165,000 |
 | [NHA Lahore - N-5 Ring Road to Thokar](nha-lahore-n5-ring-road) | National Highway Authority | In Progress | 49,618,532 | 23,784,342 | 47.9% | 25,834,190 | 0 | 9,714,160 |
 | [NHA N-75 IMDC Beautification](nha-n75-imdc-beautification) | National Highway Authority | In Progress | 388,795,612 | 227,936,218 | 58.6% | 160,859,394 | 5,200,175 | 95,839,216 |
@@ -45,6 +45,6 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [🔴 Supreme Court of Pakistan](supreme-court-of-pakistan) | Supreme Court of Pakistan | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **697,537,998** | **370,579,586** | 53.1% | **326,958,412** | **7,178,003** | **137,609,331** |
+| **Total** | | | **716,008,770** | **389,050,358** | 54.3% | **326,958,412** | **7,178,003** | **156,080,103** |
 
 _Generated on 15-12-2026._

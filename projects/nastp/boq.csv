@@ -1,1 +1,44 @@
 ref,section,item_no,description,unit,qty,rate,amount,notes
+S-1,Soil Work,1,Supply and Installation of River Silt (Bhal),Cu ft,73371,70,5135970,
+S-2,Soil Work,2,"Gypsum, Fertelizer and Termite Proofing",Sqft,17128,16,274048,
+S-3,Soil Work,3,Removal of Debris From Site including loading,Trolley,40,8100,324000,
+H-1,Horticulture - NASTP Area,1,"Large Palm 36"" Pot Size (12' to 15') - Copernasia, Wasingtonia, Canaranthas",Nos,19,19950,379050,
+H-2,Horticulture - NASTP Area,2,"Medium Palm 24"" Pot Size (8' to 12') - Phonix Palm, Queen Palm, Foxtail Palm",Nos,75,9100,682500,
+H-3,Horticulture - NASTP Area,3,"Small Palm 18"" Pot Size (3') - Phonix Palm, Bayt Palm, Cane Palm",Nos,126,1620,204120,
+H-4,Horticulture - NASTP Area,4,"Large Tree 24"" Pot Size (12' to 15') - Sterculia, Ficus Amastal, Termenalia, Cassia Nadosa, Tabubia, Gul e Mehr, Fiddle Wood, Weeping Willow",Nos,0,4860,0,
+H-5,Horticulture - NASTP Area,5,"Medium Tree 18"" (6' to 8') - Polyantia Longiflora, Melaluca",Nos,27,1620,43740,
+H-6,Horticulture - NASTP Area,6,"Ficus Ball 24"" Pot Size",Nos,134,3780,506520,
+H-7,Horticulture - NASTP Area,7,"Ornamental Plants 18"" Pot Size (6' to 8') - Farcaria, Drecenea",Nos,12,2700,32400,
+H-8,Horticulture - NASTP Area,8,"Ground Covers 10"" Pot Size - Iresena, Alternanthera, Ruellia, Chyroptum",Nos,19405,65,1261325,
+H-9,Horticulture - NASTP Area,9,"Shrubs 14"" Pot Size - Euphorbia, Jastropha, Murrya, Melaluca, Thai Jasmine, Duranta, Acalypha, Koranda, Ixora, Silver",Nos,1516,325,492700,
+H-10,Horticulture - NASTP Area,10,Imported Bonsai,Nos,2,540000,1080000,
+H-11,Horticulture - NASTP Area,11,Supply and Installation of Korean Grass Sod and transportation to site,Sqft,13506,30,405180,
+H-12,Horticulture - NASTP Area,12,Softscape Development Charges,Sqft,21875,16,350000,
+O-1,Horticulture - Outside Area,1,"Medium Palm 24"" Pot Size (8' to 12') - Phonix Palm, Queen Palm, Foxtail Palm",Nos,10,9180,91800,
+O-2,Horticulture - Outside Area,2,"Small Palm 18"" Pot Size (3') - Phonix Palm, Bayt Palm, Cane Palm",Nos,24,1620,38880,
+O-3,Horticulture - Outside Area,3,"Large Tree 24"" Pot Size (12' to 15') - Sterculia, Ficus Amastal, Termenalia, Cassia Nadosa, Tabubia, Gul e Mehr, Fiddle Wood, Weeping Willow",Nos,0,4860,0,
+O-4,Horticulture - Outside Area,4,"Medium Tree 18"" (6' to 8') - Polyantia Longiflora, Melaluca",Nos,18,1620,29160,
+O-5,Horticulture - Outside Area,5,"Ornamental Plants 18"" Pot Size (6' to 8') - Farcaria, Drecenea, Ficus Ball",Nos,66,2700,178200,
+O-6,Horticulture - Outside Area,6,"Ground Covers 10"" Pot Size - Iresena, Alternanthera, Ruellia, Chyroptum",Nos,430,65,27950,
+O-7,Horticulture - Outside Area,7,"Shrubs 14"" Pot Size - Euphorbia, Jastropha, Murrya, Melaluca, Thai Jasmine, Duranta, Acalypha, Koranda, Ixora, Silver",Nos,982,325,319150,
+O-8,Horticulture - Outside Area,8,Supply of Korean Grass Sod and transportation to site,Sqft,3072,32,98304,
+O-9,Horticulture - Outside Area,9,Softscape Development Charges,Sqft,15625,16,250000,
+O-N1,Horticulture - Outside Area,N1,"Large Palm 36"" Pot Size (12' to 15') - Copernasia, Wasingtonia, Canaranthas",Nos,6,19950,119700,"Item from the NASTP Area list, billed in the outside area"
+C-1,Civil and Fountain Work,1,"Construction of Sitting Wall including Brickwork, Cladding and Top Slab",Rft,120,2700,324000,
+C-5,Civil and Fountain Work,5,"Step Stone (2"" Thickness)",Sqft,184,1620,298080,
+C-6,Civil and Fountain Work,6,"Construction of Fountain RCC Structure including Tile Work, Mechanical Work Pump + Light as per design",L/S,1,810000,810000,
+C-8,Civil and Fountain Work,8,Large Pebble Stones as per design,Nos,40,325,13000,
+C-10,Civil and Fountain Work,10,"Supply and Installation of Medium Pre Cast Planter (36"") - Including Soil",Nos,28,9180,257040,
+A-1,Additional Items,1,"Ficus Topiary 36"" Pot Size",Nos,2,25000,50000,Additional item; rate from the rate analysis (27-11-2026)
+A-2,Additional Items,2,"Ficus Grill 24"" Pot Size",Nos,32,20000,640000,Additional item; rate from the rate analysis (27-11-2026)
+A-3,Additional Items,3,"Large Palm 36"" Pot Size (12' to 15') - Foxtail Palm",Nos,29,19950,578550,Additional item; rate from the rate analysis (27-11-2026)
+A-4,Additional Items,4,"Medium Palm 24"" Pot Size (8' to 12') - Zamia Palm, Golden Palm",Nos,31,9100,282100,Additional item; rate from the rate analysis (27-11-2026)
+A-5,Additional Items,5,"Panda Two Step 24"" Pot Size",Nos,5,3780,18900,Additional item; rate from the rate analysis (27-11-2026)
+A-6,Additional Items,6,"Ornamental Plants 18"" Pot Size (6' to 8') - Euonymus, Ficus Starlight, Cone Grill, Tecoma, Kaneir",Nos,152,2700,410400,Additional item; rate from the rate analysis (27-11-2026)
+A-7,Additional Items,7,"Small Palm 18"" Pot Size (3') - Foxtail Palm",Nos,9,1620,14580,Additional item; rate from the rate analysis (27-11-2026)
+A-8,Additional Items,8,"Medium Tree 18"" (6' to 8') - Dracaena Draco, Golden Ficus, Murrya, China Doll",Nos,230,1620,372600,Additional item; rate from the rate analysis (27-11-2026)
+A-9,Additional Items,9,"Shrubs 18"" Pot Size - Jhari",Nos,70,1620,113400,Additional item; rate from the rate analysis (27-11-2026)
+A-10,Additional Items,10,"Shrubs 14"" Pot Size - Ficus Button, Chandni Miniature, Golden Ficus, Asparagus Grass, Dracaena Marginata, Ribbon Grass, Black Ficus, Iris, Croton, Black Grass, Bombay Creeper, Schefflera",Nos,2769,325,899925,Additional item; rate from the rate analysis (27-11-2026)
+A-11,Additional Items,11,"Construction of Planters including Brickwork, Cladding and Top Slab",Nos,9,70000,630000,Additional item; rate from the rate analysis (27-11-2026)
+A-12,Additional Items,12,Supply and Installation of Lights,Nos,15,4400,66000,Additional item; rate from the rate analysis (27-11-2026)
+A-13,Additional Items,13,Supply and Installation of White Pebbles Bag,Nos,105,3500,367500,Additional item; rate from the rate analysis (27-11-2026)
