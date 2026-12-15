@@ -1,0 +1,12 @@
+number: HG/I/090226/008A
+title: "Invoice - PWD, Assan Markaz (statement value)"
+type: measured
+submitted_date: 2026-02-09
+status: Submitted
+stated:
+  gross_to_date: 4648510
+  this_bill: 4648510
+  deductions: {}
+  net_payable: 4648510
+notes:
+  - "Invoice as issued: 4,649,110."

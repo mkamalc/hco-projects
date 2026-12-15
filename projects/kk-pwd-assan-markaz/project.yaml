@@ -1,0 +1,29 @@
+id: KK-PWD
+name: PWD (Assan Markaz), Islamabad - Landscape
+short_name: PWD - Assan Markaz
+programme: M/s Kamran Kundi
+programme_slug: kamran-kundi
+division: Projects & Development
+erpnext_project: TODO
+client: M/s Kamran Kundi
+contractor: M/s Horti Group
+our_role: Main Contractor
+status: Completed
+location: Assan Markaz, Islamabad (PWD)
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value: 
+  boq_basis: "Billed items (no contract or work order on file)"
+
+terms: {}
+payments_received: []   # account-level receipts are in projects/_programmes/kamran-kundi.yaml
+
+documents:
+  - Invoice HG/I/090226/008A dated 09-02-2026
+  - Kundi Sb account statement
+
+notes:
+  - "Invoice HG/I/090226/008A (09-02-2026) was for 4,649,110 with grass 18,862 sft; the account statement has 18,842 sft (4,648,510). Rs 600 difference."

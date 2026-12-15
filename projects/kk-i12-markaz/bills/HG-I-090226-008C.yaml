@@ -1,0 +1,12 @@
+number: HG/I/090226/008C
+title: "Invoice - I-12 Markaz (statement value)"
+type: measured
+submitted_date: 2026-02-09
+status: Submitted
+stated:
+  gross_to_date: 752000
+  this_bill: 752000
+  deductions: {}
+  net_payable: 752000
+notes:
+  - "Invoice as issued: 680,000 (without labour)."

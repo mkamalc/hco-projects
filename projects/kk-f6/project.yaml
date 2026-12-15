@@ -1,0 +1,27 @@
+id: KK-F6
+name: F-6, Islamabad
+short_name: F-6
+programme: M/s Kamran Kundi
+programme_slug: kamran-kundi
+division: Projects & Development
+erpnext_project: TODO
+client: M/s Kamran Kundi
+contractor: M/s Horti Group
+our_role: Main Contractor
+status: TODO
+location: TODO
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value: 0
+  boq_basis: "Quotation"
+
+terms: {}
+payments_received: []   # account-level receipts are in projects/_programmes/kamran-kundi.yaml
+
+documents: []
+
+notes:
+  - "Details not yet received: add the quotation / work order, BOQ and bills when available."

@@ -5,6 +5,15 @@ All amounts in PKR.
 | Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |
 |---|---|---|---:|---:|---:|---:|---:|---:|
 | [AGDC Plantation](agdc-plantation) | TODO | In Progress | 2,470,000 | 2,143,500 | 86.8% | 326,500 | 0 | 0 |
+| **[M/s Kamran Kundi](kamran-kundi/overview)** (8 projects) | M/s Kamran Kundi | | **36,085,810** | **32,965,810** | 91.4% | **3,120,000** | **0** | **9,465,810** |
+| [└ E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ F-9 Park - Gandhara Centre](kamran-kundi/kk-f9-park-gandhara) | M/s Kamran Kundi | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 10,918,800 |
+| [└ Faizabad Interchange](kamran-kundi/kk-faizabad-interchange) | M/s Kamran Kundi | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 16,646,500 |
+| [└ Kundi Home](kamran-kundi/kk-home) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ I-12 Markaz](kamran-kundi/kk-i12-markaz) | M/s Kamran Kundi | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 752,000 |
+| [└ NSIT Gate & Centre Median](kamran-kundi/kk-nsit-gate-median) | M/s Kamran Kundi | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 |
+| [└ PWD - Assan Markaz](kamran-kundi/kk-pwd-assan-markaz) | M/s Kamran Kundi | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 4,648,510 |
 | [Naval HQ Islamabad](naval-hq-islamabad) | Naval Headquarters | TODO | 18,465,000 | 18,465,000 | 100.0% | 0 | 0 | 3,165,000 |
 | [NHA N-75 IMDC Beautification](nha-n75-imdc-beautification) | National Highway Authority | In Progress | 388,795,612 | 227,936,218 | 58.6% | 160,859,394 | 5,200,175 | 95,839,216 |
 | [CBD Route 47 Maintenance](pcbdda-cbd-route-47-maintenance) | Punjab Central Business District Development Authority | Awarded | 47,832,600 | 0 | 0.0% | 47,832,600 | 0 | 0 |
@@ -15,6 +24,6 @@ All amounts in PKR.
 | [└ CB-I Plantation (Petty 55)](ruda-cb1/ruda-cb1-plantation) | National Logistics Cell (NLC) | In Progress | 15,834,672 | 13,175,054 | 83.2% | 2,659,618 | 578,668 | 3,550,426 |
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **536,127,547** | **294,827,959** | 55.0% | **241,299,588** | **6,339,679** | **115,644,772** |
+| **Total** | | | **572,213,357** | **327,793,769** | 57.3% | **244,419,588** | **6,339,679** | **125,110,582** |
 
 _Generated on 15-12-2026._

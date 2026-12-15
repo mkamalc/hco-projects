@@ -1,0 +1,12 @@
+number: HG/I/090226/008D
+title: "Running bill - Faizabad Interchange (statement value)"
+type: measured
+submitted_date: 2026-02-09
+status: Submitted
+stated:
+  gross_to_date: 16646500
+  this_bill: 16646500
+  deductions: {}
+  net_payable: 16646500
+notes:
+  - "Invoice as issued: 18,000,350."

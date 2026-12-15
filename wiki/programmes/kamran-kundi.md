@@ -1,0 +1,65 @@
+# M/s Kamran Kundi
+
+8 projects. Client: M/s Kamran Kundi.
+
+All amounts in PKR.
+
+| Project | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| [E-12](kk-e12) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [F-6](kk-f6) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [F-9 Park - Gandhara Centre](kk-f9-park-gandhara) | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 0 | 10,918,800 | 0 | 10,918,800 |
+| [Faizabad Interchange](kk-faizabad-interchange) | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 0 | 16,646,500 | 0 | 16,646,500 |
+| [Kundi Home](kk-home) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [I-12 Markaz](kk-i12-markaz) | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 0 | 752,000 | 0 | 752,000 |
+| [NSIT Gate & Centre Median](kk-nsit-gate-median) | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 | 0 | 0 | 0 |
+| [PWD - Assan Markaz](kk-pwd-assan-markaz) | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 0 | 4,648,510 | 0 | 4,648,510 |
+| **Total** | | **36,085,810** | **32,965,810** | 91.4% | **3,120,000** | **0** | **0** | **32,965,810** | **0** | **32,965,810** |
+| Payments received for the whole account, not split by project | | | | | | | | | 23,500,000 | (23,500,000) |
+| **Total after account payments** | | | | | | | | | **23,500,000** | **9,465,810** |
+
+| Payment | Date | Amount | Reference |
+|---|---|---:|---|
+| Account (Faizabad, I-12, F-9, PWD) | - | 23,500,000 | Total received per Kundi Sb account statement; not split by project |
+
+## Account notes
+
+- Account statement: billed 32,965,810 (Faizabad 16,646,500; I-12 Markaz 752,000; F-9 Park Gandhara 10,918,800; Assan Markaz / PWD 4,648,510), received 23,500,000, pending 9,465,810.
+- Split the 23,500,000 by project when the receipts are known; then move each payment to that project's project.yaml.
+
+## Open points by project
+
+**E-12**
+
+- Details not yet received: add the quotation / work order, BOQ and bills when available.
+
+**F-6**
+
+- Details not yet received: add the quotation / work order, BOQ and bills when available.
+
+**F-9 Park - Gandhara Centre**
+
+- Running bill: the full scope / contract value is not known, so contract value = billed to date.
+
+**Faizabad Interchange**
+
+- Running bill HG/I/090226/008D (09-02-2026) was for 18,000,350; the account statement carries 16,646,500. The difference (1,353,850) is landscape labour 200,000 sft @ 5 instead of 208,425 @ 10, and grass 200,000 sft instead of 208,425. The BOQ here follows the statement; confirm which was agreed.
+- Running bill: the full scope / contract value is not known, so contract value = billed to date.
+
+**Kundi Home**
+
+- Details not yet received: add the quotation / work order, BOQ and bills when available.
+
+**I-12 Markaz**
+
+- Invoice HG/I/090226/008C (09-02-2026) was for 680,000; the account statement adds labour 40 x 1,800 = 72,000 (752,000). Issue a supplementary invoice for the labour if it is to be claimed.
+
+**NSIT Gate & Centre Median**
+
+- Quotation 161126-008 dated 16-11-2026 is addressed to Maaksons. Filed under Kamran Kundi as instructed; confirm Maaksons is the Kundi entity and whether the quotation was accepted.
+
+**PWD - Assan Markaz**
+
+- Invoice HG/I/090226/008A (09-02-2026) was for 4,649,110 with grass 18,862 sft; the account statement has 18,842 sft (4,648,510). Rs 600 difference.
+
+_Generated on 15-12-2026. Each project has its own page with items and bills._

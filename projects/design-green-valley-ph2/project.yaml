@@ -1,0 +1,34 @@
+id: DS-GREEN-VALLEY-2
+name: Green Valley Phase Two - Landscape Design
+short_name: Green Valley Phase Two
+wiki_section: design
+status: Proposal
+division: designscape
+erpnext_project: TODO
+client: Green Valley Phase Two
+client_office:
+contractor: M/s Horti Group (designscape)
+our_role: Landscape Architect
+location: TODO
+
+contract:
+  number: HG/DES/160926/008
+  agreement_date:              # proposal dated 16-09-2026; not yet accepted
+  adjustments: []
+  contract_value: 650000       # design fee, excluding government taxes
+  boq_basis: Fee proposal HG/DES/160926/008 dated 16-09-2026
+
+terms:
+  taxes: Fee excludes all government taxes; payments in advance before each stage
+  payment_milestones:
+    - {milestone: Advance, percent: 50}
+    - {milestone: On concept approval, percent: 25}
+    - {milestone: On completion, percent: 25}
+
+payments_received: []
+
+documents:
+  - Design fee proposal HG/DES/160926/008 dated 16-09-2026
+
+notes:
+  - "Proposal stage. Scope per area: concept / landscape master plan, then working drawings and specifications."

@@ -1,0 +1,35 @@
+id: DS-VERANDA
+name: Veranda Executive, Islamabad - Landscape Design
+short_name: Veranda Executive
+wiki_section: design
+status: Proposal               # Proposal | Awarded | In Progress | Closed
+division: designscape
+erpnext_project: TODO
+client: Veranda Executive
+client_office: Director, Veranda Executive, Islamabad
+contractor: M/s Horti Group (designscape)
+our_role: Landscape Architect
+location: Islamabad
+
+contract:
+  number: HG/DES/011026/008
+  agreement_date:              # proposal dated 01-10-2026; not yet accepted
+  adjustments: []
+  contract_value: 1250000      # design fee, excluding government taxes
+  boq_basis: Fee proposal HG/DES/011026/008 dated 01-10-2026
+
+terms:
+  taxes: Fee excludes all government taxes
+  site_visits: Site / supervision visits charged per visit at a mutually agreed fee
+  payment_milestones:
+    - {milestone: "Stage I - Mobilisation (on contract approval)", percent: 30}
+    - {milestone: "Stage I - Final conceptual landscape master plan incl. 3D visualisation (10 days)", percent: 40}
+    - {milestone: "Stage II - Working drawings (10 days)", percent: 30}
+
+payments_received: []
+
+documents:
+  - Design fee proposal HG/DES/011026/008 dated 01-10-2026 (4 pages)
+
+notes:
+  - "Proposal stage. Update status and add the signed acceptance when received."

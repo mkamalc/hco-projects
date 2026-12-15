@@ -1,0 +1,29 @@
+id: KK-I12
+name: I-12 Markaz, Islamabad - Landscape
+short_name: I-12 Markaz
+programme: M/s Kamran Kundi
+programme_slug: kamran-kundi
+division: Projects & Development
+erpnext_project: TODO
+client: M/s Kamran Kundi
+contractor: M/s Horti Group
+our_role: Main Contractor
+status: Completed
+location: I-12 Markaz, Islamabad
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value: 
+  boq_basis: "Billed items (no contract or work order on file)"
+
+terms: {}
+payments_received: []   # account-level receipts are in projects/_programmes/kamran-kundi.yaml
+
+documents:
+  - Invoice HG/I/090226/008C dated 09-02-2026
+  - Kundi Sb account statement
+
+notes:
+  - "Invoice HG/I/090226/008C (09-02-2026) was for 680,000; the account statement adds labour 40 x 1,800 = 72,000 (752,000). Issue a supplementary invoice for the labour if it is to be claimed."

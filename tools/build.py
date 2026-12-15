@@ -296,6 +296,8 @@ def project_page(p: Project):
     sections = {}
     for it in p.items.values():
         sections.setdefault(it.get("section") or "Items", []).append(it)
+    if not p.items:
+        L += ["_No items entered yet - details to follow._", ""]
     for sec, items in sections.items():
         tot = sum(i["amount"] for i in items)
         done = sum(i["amount_billed"] for i in items)
@@ -340,14 +342,24 @@ def page_link(p):
     return f"{ps}/{p.slug}" if ps else p.slug
 
 
+def programme_meta(pslug):
+    """Optional projects/_programmes/<slug>.yaml: payments received for the whole programme, notes."""
+    f = PROJECTS / "_programmes" / f"{pslug}.yaml"
+    m = yaml.safe_load(f.read_text()) if pslug and f.exists() else {}
+    m = m or {}
+    m["unallocated"] = sum(num(x.get("amount")) or 0 for x in m.get("payments_received") or [])
+    return m
+
+
 def programme_page(name, ps):
     """Overview page for several agreements on one site; links are relative to the programme group."""
     g = lambda f: sum(f(p) for p in ps)
+    pm = programme_meta(ps[0].meta.get("programme_slug"))
     L = [f"# {name}", "",
-         f"{len(ps)} agreements. Client: {md_cell(ps[0].meta.get('client'))}."
+         f"{len(ps)} {pm.get('label', 'agreements')}. Client: {md_cell(ps[0].meta.get('client'))}."
          + (f" End client: {md_cell(ps[0].meta.get('end_client'))}." if ps[0].meta.get("end_client") else ""),
          "", "All amounts in PKR.", "",
-         "| Agreement | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |",
+         f"| {'Project' if pm.get('label') == 'projects' else 'Agreement'} | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |",
          "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for p in ps:
         m = p.meta
@@ -358,13 +370,23 @@ def programme_page(name, ps):
     L.append(f"| **Total** | | **{rs(cv)}** | **{rs(bl)}** | {pct(bl, cv)} | **{rs(g(lambda p: p.pending))}** | "
              f"**{rs(g(lambda p: p.withheld))}** | **{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.net_certified))}** | "
              f"**{rs(g(lambda p: p.received))}** | **{rs(g(lambda p: p.outstanding))}** |")
-    L += ["", "## Open points by agreement", ""]
+    if pm["unallocated"]:
+        L.append(f"| Payments received for the whole account, not split by project | | | | | | | | | "
+                 f"{rs(pm['unallocated'])} | ({rs(pm['unallocated'])}) |")
+        L.append(f"| **Total after account payments** | | | | | | | | | **{rs(g(lambda p: p.received) + pm['unallocated'])}** | "
+                 f"**{rs(g(lambda p: p.outstanding) - pm['unallocated'])}** |")
+        L += ["", "| Payment | Date | Amount | Reference |", "|---|---|---:|---|"]
+        for x in pm.get("payments_received") or []:
+            L.append(f"| {md_cell(x.get('bill') or '')} | {fmt_date(x.get('date'))} | {rs(num(x.get('amount')))} | {md_cell(x.get('reference') or '')} |")
+    if pm.get("notes"):
+        L += ["", "## Account notes", ""] + [f"- {md_cell(n)}" for n in pm["notes"]]
+    L += ["", f"## Open points by {'project' if pm.get('label') == 'projects' else 'agreement'}", ""]
     for p in ps:
         notes = p.meta.get("notes") or []
         if notes:
             L += [f"**{md_cell(p.meta.get('short_name') or p.meta.get('name'))}**", ""]
             L += [f"- {md_cell(n)}" for n in notes] + [""]
-    L.append(f"_Generated on {date.today().strftime('%d-%m-%Y')}. Each agreement has its own page with items and bills._")
+    L.append(f"_Generated on {date.today().strftime('%d-%m-%Y')}. Each {'project' if pm.get('label') == 'projects' else 'agreement'} has its own page with items and bills._")
     return "\n".join(L) + "\n"
 
 
@@ -413,10 +435,12 @@ def index_page(projects, title="Projects"):
             g = lambda f: sum(f(p) for p in ps)
             cv, bl = g(lambda p: p.contract_value), g(lambda p: p.billed)
             pslug = ps[0].meta.get("programme_slug")
+            unalloc = programme_meta(pslug)["unallocated"]
+            tot["o"] -= unalloc
             title = f"[{md_cell(key)}]({pslug}/overview)" if pslug else md_cell(key)
-            L.append(f"| **{title}** ({len(ps)} agreements) | {md_cell(ps[0].meta.get('client'))} | | "
+            L.append(f"| **{title}** ({len(ps)} {programme_meta(pslug).get('label', 'agreements')}) | {md_cell(ps[0].meta.get('client'))} | | "
                      f"**{rs(cv)}** | **{rs(bl)}** | {pct(bl, cv)} | **{rs(g(lambda p: p.pending))}** | "
-                     f"**{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.outstanding))}** |")
+                     f"**{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.outstanding) - unalloc)}** |")
         else:
             ps = [p for p in groups.get("", []) if p.slug == key]
         for p in ps:

@@ -1,0 +1,30 @@
+id: KK-FAIZABAD
+name: Faizabad Interchange, Islamabad - Landscape (running bill)
+short_name: Faizabad Interchange
+programme: M/s Kamran Kundi
+programme_slug: kamran-kundi
+division: Projects & Development
+erpnext_project: TODO
+client: M/s Kamran Kundi
+contractor: M/s Horti Group
+our_role: Main Contractor
+status: In Progress
+location: Faizabad Interchange, Islamabad
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value: 
+  boq_basis: "Billed items (no contract or work order on file)"
+
+terms: {}
+payments_received: []   # account-level receipts are in projects/_programmes/kamran-kundi.yaml
+
+documents:
+  - Running bill HG/I/090226/008D dated 09-02-2026
+  - Kundi Sb account statement
+
+notes:
+  - "Running bill HG/I/090226/008D (09-02-2026) was for 18,000,350; the account statement carries 16,646,500. The difference (1,353,850) is landscape labour 200,000 sft @ 5 instead of 208,425 @ 10, and grass 200,000 sft instead of 208,425. The BOQ here follows the statement; confirm which was agreed."
+  - "Running bill: the full scope / contract value is not known, so contract value = billed to date."

@@ -1,0 +1,5 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+1,Design fee by area,1,Gate area,LS,1,150000,150000,
+2,Design fee by area,2,Centre median,LS,1,100000,100000,
+3,Design fee by area,3,Parks,LS,1,200000,200000,
+4,Design fee by area,4,Canal side,LS,1,200000,200000,

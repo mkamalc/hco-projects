@@ -1,0 +1,8 @@
+# Account-level data for a programme (several projects for one client).
+name: M/s Kamran Kundi
+label: projects
+payments_received:
+  - {date: , bill: "Account (Faizabad, I-12, F-9, PWD)", amount: 23500000, reference: "Total received per Kundi Sb account statement; not split by project"}
+notes:
+  - "Account statement: billed 32,965,810 (Faizabad 16,646,500; I-12 Markaz 752,000; F-9 Park Gandhara 10,918,800; Assan Markaz / PWD 4,648,510), received 23,500,000, pending 9,465,810."
+  - "Split the 23,500,000 by project when the receipts are known; then move each payment to that project's project.yaml."

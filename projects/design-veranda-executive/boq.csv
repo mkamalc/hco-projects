@@ -1,0 +1,4 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+S1-MOB,Design fee,1,Stage I - Mobilisation (30%),Stage,1,375000,375000,Due on contract approval
+S1-MP,Design fee,2,Stage I - Preliminary schematics and final conceptual landscape master plan with 3D (40%),Stage,1,500000,500000,10 days
+S2-WD,Design fee,3,"Stage II - Detail design and working drawings, specifications, BOQ and cost estimate (30%)",Stage,1,375000,375000,10 days
