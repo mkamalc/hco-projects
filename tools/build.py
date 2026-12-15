@@ -216,6 +216,7 @@ class Project:
         m = self.meta
         return {
             "slug": self.slug, "id": m.get("id"), "name": m.get("short_name") or m.get("name"),
+            "title": label(self), "no_data": no_data(self), "data_pending": m.get("data_pending"),
             "client": m.get("client"), "status": m.get("status"), "our_role": m.get("our_role"),
             "erpnext_project": m.get("erpnext_project"),
             "original_contract_value": round(self.original_value),
@@ -234,8 +235,24 @@ class Project:
 
 # ---------- wiki ----------
 
+RED = "\U0001F534"   # red circle: project with no data yet
+
+
+def no_data(p):
+    """True when nothing has been entered yet: no BOQ items and no bills."""
+    return not p.items and not p.bills
+
+
+def label(p, long=False):
+    """Display name, with the red marker when the project has no data."""
+    n = (p.meta.get("name") if long else None) or p.meta.get("short_name") or p.meta.get("name")
+    return f"{RED} {n}" if no_data(p) else n
+
+
 def project_page(p: Project):
     m, c, t = p.meta, p.meta.get("contract") or {}, p.meta.get("terms") or {}
+    if no_data(p):
+        return placeholder_page(p)
     L = [f"# {m.get('name')}", ""]
     L += ["| | |", "|---|---|"]
     for k, v in [("Project ID", m.get("id")), ("Programme", m.get("programme")), ("Status", m.get("status")), ("Client", m.get("client")),
@@ -342,6 +359,25 @@ def page_link(p):
     return f"{ps}/{p.slug}" if ps else p.slug
 
 
+def placeholder_page(p):
+    """Short page for a project with no data yet: what is known and what is still needed."""
+    m = p.meta
+    L = [f"# {label(p, long=True)}", "",
+         f"> {RED} **No data yet.** {md_cell(m.get('data_pending') or 'Details to follow.')}", "",
+         "| | |", "|---|---|"]
+    for k, v in [("Project ID", m.get("id")), ("Programme", m.get("programme")), ("Status", m.get("status")),
+                 ("Client", m.get("client")), ("Our role", m.get("our_role")), ("Division", m.get("division")),
+                 ("ERPNext project", m.get("erpnext_project")), ("Location", m.get("location"))]:
+        if v not in (None, "", "-"):
+            L.append(f"| {k} | {md_cell(v)} |")
+    if m.get("notes"):
+        L += ["", "## Notes", ""] + [f"- {md_cell(n)}" for n in m["notes"]]
+    L += ["", "To fill this page: add the contract or quotation as `boq.csv` and the bills under `bills/`, "
+          "then rebuild. The red marker clears by itself.", "",
+          f"_Generated from `projects/{p.slug}/` on {date.today().strftime('%d-%m-%Y')}. Edit the data files, not this page._"]
+    return "\n".join(L) + "\n"
+
+
 def programme_meta(pslug):
     """Optional projects/_programmes/<slug>.yaml: payments received for the whole programme, notes."""
     f = PROJECTS / "_programmes" / f"{pslug}.yaml"
@@ -358,12 +394,15 @@ def programme_page(name, ps):
     L = [f"# {name}", "",
          f"{len(ps)} {pm.get('label', 'agreements')}. Client: {md_cell(ps[0].meta.get('client'))}."
          + (f" End client: {md_cell(ps[0].meta.get('end_client'))}." if ps[0].meta.get("end_client") else ""),
-         "", "All amounts in PKR.", "",
+         "", f"All amounts in PKR. {RED} = no data entered yet.", ""]
+    if pm.get("data_pending"):
+        L += [f"> {RED} **Data needed for the whole account:** {md_cell(pm['data_pending'])}", ""]
+    L += [
          f"| {'Project' if pm.get('label') == 'projects' else 'Agreement'} | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |",
          "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for p in ps:
         m = p.meta
-        L.append(f"| [{md_cell(m.get('short_name') or m.get('name'))}]({p.slug}) | {m.get('status', '')} | "
+        L.append(f"| [{md_cell(label(p))}]({p.slug}) | {m.get('status', '')} | "
                  f"{rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | {rs(p.pending)} | "
                  f"{rs(p.withheld)} | {rs(p.retention)} | {rs(p.net_certified)} | {rs(p.received)} | {rs(p.outstanding)} |")
     cv, bl = g(lambda p: p.contract_value), g(lambda p: p.billed)
@@ -382,9 +421,10 @@ def programme_page(name, ps):
         L += ["", "## Account notes", ""] + [f"- {md_cell(n)}" for n in pm["notes"]]
     L += ["", f"## Open points by {'project' if pm.get('label') == 'projects' else 'agreement'}", ""]
     for p in ps:
-        notes = p.meta.get("notes") or []
+        notes = ([f"{RED} No data yet: " + (p.meta.get("data_pending") or "details to follow.")] if no_data(p) else []) \
+            + (p.meta.get("notes") or [])
         if notes:
-            L += [f"**{md_cell(p.meta.get('short_name') or p.meta.get('name'))}**", ""]
+            L += [f"**{md_cell(label(p))}**", ""]
             L += [f"- {md_cell(n)}" for n in notes] + [""]
     L.append(f"_Generated on {date.today().strftime('%d-%m-%Y')}. Each {'project' if pm.get('label') == 'projects' else 'agreement'} has its own page with items and bills._")
     return "\n".join(L) + "\n"
@@ -410,14 +450,14 @@ def section_of(p):
 
 
 def index_page(projects, title="Projects"):
-    L = [f"# {title}", "", "All amounts in PKR.", "",
+    L = [f"# {title}", "", f"All amounts in PKR. {RED} = no data entered yet.", "",
          "| Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |",
          "|---|---|---|---:|---:|---:|---:|---:|---:|"]
     tot = dict(cv=0, b=0, p=0, r=0, o=0)
 
     def row(p):
         m = p.meta
-        name = md_cell(m.get('short_name') or m.get('name'))
+        name = md_cell(label(p))
         if m.get("programme"):
             name = "└ " + name
         return (f"| [{name}]({page_link(p)}) | {md_cell(m.get('client'))} | "
@@ -437,7 +477,8 @@ def index_page(projects, title="Projects"):
             pslug = ps[0].meta.get("programme_slug")
             unalloc = programme_meta(pslug)["unallocated"]
             tot["o"] -= unalloc
-            title = f"[{md_cell(key)}]({pslug}/overview)" if pslug else md_cell(key)
+            gname = (f"{RED} " if all(no_data(p) for p in ps) else "") + key
+            title = f"[{md_cell(gname)}]({pslug}/overview)" if pslug else md_cell(gname)
             L.append(f"| **{title}** ({len(ps)} {programme_meta(pslug).get('label', 'agreements')}) | {md_cell(ps[0].meta.get('client'))} | | "
                      f"**{rs(cv)}** | **{rs(bl)}** | {pct(bl, cv)} | **{rs(g(lambda p: p.pending))}** | "
                      f"**{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.outstanding) - unalloc)}** |")

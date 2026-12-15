@@ -1,0 +1,25 @@
+id: HCS-NSIT-CCO
+name: NSIT - HCS - Convention Centre Office
+short_name: NSIT - Convention Centre Office
+programme: HCS - Lahore
+programme_slug: hcs-lahore
+status: TODO
+data_pending: "Bill pending; open contract (no fixed scope / value)."   # shown with the red marker until data is entered
+division: Projects & Development
+erpnext_project: TODO
+client: HCS
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: TODO
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+
+terms: {}
+payments_received: []
+documents: []
+notes:
+  - "Open contract: value builds up from bills. Placed under HCS - Lahore; move to HCS - Islamabad if NSIT is in Islamabad."

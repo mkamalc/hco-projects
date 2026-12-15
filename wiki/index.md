@@ -1,29 +1,43 @@
 # Projects
 
-All amounts in PKR.
+All amounts in PKR. 🔴 = no data entered yet.
 
 | Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |
 |---|---|---|---:|---:|---:|---:|---:|---:|
 | [AGDC Plantation](agdc-plantation) | TODO | In Progress | 2,470,000 | 2,143,500 | 86.8% | 326,500 | 0 | 0 |
-| [CBD Parking Plaza (HCS)](hcs-cbd-parking-plaza) | HCS | In Progress | 2,235,000 | 2,235,000 | 100.0% | 0 | 0 | 2,235,000 |
+| **[🔴 HCS - Islamabad](hcs-islamabad/overview)** (5 projects) | HCS | | **0** | **0** | - | **0** | **0** | **0** |
+| [└ 🔴 Kashmir Chowk](hcs-islamabad/hcs-isb-kashmir-chowk) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 Murree Expressway Extension](hcs-islamabad/hcs-isb-murree-expressway-ext) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 Serena Underpass](hcs-islamabad/hcs-isb-serena-underpass) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 Shaheen Chowk](hcs-islamabad/hcs-isb-shaheen-chowk) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 T Chowk](hcs-islamabad/hcs-isb-t-chowk) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| **[HCS - Lahore](hcs-lahore/overview)** (4 projects) | HCS | | **2,235,000** | **2,235,000** | 100.0% | **0** | **0** | **2,235,000** |
+| [└ CBD Parking Plaza](hcs-lahore/hcs-cbd-parking-plaza) | HCS | In Progress | 2,235,000 | 2,235,000 | 100.0% | 0 | 0 | 2,235,000 |
+| [└ 🔴 Green Building](hcs-lahore/hcs-green-building) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 NSIT - Convention Centre Office](hcs-lahore/hcs-nsit-convention-centre-office) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 NSIT - Public Realm](hcs-lahore/hcs-nsit-public-realm) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [🔴 Loftex / Ombre Apparel Park](loftex-ombre-apparel-park) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | **[M/s Kamran Kundi](kamran-kundi/overview)** (8 projects) | M/s Kamran Kundi | | **36,085,810** | **32,965,810** | 91.4% | **3,120,000** | **0** | **9,465,810** |
-| [└ E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
-| [└ F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ F-9 Park - Gandhara Centre](kamran-kundi/kk-f9-park-gandhara) | M/s Kamran Kundi | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 10,918,800 |
 | [└ Faizabad Interchange](kamran-kundi/kk-faizabad-interchange) | M/s Kamran Kundi | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 16,646,500 |
-| [└ Kundi Home](kamran-kundi/kk-home) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 Kundi Home](kamran-kundi/kk-home) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ I-12 Markaz](kamran-kundi/kk-i12-markaz) | M/s Kamran Kundi | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 752,000 |
 | [└ NSIT Gate & Centre Median](kamran-kundi/kk-nsit-gate-median) | M/s Kamran Kundi | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 |
 | [└ PWD - Assan Markaz](kamran-kundi/kk-pwd-assan-markaz) | M/s Kamran Kundi | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 4,648,510 |
+| [🔴 NASTP](nastp) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [Naval HQ Islamabad](naval-hq-islamabad) | Naval Headquarters | TODO | 18,465,000 | 18,465,000 | 100.0% | 0 | 0 | 3,165,000 |
 | [NHA N-75 IMDC Beautification](nha-n75-imdc-beautification) | National Highway Authority | In Progress | 388,795,612 | 227,936,218 | 58.6% | 160,859,394 | 5,200,175 | 95,839,216 |
 | [CBD Route 47 Maintenance](pcbdda-cbd-route-47-maintenance) | Punjab Central Business District Development Authority | Awarded | 47,832,600 | 0 | 0.0% | 47,832,600 | 0 | 0 |
 | [PEF Head Office Landscape](pef-head-office-landscape) | Punjab Education Foundation | Defect Liability | 14,097,819 | 12,688,037 | 90.0% | 1,409,782 | 0 | 4,934,237 |
+| [🔴 QABP](qabp) | TODO | Closing | 0 | 0 | - | 0 | 0 | 0 |
 | **[RUDA CB-I Infrastructure (Chahar Bagh Phase-I)](ruda-cb1/overview)** (4 agreements) | National Logistics Cell (NLC) | | **59,347,266** | **29,198,954** | 49.2% | **30,148,312** | **1,139,504** | **11,706,320** |
 | [└ CB-I Gardeners (Petty 75)](ruda-cb1/ruda-cb1-gardeners) | National Logistics Cell (NLC) | In Progress | 14,400,000 | 7,488,000 | 52.0% | 6,912,000 | 262,080 | 4,979,520 |
 | [└ CB-I Parks Development (Petty 57)](ruda-cb1/ruda-cb1-parks) | National Logistics Cell (NLC) | In Progress | 14,112,594 | 8,535,900 | 60.5% | 5,576,695 | 298,756 | 3,176,373 |
 | [└ CB-I Plantation (Petty 55)](ruda-cb1/ruda-cb1-plantation) | National Logistics Cell (NLC) | In Progress | 15,834,672 | 13,175,054 | 83.2% | 2,659,618 | 578,668 | 3,550,426 |
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
+| [🔴 Supreme Court of Pakistan](supreme-court-of-pakistan) | Supreme Court of Pakistan | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
 | **Total** | | | **574,448,357** | **330,028,769** | 57.5% | **244,419,588** | **6,339,679** | **127,345,582** |
 

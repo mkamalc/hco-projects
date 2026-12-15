@@ -1,6 +1,8 @@
 id: HCS-CBD-PARKING
 name: CBD Parking Plaza - Landscape (running invoice)
-short_name: CBD Parking Plaza (HCS)
+short_name: CBD Parking Plaza
+programme: HCS - Lahore
+programme_slug: hcs-lahore
 status: In Progress            # running invoice; more work to be added
 division: Projects & Development
 erpnext_project: TODO

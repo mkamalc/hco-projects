@@ -1,0 +1,23 @@
+id: DS-SAHARA-CITY
+name: Sahara City - Landscape Design
+short_name: Sahara City
+wiki_section: design
+status: TODO
+data_pending: "No proposal or contract on file yet."   # shown with the red marker until data is entered
+division: designscape
+erpnext_project: TODO
+client: TODO
+contractor: M/s Horti Group
+our_role: Landscape Architect
+location: TODO
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+
+terms: {}
+payments_received: []
+documents: []
+notes: []

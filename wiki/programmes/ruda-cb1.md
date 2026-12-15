@@ -2,7 +2,7 @@
 
 4 agreements. Client: National Logistics Cell (NLC). End client: Ravi Urban Development Authority (RUDA); consultant NESPAK.
 
-All amounts in PKR.
+All amounts in PKR. 🔴 = no data entered yet.
 
 | Agreement | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|

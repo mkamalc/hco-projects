@@ -1,0 +1,22 @@
+id: NASTP
+name: NASTP
+short_name: NASTP
+status: TODO
+data_pending: "Emad to provide the bill."   # shown with the red marker until data is entered
+division: Projects & Development
+erpnext_project: TODO
+client: TODO
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: TODO
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+
+terms: {}
+payments_received: []
+documents: []
+notes: []

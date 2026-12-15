@@ -66,7 +66,7 @@ def pages():
     for i, f in enumerate(sorted((ROOT / "wiki/projects").glob("*.md")), start=1):
         text = f.read_text()
         meta = portfolio.get(f.stem, {})
-        title = meta.get("name") or text.splitlines()[0].lstrip("# ").strip()
+        title = meta.get("title") or meta.get("name") or text.splitlines()[0].lstrip("# ").strip()
         ps = meta.get("programme_slug")
         prog = (ps, meta.get("programme")) if ps else None
         yield meta.get("wiki_section", "projects"), (f"{ps}/{f.stem}" if ps else f.stem), title, text, i, prog
@@ -106,7 +106,7 @@ def main():
             skipped.append(f"{route} (last edited by {editor})")
             continue
         if name:
-            api("PUT", f"{base}/{name}", {"content": content})
+            api("PUT", f"{base}/{name}", {"content": content, "title": title})   # title carries the red marker
             print(f"updated {route}")
         else:
             api("POST", base, {"title": title, "slug": slug, "route": route, "content": content,

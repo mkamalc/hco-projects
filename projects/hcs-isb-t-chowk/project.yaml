@@ -1,0 +1,24 @@
+id: HCS-ISB-T-CHOWK
+name: T Chowk - HCS Islamabad
+short_name: T Chowk
+programme: HCS - Islamabad
+programme_slug: hcs-islamabad
+status: TODO
+data_pending: "No data yet."   # shown with the red marker until data is entered
+division: Projects & Development
+erpnext_project: TODO
+client: HCS
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: Islamabad
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+
+terms: {}
+payments_received: []
+documents: []
+notes: []

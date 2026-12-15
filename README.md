@@ -78,6 +78,14 @@ designscape studio work goes under its own heading on the wiki (Projects space �
 Projects). Set `wiki_section: design` in the project's `project.yaml`; everything
 else is the same. Its summary is built to `wiki/design-index.md`.
 
+## Projects with no data yet (🔴)
+
+A project with no BOQ items and no bills shows a red 🔴 in its title, the summaries and
+the wiki sidebar, with the line from `data_pending:` in `project.yaml` (what is missing
+and who is getting it). Adding a `boq.csv` row or a bill clears the marker on the next
+build and push. Account-level gaps (e.g. a missing client ledger) go in
+`projects/_programmes/<slug>.yaml` as `data_pending:`.
+
 ## Staff changes on the wiki
 
 Staff can suggest edits on the wiki; an approver merges them. The pages are generated

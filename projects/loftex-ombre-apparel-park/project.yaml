@@ -1,0 +1,22 @@
+id: LOFTEX-OMBRE
+name: Loftex / Ombre Apparel Park
+short_name: Loftex / Ombre Apparel Park
+status: TODO
+data_pending: "Data pending from Emad."   # shown with the red marker until data is entered
+division: Projects & Development
+erpnext_project: TODO
+client: TODO
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: TODO
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+
+terms: {}
+payments_received: []
+documents: []
+notes: []

@@ -2,15 +2,15 @@
 
 8 projects. Client: M/s Kamran Kundi.
 
-All amounts in PKR.
+All amounts in PKR. 🔴 = no data entered yet.
 
 | Project | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [E-12](kk-e12) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
-| [F-6](kk-f6) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [🔴 E-12](kk-e12) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [🔴 F-6](kk-f6) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | [F-9 Park - Gandhara Centre](kk-f9-park-gandhara) | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 0 | 10,918,800 | 0 | 10,918,800 |
 | [Faizabad Interchange](kk-faizabad-interchange) | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 0 | 16,646,500 | 0 | 16,646,500 |
-| [Kundi Home](kk-home) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [🔴 Kundi Home](kk-home) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | [I-12 Markaz](kk-i12-markaz) | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 0 | 752,000 | 0 | 752,000 |
 | [NSIT Gate & Centre Median](kk-nsit-gate-median) | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 | 0 | 0 | 0 |
 | [PWD - Assan Markaz](kk-pwd-assan-markaz) | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 0 | 4,648,510 | 0 | 4,648,510 |
@@ -29,12 +29,14 @@ All amounts in PKR.
 
 ## Open points by project
 
-**E-12**
+**🔴 E-12**
 
+- 🔴 No data yet: details to follow.
 - Details not yet received: add the quotation / work order, BOQ and bills when available.
 
-**F-6**
+**🔴 F-6**
 
+- 🔴 No data yet: details to follow.
 - Details not yet received: add the quotation / work order, BOQ and bills when available.
 
 **F-9 Park - Gandhara Centre**
@@ -46,8 +48,9 @@ All amounts in PKR.
 - Running bill HG/I/090226/008D (09-02-2026) was for 18,000,350; the account statement carries 16,646,500. The difference (1,353,850) is landscape labour 200,000 sft @ 5 instead of 208,425 @ 10, and grass 200,000 sft instead of 208,425. The BOQ here follows the statement; confirm which was agreed.
 - Running bill: the full scope / contract value is not known, so contract value = billed to date.
 
-**Kundi Home**
+**🔴 Kundi Home**
 
+- 🔴 No data yet: details to follow.
 - Details not yet received: add the quotation / work order, BOQ and bills when available.
 
 **I-12 Markaz**

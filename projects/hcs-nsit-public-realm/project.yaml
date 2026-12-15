@@ -1,0 +1,25 @@
+id: HCS-NSIT-PR
+name: NSIT - HCS - Public Realm
+short_name: NSIT - Public Realm
+programme: HCS - Lahore
+programme_slug: hcs-lahore
+status: TODO
+data_pending: "Final bill to be added."   # shown with the red marker until data is entered
+division: Projects & Development
+erpnext_project: TODO
+client: HCS
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: TODO
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+
+terms: {}
+payments_received: []
+documents: []
+notes:
+  - "Placed under HCS - Lahore (all HCS projects other than the five Islamabad sites). Move to HCS - Islamabad if NSIT is in Islamabad."
