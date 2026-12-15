@@ -31,6 +31,34 @@
     ]
   },
   {
+    "slug": "naval-hq-islamabad",
+    "id": "NAVAL-HQ-ISB",
+    "name": "Naval HQ Islamabad",
+    "client": "Naval Headquarters",
+    "status": "TODO",
+    "our_role": "Main Contractor",
+    "erpnext_project": "TODO",
+    "original_contract_value": 18465000,
+    "contract_value": 18465000,
+    "boq_total": 18465000,
+    "programme": null,
+    "billed_to_date": 18465000,
+    "pending_to_bill": 0,
+    "withheld": 0,
+    "other_deductions": 0,
+    "retention_held": 0,
+    "income_tax_deducted": 0,
+    "net_certified": 18465000,
+    "received": 15300000,
+    "outstanding": 3165000,
+    "bills": [
+      "HG/1012/26"
+    ],
+    "items": 12,
+    "errors": [],
+    "warnings": []
+  },
+  {
     "slug": "nha-n75-imdc-beautification",
     "id": "NHA-N75-IMDC",
     "name": "NHA N-75 IMDC Beautification",

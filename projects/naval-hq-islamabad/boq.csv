@@ -1,0 +1,13 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+1,Landscape Works,1,Construction of fence with metal frame and green net,Sqft,6600,150,990000,
+2,Landscape Works,2,Excavation of soil and disposal at suitable place,Sqft,65000,25,1625000,
+3,Landscape Works,3,Supply of sweet soil,Sqft,65000,85,5525000,
+4,Landscape Works,4,Application of gypsum and manure,Sqft,65000,15,975000,
+5,Landscape Works,5,"Levelling, dressing and soft landscape development charges",Sqft,65000,20,1300000,
+6,Landscape Works,6,Supply and fixing of Korean grass,Sqft,65000,30,1950000,
+7,Landscape Works,7,Supply of plants as per design,LS,1,3500000,3500000,
+8,Landscape Works,8,Construction of anchor as per design,LS,1,450000,450000,
+9,Landscape Works,9,Construction of planter edging,LS,1,850000,850000,Unit on invoice is Rft but billed as a lump sum of 850000
+10,Landscape Works,10,Construction of gun platform incl. transportation to site,LS,1,450000,450000,
+11,Landscape Works,11,Sprinkler system,LS,1,1850000,1850000,No unit on invoice
+D-1,Discount,D-1,Discount allowed on invoice HG/1012/26,LS,1,-1000000,-1000000,

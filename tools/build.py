@@ -14,6 +14,7 @@ Layout read from projects/<slug>/:
 """
 import csv
 import json
+import re
 import sys
 from datetime import date
 from pathlib import Path
@@ -199,7 +200,8 @@ class Project:
 
         self.certified = self.billed - self.withheld
         nums = [b["number"] for b in self.bills]
-        if nums and not nums[0].endswith("01"):
+        first = re.match(r"^(?:IPC|RAR|INV)-?0*(\d+)$", nums[0]) if nums else None
+        if first and int(first.group(1)) > 1:
             self.warn(f"Bills before {nums[0]} are not entered; retention, tax and net certified cover entered bills only")
 
     def summary(self):

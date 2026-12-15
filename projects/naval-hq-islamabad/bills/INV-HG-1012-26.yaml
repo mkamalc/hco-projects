@@ -1,0 +1,15 @@
+number: HG/1012/26
+title: Invoice - full scope, after discount
+type: measured
+measurement_date:
+submitted_date: 2026-12-10
+certified_date:
+status: Part Paid
+stated:
+  gross_to_date: 18465000      # total 19,465,000 less discount 1,000,000
+  previous:
+  this_bill: 18465000
+  deductions: {}
+  net_payable: 18465000
+notes:
+  - "Invoice shows total 19,465,000, less discount 1,000,000, less payment received 15,300,000 = outstanding 3,165,000."

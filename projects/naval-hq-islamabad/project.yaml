@@ -1,0 +1,36 @@
+id: NAVAL-HQ-ISB
+name: Naval Headquarters Islamabad - Landscape Works
+short_name: Naval HQ Islamabad
+status: TODO                   # full scope invoiced 10-12-2026; confirm whether work is complete
+division: Projects & Development
+erpnext_project: TODO
+client: Naval Headquarters
+client_office: Islamabad
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: Naval Headquarters, Islamabad
+
+contract:
+  number:
+  tender_number:
+  agreement_date:
+  commencement_date:
+  completion_date:
+  adjustments: []
+  contract_value:              # no contract copy; value = invoiced scope less discount
+  boq_basis: "Invoice HG/1012/26 dated 10-12-2026 (no contract or work order received)"
+
+terms:
+  retention_percent:
+  income_tax_percent:
+  performance_guarantee:
+  defect_liability:
+
+payments_received:
+  - {date: , bill: HG/1012/26, amount: 15300000, reference: "'Less payment received' on invoice HG/1012/26; dates and instalments not shown"}
+
+documents:
+  - Invoice HG/1012/26 dated 10-12-2026 (photo)
+
+notes:
+  - "Built from the invoice only. Add the contract or work order if there is one, and split the 15,300,000 received into its actual payments."
