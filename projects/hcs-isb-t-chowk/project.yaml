@@ -4,7 +4,7 @@ short_name: T Chowk
 programme: HCS - Islamabad
 programme_slug: hcs-islamabad
 status: TODO
-data_pending: "No data yet."   # shown with the red marker until data is entered
+data_pending: "No information yet; contract and bills to be collected."   # shown with the red marker until data is entered
 division: Projects & Development
 erpnext_project: TODO
 client: HCS

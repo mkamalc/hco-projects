@@ -17,6 +17,6 @@
 
 - Details not yet received: add the quotation / work order, BOQ and bills when available.
 
-To fill this page: add the contract or quotation as `boq.csv` and the bills under `bills/`, then rebuild. The red marker clears by itself.
+Contract value, items and bills will appear here once the documents are received; the red marker then clears.
 
 _Generated from `projects/kk-f6/` on 15-12-2026. Edit the data files, not this page._

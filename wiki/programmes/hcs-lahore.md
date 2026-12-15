@@ -27,7 +27,7 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 **🔴 Green Building**
 
-- 🔴 No data yet: No data yet.
+- 🔴 No data yet: No information yet; contract and bills to be collected.
 
 **🔴 NSIT - Convention Centre Office**
 

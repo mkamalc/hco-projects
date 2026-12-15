@@ -21,22 +21,22 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 **🔴 Kashmir Chowk**
 
-- 🔴 No data yet: No data yet.
+- 🔴 No data yet: No information yet; contract and bills to be collected.
 
 **🔴 Murree Expressway Extension**
 
-- 🔴 No data yet: No data yet.
+- 🔴 No data yet: No information yet; contract and bills to be collected.
 
 **🔴 Serena Underpass**
 
-- 🔴 No data yet: No data yet.
+- 🔴 No data yet: No information yet; contract and bills to be collected.
 
 **🔴 Shaheen Chowk**
 
-- 🔴 No data yet: No data yet.
+- 🔴 No data yet: No information yet; contract and bills to be collected.
 
 **🔴 T Chowk**
 
-- 🔴 No data yet: No data yet.
+- 🔴 No data yet: No information yet; contract and bills to be collected.
 
 _Generated on 15-12-2026. Each project has its own page with items and bills._

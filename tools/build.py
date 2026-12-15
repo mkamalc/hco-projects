@@ -372,8 +372,8 @@ def placeholder_page(p):
             L.append(f"| {k} | {md_cell(v)} |")
     if m.get("notes"):
         L += ["", "## Notes", ""] + [f"- {md_cell(n)}" for n in m["notes"]]
-    L += ["", "To fill this page: add the contract or quotation as `boq.csv` and the bills under `bills/`, "
-          "then rebuild. The red marker clears by itself.", "",
+    L += ["", "Contract value, items and bills will appear here once the documents are received; "
+          "the red marker then clears.", "",
           f"_Generated from `projects/{p.slug}/` on {date.today().strftime('%d-%m-%Y')}. Edit the data files, not this page._"]
     return "\n".join(L) + "\n"
 
