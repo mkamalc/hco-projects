@@ -1,0 +1,13 @@
+number: RB-02
+title: "2nd Running Bill - Maintenance Certificate Summary"
+type: measured
+status: Submitted
+stated:
+  gross_to_date: 23784341.91
+  previous: 14070181.70       # to date less this bill; the 1st running bill itself is not on file
+  this_bill: 9714160.21       # 612a 847,061.30 + 613d 8,867,098.91 (178,735.12 sq.m-month)
+  deductions: {}
+  net_payable: 9714160.21     # gross; retention / tax deductions are not on this summary
+notes:
+  - "612a is billed by stage, not per complete tree: 5,566,322 to date (~55% of the item). Its quantity here is the equivalent number of trees (to-date amount / rate)."
+  - "613d to date is entered as 277,947 sq.m-months (13,788,940 / 49.61). This bill: 178,735.12 sq.m-months; printed 8,867,098.91 vs 8,867,049 at 49.61 - Rs 50 rounding on the bill."

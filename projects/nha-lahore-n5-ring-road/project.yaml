@@ -1,0 +1,34 @@
+id: NHA-LHR-N5
+name: NHA Lahore - N-5 Ring Road to Thokar Niaz Baig, KM 1230-1245 (Afforestation and maintenance)
+short_name: NHA Lahore - N-5 Ring Road to Thokar
+status: In Progress
+division: Projects & Development
+erpnext_project: TODO
+client: National Highway Authority
+client_office: Maintenance Unit Lahore (Deputy Director / Assistant Director Maintenance, Lahore)
+contractor: M/s Habib Engineering Services   # contractor named on the certificate
+our_role: TODO                                # Horti Group's role vs Habib Engineering Services to confirm
+location: "N-5, KM 1230-1245 (NBC & SBC), Ring Road to Thokar Niaz Baig Interchange, Lahore"
+
+contract:
+  number: AFFOR-PW-24-05-01
+  agreement_date:
+  adjustments: []
+  contract_value: 49618532
+  boq_basis: Contract sum per NHA certificate summary (2nd running bill)
+
+terms:
+  retention_percent:
+  income_tax_percent:
+  billing: Road cleaning (NSI-1) paid quarterly
+
+payments_received: []
+
+documents:
+  - NHA Maintenance Unit Lahore - Certificate Summary, 2nd Running Bill (photo)
+
+notes:
+  - "Built from the certificate summary only: the 1st running bill, deductions (retention / tax) and payments are not on file, so outstanding shows only this bill's gross."
+  - "Contractor on the certificate is M/s Habib Engineering Services. Confirm Horti Group's role (subcontractor / partner / same firm) and how payments flow."
+  - "Road cleaning (NSI-1, 16,841,952 for 24 months) not billed yet."
+  - "Location line on the photo is partly illegible after 'Thokar Niaz Baig Int' (possibly 'Babu Sabu'); check against the contract."
