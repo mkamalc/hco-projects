@@ -32,11 +32,11 @@ All amounts in PKR. 🔴 = no data entered yet.
 **🔴 NSIT - Convention Centre Office**
 
 - 🔴 No data yet: Bill pending; open contract (no fixed scope / value).
-- Open contract: value builds up from bills. Placed under HCS - Lahore; move to HCS - Islamabad if NSIT is in Islamabad.
+- Open contract: value builds up from bills. Under HCS - Lahore (NSIT is in Lahore).
 
 **🔴 NSIT - Public Realm**
 
 - 🔴 No data yet: Final bill to be added.
-- Placed under HCS - Lahore (all HCS projects other than the five Islamabad sites). Move to HCS - Islamabad if NSIT is in Islamabad.
+- Under HCS - Lahore (NSIT is in Lahore).
 
 _Generated on 15-12-2026. Each project has its own page with items and bills._

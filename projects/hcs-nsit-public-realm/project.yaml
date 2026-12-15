@@ -10,7 +10,7 @@ erpnext_project: TODO
 client: HCS
 contractor: M/s Horti Group
 our_role: Main Contractor
-location: TODO
+location: NSIT, Lahore
 
 contract:
   number:
@@ -22,4 +22,4 @@ terms: {}
 payments_received: []
 documents: []
 notes:
-  - "Placed under HCS - Lahore (all HCS projects other than the five Islamabad sites). Move to HCS - Islamabad if NSIT is in Islamabad."
+  - "Under HCS - Lahore (NSIT is in Lahore)."

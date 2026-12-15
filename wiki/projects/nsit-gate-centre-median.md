@@ -9,7 +9,7 @@
 | Our role | Main Contractor |
 | Division | Projects & Development |
 | ERPNext project | TODO |
-| Location | NSIT (city to confirm) |
+| Location | NSIT, Lahore |
 
 ## Money (PKR)
 

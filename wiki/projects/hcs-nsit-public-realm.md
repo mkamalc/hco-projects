@@ -11,11 +11,11 @@
 | Our role | Main Contractor |
 | Division | Projects & Development |
 | ERPNext project | TODO |
-| Location | TODO |
+| Location | NSIT, Lahore |
 
 ## Notes
 
-- Placed under HCS - Lahore (all HCS projects other than the five Islamabad sites). Move to HCS - Islamabad if NSIT is in Islamabad.
+- Under HCS - Lahore (NSIT is in Lahore).
 
 Contract value, items and bills will appear here once the documents are received; the red marker then clears.
 
