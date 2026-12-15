@@ -31,7 +31,12 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [NHA N-75 IMDC Beautification](nha-n75-imdc-beautification) | National Highway Authority | In Progress | 388,795,612 | 227,936,218 | 58.6% | 160,859,394 | 5,200,175 | 95,839,216 |
 | [CBD Route 47 Maintenance](pcbdda-cbd-route-47-maintenance) | Punjab Central Business District Development Authority | Awarded | 47,832,600 | 0 | 0.0% | 47,832,600 | 0 | 0 |
 | [PEF Head Office Landscape](pef-head-office-landscape) | Punjab Education Foundation | Defect Liability | 14,097,819 | 12,688,037 | 90.0% | 1,409,782 | 0 | 4,934,237 |
-| [🔴 QABP](qabp) | TODO | Closing | 0 | 0 | - | 0 | 0 | 0 |
+| **[QABP - Quaid-e-Azam Business Park, Sheikhupura](qabp/overview)** (5 agreements) | National Logistics Cell (NLC) | | **73,471,108** | **16,766,475** | 22.8% | **56,704,633** | **838,324** | **549,588** |
+| [└ QABP Part A](qabp/qabp-part-a) | National Logistics Cell (NLC) | Closing | 14,438,601 | 1,062,545 | 7.4% | 13,376,056 | 53,127 | 62,339 |
+| [└ QABP Part B](qabp/qabp-part-b) | National Logistics Cell (NLC) | Closing | 14,438,347 | 1,830,860 | 12.7% | 12,607,487 | 91,543 | 62,409 |
+| [└ QABP Part C](qabp/qabp-part-c) | National Logistics Cell (NLC) | Closing | 14,834,912 | 6,305,513 | 42.5% | 8,529,398 | 315,276 | 1,056,616 |
+| [└ QABP Part D](qabp/qabp-part-d) | National Logistics Cell (NLC) | Closing | 14,821,371 | 3,395,897 | 22.9% | 11,425,474 | 169,795 | (50,582) |
+| [└ QABP Part E](qabp/qabp-part-e) | National Logistics Cell (NLC) | Closing | 14,937,878 | 4,171,660 | 27.9% | 10,766,218 | 208,583 | (581,194) |
 | **[RUDA CB-I Infrastructure (Chahar Bagh Phase-I)](ruda-cb1/overview)** (4 agreements) | National Logistics Cell (NLC) | | **59,347,266** | **29,198,954** | 49.2% | **30,148,312** | **1,139,504** | **11,706,320** |
 | [└ CB-I Gardeners (Petty 75)](ruda-cb1/ruda-cb1-gardeners) | National Logistics Cell (NLC) | In Progress | 14,400,000 | 7,488,000 | 52.0% | 6,912,000 | 262,080 | 4,979,520 |
 | [└ CB-I Parks Development (Petty 57)](ruda-cb1/ruda-cb1-parks) | National Logistics Cell (NLC) | In Progress | 14,112,594 | 8,535,900 | 60.5% | 5,576,695 | 298,756 | 3,176,373 |
@@ -39,6 +44,6 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [🔴 Supreme Court of Pakistan](supreme-court-of-pakistan) | Supreme Court of Pakistan | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **574,448,357** | **330,028,769** | 57.5% | **244,419,588** | **6,339,679** | **127,345,582** |
+| **Total** | | | **647,919,466** | **346,795,244** | 53.5% | **301,124,222** | **7,178,003** | **127,895,170** |
 
 _Generated on 15-12-2026._

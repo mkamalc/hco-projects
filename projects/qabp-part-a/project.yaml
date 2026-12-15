@@ -1,0 +1,32 @@
+id: QABP-A
+name: "QABP Horticulture Works Phase-I - Part A - Earthwork and turfing"
+short_name: "QABP Part A"
+programme: QABP - Quaid-e-Azam Business Park, Sheikhupura
+programme_slug: qabp
+status: Closing
+division: Projects & Development
+erpnext_project: TODO
+client: National Logistics Cell (NLC)
+end_client: Punjab Industrial Estates Development and Management Company (PIEDMC); consultant NESPAK
+contractor: M/s Horti Group (subcontractor to NLC)
+our_role: Subcontractor
+location: Quaid-e-Azam Business Park (QABP), Sheikhupura
+
+contract:
+  number: "Horticulture Works Part-A (Phase-I), Annex-A to NLC petty agreement"
+  agreement_date:
+  adjustments: []
+  contract_value:
+  boq_basis: "NLC contract rate annex - Horticulture Works Part-A (Phase-I)"
+
+terms:
+  retention_percent: 5
+  income_tax_percent: 7.5    # shown on the RAR; 0 deducted so far
+
+payments_received:
+  - {date: , bill: "RAR-01 (up to IPC 12)", amount: 947079, reference: "New RAR.xlsx summary - payments"}
+
+documents:
+  - NLC contract rate annex, QABP Horticulture Works Parts A-E (Phase-I)
+  - RAR No. 02 (100% of IPC #14) and New RAR.xlsx payment summary
+notes: []

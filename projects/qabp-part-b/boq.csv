@@ -1,0 +1,7 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+B-1,Schedule items - earthwork,1,Borrowpit excavation undressed lead upto 8KM a) Ordinary Soil,cu.m,15000.0,804.79,12071850,
+B-2,Schedule items - earthwork,2,"Turfing slopes of banks or lawns with grass sods including ploughing, laying, setting and watering (Turf got from withing a distance of 5 miles (8KM.) and maintenance for 15 Days",Per Sqm,1279.0,253.79,324597.41,
+B-3,Schedule items - earthwork,3,"Hiring of Motor Grader. The Rate includes hire charges of machinery, cost of fule, lubricants, driver and cleaner.",Per Hour,104.0,7255.02,754522.08,
+B-4,Schedule items - earthwork,4,"Hiring of Excavator. The Rate includes hire charges of machinery, cost of fule, lubricants, Pay of driver and cleaner.",Per Hour,104.0,5919.51,615629.04,
+B-5,Schedule items - earthwork,5,"Hiring of Wheel Tractor with Blade. The Rate includes hire charges of machinery, cost of fule, lubricants, Pay of driver and cleaner.",Per Hour,60.0,1820.81,109248.6,
+B-6,Schedule items - earthwork,6,Provisional Sum,PS,1.0,562500.0,562500,

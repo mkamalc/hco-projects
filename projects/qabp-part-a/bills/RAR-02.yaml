@@ -1,0 +1,18 @@
+number: RAR-02
+title: "RAR No. 02 - 100% of IPC #14"
+type: measured
+status: Submitted
+stated:
+  gross_to_date: 1062545
+  previous: 996925
+  this_bill: 65620
+  deductions:
+    retention: 3281.0
+  net_payable: 62339
+  to_date:
+    retention: 53127.25
+    income_tax: 0
+    other_deductions: 0
+    previous_payments: 947078.75
+notes:
+  - "Item quantities are in the RAR workbook (QABP RAR / RAR IPC 14); only totals entered here."

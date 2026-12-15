@@ -1,0 +1,18 @@
+number: RAR-06
+title: "RAR-6 Part C - further work (100% of IPC #14)"
+type: measured
+status: Submitted
+stated:
+  gross_to_date: 6305513        # RAR-3 total 5,143,215 + RAR-6 1,162,298
+  previous: 5143215
+  this_bill: 1162298
+  deductions:
+    retention: 58114.9
+  net_payable: 1104183.1
+  to_date:
+    retention: 315275.65
+    income_tax: 0
+    other_deductions: 0
+    previous_payments: 4886054.25   # RAR-3 net to date (as certified, not as paid)
+notes:
+  - "RAR-6 is a separate RAR on Part C with no previous bill (1,162,298). Its Front Road abstract suggests extra items / variation (see VO QABP-2); confirm against NLC's IPC."

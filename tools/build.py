@@ -202,6 +202,7 @@ class Project:
             for r, (dmg, rem) in (last.get("site") or {}).items():
                 self.items[r]["damaged"], self.items[r]["remarks"] = dmg, rem
 
+        self.item_billing = self.milestone_pct is not None or any(b["qty"] for b in self.bills)
         self.pending = self.contract_value - self.billed
         self.received = sum(num(p.get("amount")) or 0 for p in self.meta.get("payments_received") or [])
         self.outstanding = self.net_certified - self.received
@@ -209,7 +210,7 @@ class Project:
         self.certified = self.billed - self.withheld
         nums = [b["number"] for b in self.bills]
         first = re.match(r"^(?:IPC|RAR|INV)-?0*(\d+)$", nums[0]) if nums else None
-        if first and int(first.group(1)) > 1:
+        if first and int(first.group(1)) > 1 and not (self.bills[0].get("stated") or {}).get("to_date"):
             self.warn(f"Bills before {nums[0]} are not entered; retention, tax and net certified cover entered bills only")
 
     def summary(self):
@@ -306,7 +307,9 @@ def project_page(p: Project):
         L.append("No bills yet.")
 
     L += ["", "## Items", "",
-          (f"Billed by milestone: {p.milestone_pct:g}% of the contract to date, shown pro rata on every item "
+          ("Billing is recorded as RAR totals only; item-level billed quantities have not been entered, so this table shows the agreement BOQ."
+           if p.bills and not p.item_billing else
+           f"Billed by milestone: {p.milestone_pct:g}% of the contract to date, shown pro rata on every item "
            "(not measured quantities). Amounts are at BOQ rates, before adjustments."
            if p.milestone_pct is not None else
            "Billed quantities are cumulative from the latest measured bill. Amounts are at BOQ rates, before adjustments."), ""]
@@ -319,6 +322,12 @@ def project_page(p: Project):
         tot = sum(i["amount"] for i in items)
         done = sum(i["amount_billed"] for i in items)
         site = any(i["damaged"] is not None or i["remarks"] for i in p.items.values())
+        if p.bills and not p.item_billing:      # BOQ only: no item quantities billed
+            L += [f"### {sec}", "", f"Section total {rs(tot)}", "",
+                  "| Item | Description | Unit | Qty | Rate | Amount |", "|---|---|---|---:|---:|---:|"]
+            L += [f"| {i['item_no'] or i['ref']} | {md_cell(i['description'])} | {i['unit']} | {i['qty']:,.2f} | "
+                  f"{rs(i['rate'], 2)} | {rs(i['amount'])} |" for i in items] + [""]
+            continue
         head = "| Item | Description | Unit |" + (" Orig. qty |" if p.has_revisions else "") + \
                " BOQ qty | Rate | Amount | Billed qty | Billed amount | Pending qty | Done |" + (" Damaged | Remarks |" if site else "")
         L += [f"### {sec}", "", f"Section total {rs(tot)} · billed {rs(done)} ({pct(done, tot)}) · pending {rs(tot - done)}", "",
