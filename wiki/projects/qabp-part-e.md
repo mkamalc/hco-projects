@@ -76,11 +76,12 @@ Section total 2,325,582
 
 ## Notes and checks
 
+- Shown as overpaid by 581,194: NLC summary records 4,008,237 paid on IPC 14, but the RAR covering page bills only 3,607,414 gross (3,427,043 net). One of the two documents is out of date - get NLC's final RAR for Part E.
 - Item quantities are in the RAR workbook (QABP RAR / RAR IPC 14); only totals entered here.
 
 ## Source documents
 
 - NLC contract rate annex, QABP Horticulture Works Parts A-E (Phase-I)
-- RAR No. 02 (100% of IPC
+- RAR No. 02 (100% of IPC #14) and New RAR.xlsx payment summary
 
 _Generated from `projects/qabp-part-e/` on 15-12-2026. Edit the data files, not this page._

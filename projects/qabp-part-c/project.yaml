@@ -29,5 +29,7 @@ payments_received:
 
 documents:
   - NLC contract rate annex, QABP Horticulture Works Parts A-E (Phase-I)
-  - RAR No. 02 (100% of IPC #14) and New RAR.xlsx payment summary
-notes: []
+  - "RAR No. 02 (100% of IPC #14) and New RAR.xlsx payment summary"
+notes:
+  - "Two RARs: RAR-3 (5,143,215 to date) and RAR-6 (1,162,298, no previous bill). Outstanding 1,056,616 = RAR-3 IPC 14 balance (928,337 net vs 975,904 paid per NLC summary) plus RAR-6 not yet paid (1,104,183)."
+  - "NLC summary shows RAR-3 at 4,950,962 previous / 1,386,294 IPC 14, while the RAR covering page shows 4,166,018 / 977,197. Reconcile."

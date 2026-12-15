@@ -112,11 +112,12 @@ Section total 14,821,371
 
 ## Notes and checks
 
+- Shown as overpaid by 50,582: NLC paid 1,011,636 on IPC 14, which is the full gross of this bill with no 5% retention (net due was 961,054). Retention may have been released early, or the payment record is wrong.
 - Item quantities are in the RAR workbook (QABP RAR / RAR IPC 14); only totals entered here.
 
 ## Source documents
 
 - NLC contract rate annex, QABP Horticulture Works Parts A-E (Phase-I)
-- RAR No. 02 (100% of IPC
+- RAR No. 02 (100% of IPC #14) and New RAR.xlsx payment summary
 
 _Generated from `projects/qabp-part-d/` on 15-12-2026. Edit the data files, not this page._

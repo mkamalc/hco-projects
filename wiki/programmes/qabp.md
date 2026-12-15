@@ -26,4 +26,17 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 ## Open points by agreement
 
+**QABP Part C**
+
+- Two RARs: RAR-3 (5,143,215 to date) and RAR-6 (1,162,298, no previous bill). Outstanding 1,056,616 = RAR-3 IPC 14 balance (928,337 net vs 975,904 paid per NLC summary) plus RAR-6 not yet paid (1,104,183).
+- NLC summary shows RAR-3 at 4,950,962 previous / 1,386,294 IPC 14, while the RAR covering page shows 4,166,018 / 977,197. Reconcile.
+
+**QABP Part D**
+
+- Shown as overpaid by 50,582: NLC paid 1,011,636 on IPC 14, which is the full gross of this bill with no 5% retention (net due was 961,054). Retention may have been released early, or the payment record is wrong.
+
+**QABP Part E**
+
+- Shown as overpaid by 581,194: NLC summary records 4,008,237 paid on IPC 14, but the RAR covering page bills only 3,607,414 gross (3,427,043 net). One of the two documents is out of date - get NLC's final RAR for Part E.
+
 _Generated on 15-12-2026. Each agreement has its own page with items and bills._
