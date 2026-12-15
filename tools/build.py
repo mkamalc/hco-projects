@@ -212,7 +212,7 @@ class Project:
             "erpnext_project": m.get("erpnext_project"),
             "original_contract_value": round(self.original_value),
             "contract_value": round(self.contract_value), "boq_total": round(self.boq_total),
-            "programme": m.get("programme"),
+            "programme": m.get("programme"), "programme_slug": m.get("programme_slug"),
             "billed_to_date": round(self.billed), "pending_to_bill": round(self.pending),
             "withheld": round(self.withheld), "other_deductions": round(self.other_ded),
             "retention_held": round(self.retention), "income_tax_deducted": round(self.tax),
@@ -322,6 +322,48 @@ def project_page(p: Project):
     return "\n".join(L) + "\n"
 
 
+def page_link(p):
+    """Wiki path of a project page relative to the Projects group."""
+    ps = p.meta.get("programme_slug")
+    return f"{ps}/{p.slug}" if ps else p.slug
+
+
+def programme_page(name, ps):
+    """Overview page for several agreements on one site; links are relative to the programme group."""
+    g = lambda f: sum(f(p) for p in ps)
+    L = [f"# {name}", "",
+         f"{len(ps)} agreements. Client: {md_cell(ps[0].meta.get('client'))}."
+         + (f" End client: {md_cell(ps[0].meta.get('end_client'))}." if ps[0].meta.get("end_client") else ""),
+         "", "All amounts in PKR.", "",
+         "| Agreement | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |",
+         "|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for p in ps:
+        m = p.meta
+        L.append(f"| [{md_cell(m.get('short_name') or m.get('name'))}]({p.slug}) | {m.get('status', '')} | "
+                 f"{rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | {rs(p.pending)} | "
+                 f"{rs(p.withheld)} | {rs(p.retention)} | {rs(p.net_certified)} | {rs(p.received)} | {rs(p.outstanding)} |")
+    cv, bl = g(lambda p: p.contract_value), g(lambda p: p.billed)
+    L.append(f"| **Total** | | **{rs(cv)}** | **{rs(bl)}** | {pct(bl, cv)} | **{rs(g(lambda p: p.pending))}** | "
+             f"**{rs(g(lambda p: p.withheld))}** | **{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.net_certified))}** | "
+             f"**{rs(g(lambda p: p.received))}** | **{rs(g(lambda p: p.outstanding))}** |")
+    L += ["", "## Open points by agreement", ""]
+    for p in ps:
+        notes = p.meta.get("notes") or []
+        if notes:
+            L += [f"**{md_cell(p.meta.get('short_name') or p.meta.get('name'))}**", ""]
+            L += [f"- {md_cell(n)}" for n in notes] + [""]
+    L.append(f"_Generated on {date.today().strftime('%d-%m-%Y')}. Each agreement has its own page with items and bills._")
+    return "\n".join(L) + "\n"
+
+
+def programmes(projects):
+    out = {}
+    for p in projects:
+        if p.meta.get("programme"):
+            out.setdefault((p.meta["programme"], p.meta.get("programme_slug")), []).append(p)
+    return out
+
+
 def index_page(projects):
     L = ["# Projects", "", "All amounts in PKR.", "",
          "| Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |",
@@ -333,7 +375,7 @@ def index_page(projects):
         name = md_cell(m.get('short_name') or m.get('name'))
         if m.get("programme"):
             name = "└ " + name
-        return (f"| [{name}]({p.slug}) | {md_cell(m.get('client'))} | "
+        return (f"| [{name}]({page_link(p)}) | {md_cell(m.get('client'))} | "
                 f"{m.get('status', '')} | {rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | "
                 f"{rs(p.pending)} | {rs(p.retention)} | {rs(p.outstanding)} |")
 
@@ -347,7 +389,9 @@ def index_page(projects):
             ps = groups[key]
             g = lambda f: sum(f(p) for p in ps)
             cv, bl = g(lambda p: p.contract_value), g(lambda p: p.billed)
-            L.append(f"| **{md_cell(key)}** ({len(ps)} agreements) | {md_cell(ps[0].meta.get('client'))} | | "
+            pslug = ps[0].meta.get("programme_slug")
+            title = f"[{md_cell(key)}]({pslug}/overview)" if pslug else md_cell(key)
+            L.append(f"| **{title}** ({len(ps)} agreements) | {md_cell(ps[0].meta.get('client'))} | | "
                      f"**{rs(cv)}** | **{rs(bl)}** | {pct(bl, cv)} | **{rs(g(lambda p: p.pending))}** | "
                      f"**{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.outstanding))}** |")
         else:
@@ -381,6 +425,10 @@ def main():
     (WIKI / "index.md").write_text(index_page(projects))
     for p in projects:
         (WIKI / "projects" / f"{p.slug}.md").write_text(project_page(p))
+    (WIKI / "programmes").mkdir(parents=True, exist_ok=True)
+    for (name, pslug), ps in programmes(projects).items():
+        if pslug:
+            (WIKI / "programmes" / f"{pslug}.md").write_text(programme_page(name, ps))
     (WIKI / "_data" / "portfolio.json").write_text(json.dumps([p.summary() for p in projects], indent=2) + "\n")
     print(f"Wrote {len(projects)} project pages to {WIKI.relative_to(ROOT)}/")
     sys.exit(1 if bad else 0)

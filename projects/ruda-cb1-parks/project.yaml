@@ -2,6 +2,7 @@ id: RUDA-CB1-PARKS
 name: RUDA Chahar Bagh Phase-I - Parks Development
 short_name: CB-I Parks Development (Petty 57)
 programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+programme_slug: ruda-cb1      # wiki group for the programme: reports/projects/ruda-cb1/
 status: In Progress
 division: Projects & Development
 erpnext_project: TODO

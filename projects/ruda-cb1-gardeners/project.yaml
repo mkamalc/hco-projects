@@ -2,6 +2,7 @@ id: RUDA-CB1-GARD
 name: RUDA Chahar Bagh Phase-I - Gardeners (Maintenance)
 short_name: CB-I Gardeners (Petty 75)
 programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+programme_slug: ruda-cb1      # wiki group for the programme: reports/projects/ruda-cb1/
 status: In Progress
 division: Maintenance & Rental
 erpnext_project: TODO

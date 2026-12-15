@@ -2,6 +2,7 @@ id: RUDA-CB1-PLANT
 name: RUDA Chahar Bagh Phase-I - Plantation Works (24 items)
 short_name: CB-I Plantation (Petty 55)
 programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+programme_slug: ruda-cb1      # wiki group for the programme: reports/projects/ruda-cb1/
 status: In Progress            # 99% per PMU NLC, RAR-03 submitted May 2026
 division: Projects & Development
 erpnext_project: TODO

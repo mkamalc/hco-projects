@@ -11,6 +11,9 @@ Layout on the wiki (Reports space):
     reports/projects                      group "Projects"
     reports/projects/portfolio-summary    wiki/index.md
     reports/projects/<slug>               wiki/projects/<slug>.md
+    reports/projects/<prog>               group for a programme (several agreements on one site)
+    reports/projects/<prog>/overview      wiki/programmes/<prog>.md
+    reports/projects/<prog>/<slug>        wiki/projects/<slug>.md for projects with programme_slug
 
 Existing pages (matched by route) are updated in place and keep their published
 state; new pages are created unpublished. Publishing is done by a person in the ERP.
@@ -43,11 +46,19 @@ def find(route):
 
 
 def pages():
-    yield "portfolio-summary", "Portfolio Summary", (ROOT / "wiki/index.md").read_text(), 0
+    """(path under the Projects group, title, content, sort order, programme group or None)"""
+    portfolio = {p["slug"]: p for p in json.loads((ROOT / "wiki/_data/portfolio.json").read_text())}
+    yield "portfolio-summary", "Portfolio Summary", (ROOT / "wiki/index.md").read_text(), 0, None
+    for f in sorted((ROOT / "wiki/programmes").glob("*.md")):
+        text = f.read_text()
+        yield f"{f.stem}/overview", "Overview", text, 0, (f.stem, text.splitlines()[0].lstrip("# ").strip())
     for i, f in enumerate(sorted((ROOT / "wiki/projects").glob("*.md")), start=1):
         text = f.read_text()
-        title = text.splitlines()[0].lstrip("# ").strip()
-        yield f.stem, title, text, i
+        meta = portfolio.get(f.stem, {})
+        title = meta.get("name") or text.splitlines()[0].lstrip("# ").strip()
+        ps = meta.get("programme_slug")
+        prog = (ps, meta.get("programme")) if ps else None
+        yield (f"{ps}/{f.stem}" if ps else f.stem), title, text, i, prog
 
 
 def main():
@@ -56,18 +67,29 @@ def main():
     group = find(GROUP_ROUTE) if apply else None
     if apply and not group:
         sys.exit(f"Group {GROUP_ROUTE} not found on the wiki; create it first.")
-    for slug, title, content, order in pages():
-        route = f"{GROUP_ROUTE}/{slug}"
+    prog_groups = {}
+    for path, title, content, order, prog in pages():
+        route = f"{GROUP_ROUTE}/{path}"
+        slug = path.split("/")[-1]
         if not apply:
             print(f"[dry run] {route}  ({title}, {len(content)} chars)")
             continue
+        parent = group
+        if prog:                       # nest the page under its programme group, creating it if needed
+            pslug, pname = prog
+            if pslug not in prog_groups:
+                proute = f"{GROUP_ROUTE}/{pslug}"
+                prog_groups[pslug] = find(proute) or api("POST", base, {
+                    "title": pname, "slug": pslug, "route": proute, "parent_wiki_document": group,
+                    "is_group": 1, "is_published": 0})["data"]["name"]
+            parent = prog_groups[pslug]
         name = find(route)
         if name:
             api("PUT", f"{base}/{name}", {"content": content})
             print(f"updated {route}")
         else:
             api("POST", base, {"title": title, "slug": slug, "route": route, "content": content,
-                               "parent_wiki_document": group, "is_group": 0, "is_published": 0,
+                               "parent_wiki_document": parent, "is_group": 0, "is_published": 0,
                                "sort_order": order})
             print(f"created {route} (unpublished)")
     if not apply:
