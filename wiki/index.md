@@ -5,6 +5,7 @@ All amounts in PKR.
 | Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |
 |---|---|---|---:|---:|---:|---:|---:|---:|
 | [AGDC Plantation](agdc-plantation) | TODO | In Progress | 2,470,000 | 2,143,500 | 86.8% | 326,500 | 0 | 0 |
+| [CBD Parking Plaza (HCS)](hcs-cbd-parking-plaza) | HCS | In Progress | 2,235,000 | 2,235,000 | 100.0% | 0 | 0 | 2,235,000 |
 | **[M/s Kamran Kundi](kamran-kundi/overview)** (8 projects) | M/s Kamran Kundi | | **36,085,810** | **32,965,810** | 91.4% | **3,120,000** | **0** | **9,465,810** |
 | [└ E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
@@ -24,6 +25,6 @@ All amounts in PKR.
 | [└ CB-I Plantation (Petty 55)](ruda-cb1/ruda-cb1-plantation) | National Logistics Cell (NLC) | In Progress | 15,834,672 | 13,175,054 | 83.2% | 2,659,618 | 578,668 | 3,550,426 |
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **572,213,357** | **327,793,769** | 57.3% | **244,419,588** | **6,339,679** | **125,110,582** |
+| **Total** | | | **574,448,357** | **330,028,769** | 57.5% | **244,419,588** | **6,339,679** | **127,345,582** |
 
 _Generated on 15-12-2026._

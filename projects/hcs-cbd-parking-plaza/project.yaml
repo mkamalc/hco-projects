@@ -1,0 +1,28 @@
+id: HCS-CBD-PARKING
+name: CBD Parking Plaza - Landscape (running invoice)
+short_name: CBD Parking Plaza (HCS)
+status: In Progress            # running invoice; more work to be added
+division: Projects & Development
+erpnext_project: TODO
+client: HCS
+client_office:
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: Parking Area, CBD, Lahore
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:              # no contract on file; value = billed to date until the full scope is known
+  boq_basis: Running invoice 11420-1 (no contract or work order on file)
+
+terms: {}
+payments_received: []
+
+documents:
+  - Running invoice 11420-1 dated 08-09-2026
+
+notes:
+  - "Running invoice: the next bill should carry the cumulative quantities. Add new items to boq.csv and a new bill (bills/11420-2.yaml + .csv) when it is updated."
+  - "Payment status not known."

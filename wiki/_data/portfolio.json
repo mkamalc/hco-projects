@@ -89,6 +89,36 @@
     "warnings": []
   },
   {
+    "slug": "hcs-cbd-parking-plaza",
+    "id": "HCS-CBD-PARKING",
+    "name": "CBD Parking Plaza (HCS)",
+    "client": "HCS",
+    "status": "In Progress",
+    "our_role": "Main Contractor",
+    "erpnext_project": "TODO",
+    "original_contract_value": 2235000,
+    "contract_value": 2235000,
+    "boq_total": 2235000,
+    "programme": null,
+    "programme_slug": null,
+    "wiki_section": "projects",
+    "billed_to_date": 2235000,
+    "pending_to_bill": 0,
+    "withheld": 0,
+    "other_deductions": 0,
+    "retention_held": 0,
+    "income_tax_deducted": 0,
+    "net_certified": 2235000,
+    "received": 0,
+    "outstanding": 2235000,
+    "bills": [
+      "11420-1"
+    ],
+    "items": 10,
+    "errors": [],
+    "warnings": []
+  },
+  {
     "slug": "kk-e12",
     "id": "KK-E12",
     "name": "E-12",

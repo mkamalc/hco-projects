@@ -1,0 +1,11 @@
+number: 11420-1
+title: Running invoice 1 - CBD Parking Plaza
+type: measured
+submitted_date: 2026-09-08
+status: Submitted              # update when paid
+stated:
+  gross_to_date: 2235000
+  this_bill: 2235000
+  deductions: {}
+  net_payable: 2235000
+notes: []
