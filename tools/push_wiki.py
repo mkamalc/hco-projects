@@ -8,13 +8,13 @@ Dry run by default: prints what it would create or update.
         python3 tools/push_wiki.py --apply
 
 Layout on the wiki (Reports space):
-    reports/projects                      group "Projects"
-    reports/projects/portfolio-summary    wiki/index.md
-    reports/projects/<slug>               wiki/projects/<slug>.md
-    reports/design-projects/...           same layout for projects with wiki_section: design
-    reports/projects/<prog>               group for a programme (several agreements on one site)
-    reports/projects/<prog>/overview      wiki/programmes/<prog>.md
-    reports/projects/<prog>/<slug>        wiki/projects/<slug>.md for projects with programme_slug
+    projects                      group "Projects"
+    projects/portfolio-summary    wiki/index.md
+    projects/<slug>               wiki/projects/<slug>.md
+    projects/design-projects/...           same layout for projects with wiki_section: design
+    projects/<prog>               group for a programme (several agreements on one site)
+    projects/<prog>/overview      wiki/programmes/<prog>.md
+    projects/<prog>/<slug>        wiki/projects/<slug>.md for projects with programme_slug
 
 Existing pages (matched by route) are updated in place and keep their published
 state; new pages are created unpublished. Publishing is done by a person in the ERP.
@@ -32,8 +32,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCTYPE = "Wiki Document"
 # wiki_section (project.yaml) -> wiki group route and the summary file for it
 SECTIONS = {
-    "projects": {"route": "reports/projects", "index": "index.md"},
-    "design": {"route": "reports/design-projects", "index": "design-index.md"},
+    "projects": {"route": "projects", "index": "index.md"},
+    "design": {"route": "projects/design-projects", "index": "design-index.md"},
 }
 
 

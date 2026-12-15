@@ -1,0 +1,16 @@
+number: INV-03
+title: "Milestone 3 - Finishing and planting (35%), invoice NCHS/PEF/18 0927/008S"
+type: milestone
+milestone_percent: 35
+milestone_percent_to_date: 90
+submitted_date: 2026-10-09
+status: Submitted
+stated:
+  gross_to_date: 12688036.83
+  previous: 7753800.29
+  this_bill: 4934236.55        # 4,699,272.90 + PST 234,963.65 (invoice: 4,934,236.5; sales tax invoice: 4,934,237)
+  deductions: {}
+  net_payable: 4934236.55
+notes:
+  - "The invoice is dated 09-10-2026 but the sales tax invoice with the same number is dated 30-07-2026; confirm which date was submitted to PEF."
+  - "Pending with PEF. Payment will be subject to tax deduction at source, so the cash received may be lower."

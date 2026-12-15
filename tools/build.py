@@ -187,7 +187,15 @@ class Project:
 
         # item progress comes from the latest measured bill
         last = next((b for b in reversed(self.bills) if b["qty"]), None)
-        if last:
+        self.milestone_pct = None
+        lastm = self.bills[-1] if self.bills and self.bills[-1].get("type") == "milestone" else None
+        if lastm and num(lastm.get("milestone_percent_to_date")) is not None:
+            # paid by milestone: spread the % billed over every item, pro rata
+            self.milestone_pct = num(lastm["milestone_percent_to_date"])
+            for it in self.items.values():
+                it["qty_billed"] = it["qty"] * self.milestone_pct / 100
+                it["amount_billed"] = it["amount"] * self.milestone_pct / 100
+        elif last:
             for r, q in last["qty"].items():
                 self.items[r]["qty_billed"] = q
                 self.items[r]["amount_billed"] = q * self.items[r]["rate"]
@@ -281,7 +289,10 @@ def project_page(p: Project):
         L.append("No bills yet.")
 
     L += ["", "## Items", "",
-          "Billed quantities are cumulative from the latest measured bill. Amounts are at BOQ rates, before adjustments.", ""]
+          (f"Billed by milestone: {p.milestone_pct:g}% of the contract to date, shown pro rata on every item "
+           "(not measured quantities). Amounts are at BOQ rates, before adjustments."
+           if p.milestone_pct is not None else
+           "Billed quantities are cumulative from the latest measured bill. Amounts are at BOQ rates, before adjustments."), ""]
     sections = {}
     for it in p.items.values():
         sections.setdefault(it.get("section") or "Items", []).append(it)

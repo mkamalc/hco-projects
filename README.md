@@ -74,7 +74,7 @@ Run `python3 tools/build.py --check` before committing; it exits non-zero on err
 
 ## Design projects
 
-designscape studio work goes under its own heading on the wiki (Reports → Design
+designscape studio work goes under its own heading on the wiki (Projects space → Design
 Projects). Set `wiki_section: design` in the project's `project.yaml`; everything
 else is the same. Its summary is built to `wiki/design-index.md`.
 
@@ -93,7 +93,7 @@ python3 tools/push_wiki.py            # dry run
 python3 tools/push_wiki.py --apply    # needs FRAPPE_URL, FRAPPE_API_KEY, FRAPPE_API_SECRET
 ```
 
-Pages live in the `Wiki Document` doctype under the Reports space: group `reports/projects`, with `portfolio-summary` and one page per project. Re-running updates them in place; new ones are created unpublished.
+Pages live in the `Wiki Document` doctype under the Reports space: group `projects`, with `portfolio-summary` and one page per project. Re-running updates them in place; new ones are created unpublished.
 
 ## Conventions
 

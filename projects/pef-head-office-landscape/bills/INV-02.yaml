@@ -1,0 +1,15 @@
+number: INV-02
+title: Milestone 2 - Structure completion (40%)
+type: milestone
+milestone_percent: 40
+milestone_percent_to_date: 55
+submitted_date:
+status: Paid
+stated:
+  gross_to_date: 7753800.29
+  previous: 2114672.81
+  this_bill: 5639127.48        # 40% of 13,426,494 + 5% PST (computed; invoice not on file)
+  deductions: {}
+  net_payable: 5639127.48
+notes:
+  - "Invoice not on file; amount worked out from the 40% milestone plus 5% PST. Reported cleared."

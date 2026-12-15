@@ -1,7 +1,7 @@
 id: PEF-HO-2026
 name: Interior & Exterior Landscape, Planters and Horticulture Work at PEF Head Office Building
 short_name: PEF Head Office Landscape
-status: Awarded                # Tender | Awarded | In Progress | Defect Liability | Closed
+status: Defect Liability       # finishing & planting invoiced (milestone 3); 10% retention due after 3-month DLP
 division: Projects & Development
 erpnext_project: TODO
 client: Punjab Education Foundation
@@ -35,11 +35,15 @@ terms:
     - {milestone: Finishing and planting, percent: 35}
     - {milestone: Retention release after defect liability period, percent: 10}
 
-payments_received: []
+payments_received:
+  - {date: , bill: INV-01, amount: 2114672.81, reference: "reported cleared; amount at invoice value - record the actual cheque after tax deduction"}
+  - {date: , bill: INV-02, amount: 5639127.48, reference: "reported cleared; amount at invoice value - record the actual cheque after tax deduction"}
 
 documents:
+  - Invoice and sales tax invoice NCHS/PEF/18 0927/008S (milestone 3, 35%)
   - Contract agreement dated 16-06-2026 (12 pages, e-stamp PB-LHR-4F0D924658EB0799)
 
 notes:
+  - "Billed by milestone: 15% + 40% cleared, 35% (invoice 3) pending. The remaining 10% (1,409,782 incl. PST) is the retention milestone, payable after the 3-month defect liability period."
   - "Contract head-wise summary (p.6) labels 1,276,750 as Horticulture and 3,025,704 as Planters; the detail tables show the reverse. BOQ here follows the detail tables."
   - "Planter supply items 2-4 show the line total in the rate column; rates here are total / qty. Confirm with the client."

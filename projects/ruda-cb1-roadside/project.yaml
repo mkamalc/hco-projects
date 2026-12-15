@@ -2,7 +2,7 @@ id: RUDA-CB1-ROAD
 name: RUDA Chahar Bagh Phase-I - Road Side Plantation
 short_name: CB-I Road Side Plantation (Petty 56)
 programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
-programme_slug: ruda-cb1      # wiki group for the programme: reports/projects/ruda-cb1/
+programme_slug: ruda-cb1      # wiki group for the programme: projects/ruda-cb1/
 status: TODO                   # no RAR found for this agreement
 division: Projects & Development
 erpnext_project: TODO

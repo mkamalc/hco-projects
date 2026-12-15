@@ -1,0 +1,15 @@
+number: INV-01
+title: Milestone 1 - Design approval (15%)
+type: milestone
+milestone_percent: 15
+milestone_percent_to_date: 15
+submitted_date:
+status: Paid
+stated:
+  gross_to_date: 2114672.81    # 15% of 13,426,494 + 5% PST (computed; invoice not on file)
+  previous: 0
+  this_bill: 2114672.81
+  deductions: {}
+  net_payable: 2114672.81
+notes:
+  - "Invoice not on file; amount worked out from the 15% milestone plus 5% PST. Reported cleared."
