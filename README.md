@@ -72,6 +72,19 @@ wiki/                            generated — do not edit by hand
 Run `python3 tools/build.py --check` before committing; it exits non-zero on errors
 (unknown item refs, duplicate refs, missing BOQ).
 
+## Design projects
+
+designscape studio work goes under its own heading on the wiki (Reports → Design
+Projects). Set `wiki_section: design` in the project's `project.yaml`; everything
+else is the same. Its summary is built to `wiki/design-index.md`.
+
+## Staff changes on the wiki
+
+Staff can suggest edits on the wiki; an approver merges them. The pages are generated
+from this repo, so an approved change must also be made in the data files here, or the
+next push would undo it. `push_wiki.py` therefore skips any page last edited by someone
+else and lists it. Copy the change into the data, rebuild, then push with `--force`.
+
 ## Publishing to the wiki
 
 ```

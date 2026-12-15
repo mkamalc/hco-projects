@@ -213,6 +213,7 @@ class Project:
             "original_contract_value": round(self.original_value),
             "contract_value": round(self.contract_value), "boq_total": round(self.boq_total),
             "programme": m.get("programme"), "programme_slug": m.get("programme_slug"),
+            "wiki_section": section_of(self),
             "billed_to_date": round(self.billed), "pending_to_bill": round(self.pending),
             "withheld": round(self.withheld), "other_deductions": round(self.other_ded),
             "retention_held": round(self.retention), "income_tax_deducted": round(self.tax),
@@ -364,8 +365,19 @@ def programmes(projects):
     return out
 
 
-def index_page(projects):
-    L = ["# Projects", "", "All amounts in PKR.", "",
+# Wiki sections: a project's `wiki_section` in project.yaml picks one (default: projects).
+SECTIONS = {
+    "projects": {"title": "Projects", "index": "index.md"},
+    "design": {"title": "Design Projects (designscape)", "index": "design-index.md"},
+}
+
+
+def section_of(p):
+    return p.meta.get("wiki_section") or "projects"
+
+
+def index_page(projects, title="Projects"):
+    L = [f"# {title}", "", "All amounts in PKR.", "",
          "| Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |",
          "|---|---|---|---:|---:|---:|---:|---:|---:|"]
     tot = dict(cv=0, b=0, p=0, r=0, o=0)
@@ -400,6 +412,8 @@ def index_page(projects):
             L.append(row(p))
             tot["cv"] += p.contract_value; tot["b"] += p.billed; tot["p"] += p.pending
             tot["r"] += p.retention; tot["o"] += p.outstanding
+    if not projects:
+        L.append("| _No projects entered yet._ | | | | | | | | |")
     L.append(f"| **Total** | | | **{rs(tot['cv'])}** | **{rs(tot['b'])}** | {pct(tot['b'], tot['cv'])} | "
              f"**{rs(tot['p'])}** | **{rs(tot['r'])}** | **{rs(tot['o'])}** |")
     L += ["", f"_Generated on {date.today().strftime('%d-%m-%Y')}._"]
@@ -422,7 +436,8 @@ def main():
 
     (WIKI / "projects").mkdir(parents=True, exist_ok=True)
     (WIKI / "_data").mkdir(parents=True, exist_ok=True)
-    (WIKI / "index.md").write_text(index_page(projects))
+    for key, sec in SECTIONS.items():
+        (WIKI / sec["index"]).write_text(index_page([p for p in projects if section_of(p) == key], sec["title"]))
     for p in projects:
         (WIKI / "projects" / f"{p.slug}.md").write_text(project_page(p))
     (WIKI / "programmes").mkdir(parents=True, exist_ok=True)

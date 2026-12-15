@@ -4,6 +4,7 @@ name:
 short_name:
 status: Tender                 # Tender | Awarded | In Progress | Defect Liability | Closed
 division:                      # Projects & Development | Maintenance & Rental | designscape | ...
+wiki_section: projects         # projects | design  (design = designscape studio work, listed under Design Projects)
 erpnext_project:               # exact Project name in ERPNext
 client:
 client_office:
