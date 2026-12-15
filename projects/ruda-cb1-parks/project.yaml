@@ -1,0 +1,41 @@
+id: RUDA-CB1-PARKS
+name: RUDA Chahar Bagh Phase-I - Parks Development
+short_name: CB-I Parks Development (Petty 57)
+programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+status: In Progress
+division: Projects & Development
+erpnext_project: TODO
+client: National Logistics Cell (NLC)
+client_office: PMU NLC Chahar Bagh Ph-I / HQ PD Centre NLC, Thokar Niaz Baig, Lahore
+end_client: Ravi Urban Development Authority (RUDA); consultant NESPAK
+contractor: M/s Horti Group (subcontractor to NLC)
+our_role: Subcontractor
+location: Infrastructure Development Works, Chahar Bagh Phase-I, RUDA, Lahore
+
+contract:
+  number: C/22/P0460/ChaharBagh Scheme Lhr Petty-57 (as on RAR-01)
+  tender_number:
+  agreement_date: 2025-02-19
+  commencement_date: 2025-02-19
+  completion_date: 2025-05-18
+  adjustments: []
+  contract_value:              # agreement quantities x RAR rates
+  agreement_value: 14940619    # as signed, at agreement rates
+  boq_basis: "Agreement quantities at the RAR rates: NLC's client rate less 20%. Agreement rate kept in each item's notes."
+
+terms:
+  retention_percent: 5
+  income_tax_percent:
+  billing: Fortnightly invoices; NLC pays 70% against approved check requests and the 30% balance once RUDA certifies
+  max_value: Scope provisional; quantities may change, max Rs 15.0M
+  arbitration: Comd Engrs NLC, final and binding
+
+payments_received: []          # RAR-01 payment not confirmed
+
+documents:
+  - Petty agreement NLC x Horti Group, 14,940,619 (photos; the scope page is not clearly paired with a cover - probably Part A / Petty 55)
+  - RAR No.01 Parks (NLC_RUDA / Petty-57)
+
+notes:
+  - "Sod grassing measured 202,309 sft against 175,355.5 sft in the agreement (+15%)."
+  - "Contract reference: the RAR says Petty-57, but the signed Petty-57 cover (Part C) belongs to the 24-item plantation scope. Check which CA number NLC is using."

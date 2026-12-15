@@ -1,0 +1,38 @@
+id: RUDA-CB1-ROAD
+name: RUDA Chahar Bagh Phase-I - Road Side Plantation
+short_name: CB-I Road Side Plantation (Petty 56)
+programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+status: TODO                   # no RAR found for this agreement
+division: Projects & Development
+erpnext_project: TODO
+client: National Logistics Cell (NLC)
+client_office: PMU NLC Chahar Bagh Ph-I / HQ PD Centre NLC, Thokar Niaz Baig, Lahore
+end_client: Ravi Urban Development Authority (RUDA); consultant NESPAK
+contractor: M/s Horti Group (subcontractor to NLC)
+our_role: Subcontractor
+location: Infrastructure Development Works, Chahar Bagh Phase-I, RUDA, Lahore
+
+contract:
+  number: C/22/P0460/ChaharBagh Scheme Lhr Petty-56 (Part B, per agreement cover)
+  tender_number:
+  agreement_date: 2025-02-20
+  commencement_date:
+  completion_date:             # 3 months from signing
+  adjustments: []
+  contract_value: 15000000
+  boq_basis: "Agreement rates. No RAR exists yet, so NLC's rate less 20% is not known; re-rate when the first RAR comes."
+
+terms:
+  retention_percent: 5
+  income_tax_percent:
+  billing: Fortnightly invoices; NLC pays 70% against approved check requests and the 30% balance once RUDA certifies
+  max_value: Scope provisional; quantities may change, max Rs 15.0M
+  arbitration: Comd Engrs NLC, final and binding
+
+payments_received: []
+
+documents:
+  - Petty agreement NLC x Horti Group dated 20-02-2025, 15,000,000 (photos; cover marked Part B / Petty 56)
+
+notes:
+  - "No RAR or bill was found for this agreement. If NLC values it like the others (its client rate less 20%), the value will change."

@@ -1,0 +1,48 @@
+id: RUDA-CB1-PLANT
+name: RUDA Chahar Bagh Phase-I - Plantation Works (24 items)
+short_name: CB-I Plantation (Petty 55)
+programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+status: In Progress            # 99% per PMU NLC, RAR-03 submitted May 2026
+division: Projects & Development
+erpnext_project: TODO
+client: National Logistics Cell (NLC)
+client_office: PMU NLC Chahar Bagh Ph-I / HQ PD Centre NLC, Thokar Niaz Baig, Lahore
+end_client: Ravi Urban Development Authority (RUDA); consultant NESPAK
+contractor: M/s Horti Group (subcontractor to NLC)
+our_role: Subcontractor
+location: Infrastructure Development Works, Chahar Bagh Phase-I, RUDA, Lahore
+
+contract:
+  number: C/22/P0460/ChaharBagh Scheme Lhr Petty-55 (as on RAR-02/03; RAR-01 says Petty-56)
+  tender_number:
+  agreement_date: 2025-02-20
+  commencement_date: 2025-02-19
+  completion_date: 2025-05-18
+  adjustments: []
+  contract_value:              # left blank: value = agreement quantities x RAR rates (see boq_basis)
+  agreement_value: 12799875    # as signed, at agreement rates
+  boq_basis: "Agreement quantities at the RAR rates: NLC's client (RUDA IPC) rate less 20%. Agreement rate kept in each item's notes."
+
+terms:
+  retention_percent: 5
+  income_tax_percent:          # 'as per govt rules'; 0 deducted so far
+  billing: Fortnightly invoices; NLC pays 70% against approved check requests and the 30% balance once RUDA certifies
+  max_value: Scope provisional; quantities may change, max Rs 15.0M
+  arbitration: Comd Engrs NLC, final and binding
+
+payments_received:
+  - {date: , bill: RAR-01, amount: 6924179, reference: "per RAR-02/03 'previous payment' line"}
+  - {date: , bill: RAR-02, amount: 312835.84, reference: "per RAR-03 'previous payment' line"}
+
+documents:
+  - Petty agreement NLC x Horti Group dated 20-02-2025, 12,799,875 (photos; cover marked Part C / Petty 57)
+  - RAR No.01, 02, 03 Plantation (NLC_RUDA / Petty-55)
+  - RUDA IPC No.19 to NLC - Plantation Works (9,795,084)
+  - NLC payment statements Horti Group (70% and 100% versions), 20% below BOQ abstract
+
+notes:
+  - "Contract reference is inconsistent: the signed agreement for these 24 items is marked Part C / Petty 57, while the RARs say Petty-55 (RAR-01 says Petty-56). The parks RAR uses Petty 57."
+  - "Executed quantities exceed the agreement on 11 items (Jasmine 7,369 vs 3,000; Euphorbia 7,490 vs 2,000; seasonal flowers 90,424 vs 25,000; ficus spiral/cone/topiary 140/115/179 vs 25, etc.). The agreement's quantities are provisional (max Rs 15.0M), so the RAR-03 measured quantity is taken as the revised quantity (revised_qty in boq.csv) for those items. Confirm the variation in writing with NLC."
+  - "Over the cap: with the executed quantities the work is worth 15,834,672 at RAR rates (22,496,025 at agreement rates), above the agreement's Rs 15.0M maximum. A written variation / fresh agreement from NLC is needed for the excess."
+  - "Pending to bill (2.66M) is the agreement quantity not yet executed on items that under-ran (Cassia Nodosa 0/42, Marwa 180/1,000, Ruellia 2,194/3,000, labour 17,199/75,000 etc.). With the PMU reporting 99% progress, most of this will probably not be executed."
+  - "A Rs 2,500,000 contingent bill was paid against this work and recovered by NLC in the Parks RAR-01."

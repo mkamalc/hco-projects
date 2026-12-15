@@ -1,0 +1,17 @@
+number: RAR-01
+title: RAR No.01 - 70% against approved check requests
+type: measured
+measurement_date:
+submitted_date:
+certified_date:
+status: TODO
+stated:
+  gross_to_date: 7488000       # 156 gardener-months x 48,000
+  withheld_to_date: 2246400    # 30% held
+  previous: 0
+  this_bill: 5241600
+  deductions:
+    retention: 262080
+  net_payable: 4979520
+notes:
+  - "RAR shows completion date 18-May-2025, copied from the plantation RAR; commencement is 30-04-2026."

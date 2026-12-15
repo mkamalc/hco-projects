@@ -46,6 +46,18 @@ wiki/                            generated — do not edit by hand
    leave the CSV out.
 5. When money arrives, add it under `payments_received` in `project.yaml`.
 
+## Subcontracts billed through RARs (e.g. NLC)
+
+- Several agreements on one site: one folder each, all with the same `programme:`
+  in `project.yaml`. The summary lists them together under a subtotal.
+- Price the BOQ at the rate actually paid (the RAR rate), and keep the agreement
+  rate in the item's `notes`. Put the signed amount in `contract.agreement_value`.
+- In a bill's `stated:` block, `gross_to_date` is the 100% work measured,
+  `withheld_to_date` the part held back (NLC's 30%), and `to_date:` the running
+  totals printed on the RAR (`retention`, `other_deductions`, `previous_payments`).
+  Any deduction other than retention and income tax (electricity, contingent-bill
+  recovery) goes under `deductions:` with its own name.
+
 ## What the build calculates
 
 | Figure | From |

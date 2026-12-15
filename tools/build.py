@@ -144,6 +144,8 @@ class Project:
         self.contract_value = (self.boq_total * self.factor) if self.has_revisions else self.original_value
 
         self.billed = 0.0
+        self.withheld = 0.0
+        self.other_ded = 0.0
         self.retention = self.tax = self.net_certified = 0.0
         prev_qty = {}
         for b in self.bills:
@@ -167,9 +169,20 @@ class Project:
             if gross < self.billed:
                 self.warn(f"{b['number']}: gross to date is lower than the previous bill")
             self.billed = gross
-            self.retention += num(d.get("retention")) or 0
-            self.tax += num(d.get("income_tax")) or 0
-            self.net_certified += num(s.get("net_payable")) or 0
+            # work measured but held back (e.g. NLC pays 70% against check requests, 30% later)
+            self.withheld = num(s.get("withheld_to_date")) or 0
+            b["other_ded"] = sum(num(v) or 0 for k, v in d.items() if k not in ("retention", "income_tax"))
+            td = s.get("to_date")
+            if td:   # bill carries running totals: use them instead of adding up bills
+                self.retention = num(td.get("retention")) or 0
+                self.tax = num(td.get("income_tax")) or 0
+                self.other_ded = num(td.get("other_deductions")) or 0
+                self.net_certified = (num(td.get("previous_payments")) or 0) + (num(s.get("net_payable")) or 0)
+            else:
+                self.retention += num(d.get("retention")) or 0
+                self.tax += num(d.get("income_tax")) or 0
+                self.other_ded += b["other_ded"]
+                self.net_certified += num(s.get("net_payable")) or 0
 
         # item progress comes from the latest measured bill
         last = next((b for b in reversed(self.bills) if b["qty"]), None)
@@ -184,6 +197,7 @@ class Project:
         self.received = sum(num(p.get("amount")) or 0 for p in self.meta.get("payments_received") or [])
         self.outstanding = self.net_certified - self.received
 
+        self.certified = self.billed - self.withheld
         nums = [b["number"] for b in self.bills]
         if nums and not nums[0].endswith("01"):
             self.warn(f"Bills before {nums[0]} are not entered; retention, tax and net certified cover entered bills only")
@@ -196,7 +210,9 @@ class Project:
             "erpnext_project": m.get("erpnext_project"),
             "original_contract_value": round(self.original_value),
             "contract_value": round(self.contract_value), "boq_total": round(self.boq_total),
+            "programme": m.get("programme"),
             "billed_to_date": round(self.billed), "pending_to_bill": round(self.pending),
+            "withheld": round(self.withheld), "other_deductions": round(self.other_ded),
             "retention_held": round(self.retention), "income_tax_deducted": round(self.tax),
             "net_certified": round(self.net_certified), "received": round(self.received),
             "outstanding": round(self.outstanding),
@@ -211,8 +227,8 @@ def project_page(p: Project):
     m, c, t = p.meta, p.meta.get("contract") or {}, p.meta.get("terms") or {}
     L = [f"# {m.get('name')}", ""]
     L += ["| | |", "|---|---|"]
-    for k, v in [("Project ID", m.get("id")), ("Status", m.get("status")), ("Client", m.get("client")),
-                 ("Client office", m.get("client_office")), ("Contractor", m.get("contractor")),
+    for k, v in [("Project ID", m.get("id")), ("Programme", m.get("programme")), ("Status", m.get("status")), ("Client", m.get("client")),
+                 ("Client office", m.get("client_office")), ("End client", m.get("end_client")), ("Contractor", m.get("contractor")),
                  ("Our role", m.get("our_role")), ("Division", m.get("division")),
                  ("ERPNext project", m.get("erpnext_project")), ("Location", m.get("location")),
                  ("Contract no.", c.get("number")), ("Tender no.", c.get("tender_number")),
@@ -226,28 +242,38 @@ def project_page(p: Project):
           f"| BOQ total{' (revised)' if p.has_revisions else ''} | {rs(p.boq_total)} | |"]
     for a in c.get("adjustments") or []:
         L.append(f"| + {md_cell(a.get('name'))} @ {a.get('percent')}% | | |")
+    if num(c.get("agreement_value")) is not None:
+        L.append(f"| Agreement value as signed (agreement rates) | {rs(num(c.get('agreement_value')))} | |")
     if p.has_revisions:
-        L += [f"| Original contract value | {rs(p.original_value)} | |",
+        orig_label = "Agreement quantities at current (RAR) rates" if c.get("agreement_value") else "Original contract value"
+        L += [f"| {orig_label} | {rs(p.original_value)} | |",
               f"| Change from reduced qty / extra work | {rs(p.contract_value - p.original_value)} | |"]
     L += [f"| **Contract value{' (revised)' if p.has_revisions else ''}** | **{rs(p.contract_value)}** | 100% |",
           f"| Billed to date (gross) | {rs(p.billed)} | {pct(p.billed, p.contract_value)} |",
-          f"| **Pending to bill** | **{rs(p.pending)}** | {pct(p.pending, p.contract_value)} |",
-          f"| Retention held | {rs(p.retention)} | |",
-          f"| Income tax deducted | {rs(p.tax)} | |",
+          f"| **Pending to bill** | **{rs(p.pending)}** | {pct(p.pending, p.contract_value)} |"]
+    if p.withheld:
+        L += [f"| Withheld from billed work (paid later) | {rs(p.withheld)} | {pct(p.withheld, p.contract_value)} |",
+              f"| Certified for payment (billed - withheld) | {rs(p.certified)} | {pct(p.certified, p.contract_value)} |"]
+    L += [f"| Retention held | {rs(p.retention)} | |",
+          f"| Income tax deducted | {rs(p.tax)} | |"]
+    if p.other_ded:
+        L.append(f"| Other deductions (recoveries) | {rs(p.other_ded)} | |")
+    L += [
           f"| Net certified | {rs(p.net_certified)} | |",
           f"| Received | {rs(p.received)} | |",
           f"| Outstanding (net certified - received) | {rs(p.outstanding)} | |"]
 
     L += ["", "## Bills", ""]
     if p.bills:
-        L += ["| Bill | Title | Measured | Status | Gross to date | This bill | Retention | Tax | Net payable |",
-              "|---|---|---|---|---:|---:|---:|---:|---:|"]
+        L += ["| Bill | Title | Measured | Status | Gross to date | Withheld to date | This bill | Retention | Tax | Other deductions | Net payable |",
+              "|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|"]
         for b in p.bills:
             s = b.get("stated") or {}
             d = s.get("deductions") or {}
             L.append(f"| {b['number']} | {md_cell(b.get('title'))} | {fmt_date(b.get('measurement_date'))} | "
-                     f"{b.get('status', '')} | {rs(b['gross_to_date'])} | {rs(num(s.get('this_bill')))} | "
-                     f"{rs(num(d.get('retention')))} | {rs(num(d.get('income_tax')))} | {rs(num(s.get('net_payable')))} |")
+                     f"{b.get('status', '')} | {rs(b['gross_to_date'])} | {rs(num(s.get('withheld_to_date')))} | "
+                     f"{rs(num(s.get('this_bill')))} | {rs(num(d.get('retention')))} | {rs(num(d.get('income_tax')))} | "
+                     f"{rs(b['other_ded'] or None)} | {rs(num(s.get('net_payable')))} |")
     else:
         L.append("No bills yet.")
 
@@ -299,13 +325,35 @@ def index_page(projects):
          "| Project | Client | Status | Contract value | Billed | % | Pending to bill | Retention held | Outstanding |",
          "|---|---|---|---:|---:|---:|---:|---:|---:|"]
     tot = dict(cv=0, b=0, p=0, r=0, o=0)
-    for p in projects:
+
+    def row(p):
         m = p.meta
-        L.append(f"| [{md_cell(m.get('short_name') or m.get('name'))}]({p.slug}) | {md_cell(m.get('client'))} | "
-                 f"{m.get('status', '')} | {rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | "
-                 f"{rs(p.pending)} | {rs(p.retention)} | {rs(p.outstanding)} |")
-        tot["cv"] += p.contract_value; tot["b"] += p.billed; tot["p"] += p.pending
-        tot["r"] += p.retention; tot["o"] += p.outstanding
+        name = md_cell(m.get('short_name') or m.get('name'))
+        if m.get("programme"):
+            name = "└ " + name
+        return (f"| [{name}]({p.slug}) | {md_cell(m.get('client'))} | "
+                f"{m.get('status', '')} | {rs(p.contract_value)} | {rs(p.billed)} | {pct(p.billed, p.contract_value)} | "
+                f"{rs(p.pending)} | {rs(p.retention)} | {rs(p.outstanding)} |")
+
+    # agreements in one programme (several contracts on one site) are listed together under a subtotal
+    groups = {}
+    for p in projects:
+        groups.setdefault(p.meta.get("programme") or "", []).append(p)
+    keys = sorted({p.meta.get("programme") or p.slug for p in projects}, key=str.lower)
+    for key in keys:
+        if key in groups and key:
+            ps = groups[key]
+            g = lambda f: sum(f(p) for p in ps)
+            cv, bl = g(lambda p: p.contract_value), g(lambda p: p.billed)
+            L.append(f"| **{md_cell(key)}** ({len(ps)} agreements) | {md_cell(ps[0].meta.get('client'))} | | "
+                     f"**{rs(cv)}** | **{rs(bl)}** | {pct(bl, cv)} | **{rs(g(lambda p: p.pending))}** | "
+                     f"**{rs(g(lambda p: p.retention))}** | **{rs(g(lambda p: p.outstanding))}** |")
+        else:
+            ps = [p for p in groups.get("", []) if p.slug == key]
+        for p in ps:
+            L.append(row(p))
+            tot["cv"] += p.contract_value; tot["b"] += p.billed; tot["p"] += p.pending
+            tot["r"] += p.retention; tot["o"] += p.outstanding
     L.append(f"| **Total** | | | **{rs(tot['cv'])}** | **{rs(tot['b'])}** | {pct(tot['b'], tot['cv'])} | "
              f"**{rs(tot['p'])}** | **{rs(tot['r'])}** | **{rs(tot['o'])}** |")
     L += ["", f"_Generated on {date.today().strftime('%d-%m-%Y')}._"]

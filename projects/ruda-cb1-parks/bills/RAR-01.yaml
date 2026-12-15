@@ -1,0 +1,19 @@
+number: RAR-01
+title: RAR No.01 - 70% against approved check requests
+type: measured
+measurement_date:
+submitted_date:
+certified_date:
+status: TODO                   # Draft | Submitted | Certified | Paid | Part Paid
+stated:
+  gross_to_date: 8535899.52    # 100% work done
+  withheld_to_date: 2560769.86 # 30% held
+  previous: 0
+  this_bill: 5975129.66
+  deductions:
+    retention: 298756.48
+    contingent_bill_recovery: 2500000
+  net_payable: 3176373.18
+notes:
+  - "Rs 2,500,000 contingent bill (paid earlier against plantation work) recovered here."
+  - "RAR header shows 'Estimated value 12.799 Million' and says 'upto RAR # 03'; both copied from the plantation RAR. This is the first parks RAR."

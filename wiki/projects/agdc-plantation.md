@@ -29,9 +29,9 @@
 
 ## Bills
 
-| Bill | Title | Measured | Status | Gross to date | This bill | Retention | Tax | Net payable |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| INV-01 | Project status report - total invoice to date | - | TODO | 2,143,500 | - | - | - | - |
+| Bill | Title | Measured | Status | Gross to date | Withheld to date | This bill | Retention | Tax | Other deductions | Net payable |
+|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| INV-01 | Project status report - total invoice to date | - | TODO | 2,143,500 | - | - | - | - | - | - |
 
 ## Items
 

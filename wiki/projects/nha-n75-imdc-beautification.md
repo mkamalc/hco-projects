@@ -32,9 +32,9 @@
 
 ## Bills
 
-| Bill | Title | Measured | Status | Gross to date | This bill | Retention | Tax | Net payable |
-|---|---|---|---|---:|---:|---:|---:|---:|
-| IPC-03 | 3rd Running Bill - Provisional Payment No-01 | 22-08-2025 | Submitted | 227,936,218 | 104,003,490 | 5,200,175 | 2,964,099 | 95,839,216 |
+| Bill | Title | Measured | Status | Gross to date | Withheld to date | This bill | Retention | Tax | Other deductions | Net payable |
+|---|---|---|---|---:|---:|---:|---:|---:|---:|---:|
+| IPC-03 | 3rd Running Bill - Provisional Payment No-01 | 22-08-2025 | Submitted | 227,936,218 | - | 104,003,490 | 5,200,175 | 2,964,099 | - | 95,839,216 |
 
 ## Items
 

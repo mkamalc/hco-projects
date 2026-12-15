@@ -1,0 +1,36 @@
+id: RUDA-CB1-GARD
+name: RUDA Chahar Bagh Phase-I - Gardeners (Maintenance)
+short_name: CB-I Gardeners (Petty 75)
+programme: RUDA CB-I Infrastructure (Chahar Bagh Phase-I)
+status: In Progress
+division: Maintenance & Rental
+erpnext_project: TODO
+client: National Logistics Cell (NLC)
+client_office: PMU NLC Chahar Bagh Ph-I / HQ PD Centre NLC, Thokar Niaz Baig, Lahore
+end_client: Ravi Urban Development Authority (RUDA); consultant NESPAK
+contractor: M/s Horti Group (subcontractor to NLC)
+our_role: Subcontractor
+location: Infrastructure Development Works, Chahar Bagh Phase-I, RUDA, Lahore
+
+contract:
+  number: C/22/P0460/ChaharBagh Scheme Lhr Petty-75
+  tender_number:
+  agreement_date:
+  commencement_date: 2026-04-30
+  completion_date:
+  adjustments: []
+  contract_value: 14400000     # 'Estimated value of work ordered' on RAR-01
+  boq_basis: "RAR rate (NLC 60,000 less 20% = 48,000 per gardener). Quantity back-calculated from the 14.4M CA value."
+
+terms:
+  retention_percent: 5
+  income_tax_percent:
+  billing: NLC pays 70% against approved check requests and the 30% balance once RUDA certifies
+
+payments_received: []
+
+documents:
+  - "RAR No.01 Gardeners (NLC_RUDA / 75 - 1 Petty.xlsx). No agreement copy received."
+
+notes:
+  - "No signed agreement for Petty-75 was in the files. Quantity (300 gardener-months) is the CA value 14.4M divided by 48,000; confirm the number of gardeners and months with NLC."

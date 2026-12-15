@@ -1,0 +1,23 @@
+number: RAR-02
+title: RAR No.02 - 100% against IPC-19 (re-rated at NLC rate less 20%)
+type: measured
+measurement_date:
+submitted_date:
+certified_date:
+status: Paid
+stated:
+  gross_to_date: 7836067.20
+  withheld_to_date: 0
+  previous: 7366814
+  this_bill: 469253.20
+  deductions:
+    retention: 23463.36
+    electricity_recovery: 132954
+  net_payable: 312835.84
+  to_date:
+    retention: 391803.36
+    income_tax: 0
+    other_deductions: 207249
+    previous_payments: 6924179
+notes:
+  - "Quantities are exactly those RUDA certified to NLC in IPC-19 (Rs 9,795,084 at NLC rates; Horti share 20% below = 7,836,067)."

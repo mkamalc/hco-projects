@@ -1,0 +1,25 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes,revised_qty
+1,Plantation Works (Schedule A),1,"Silver ragwort (Jacobaea maritima) 12""",Nos,4000,172.8,691200,Agreement rate 250; NLC rate 216,
+2,Plantation Works (Schedule A),2,"The Jasmine (Murraya paniculata) 12""",Nos,3000,144,432000,Agreement rate 250; NLC rate 180,7369
+3,Plantation Works (Schedule A),3,"Ruellia (Ruellia tuberosa) 10""",Nos,3000,67.2,201600,Agreement rate 100; NLC rate 84,
+4,Plantation Works (Schedule A),4,"Ficus Golden (Ficus benjamina) 12""",Nos,6000,144,864000,Agreement rate 250; NLC rate 180,6795
+5,Plantation Works (Schedule A),5,"Phoenix Palm (Phoenix canariensis) 18""",Nos,200,1440,288000,Agreement rate 1500; NLC rate 1800,369
+6,Plantation Works (Schedule A),6,"Terminalia (Terminalia catappa) 18""",Nos,75,1344,100800,Agreement rate 1500; NLC rate 1680,
+7,Plantation Works (Schedule A),7,"Marwa (Murraya paniculata) 12""",Nos,1000,172.8,172800,Agreement rate 250; NLC rate 216,
+8,Plantation Works (Schedule A),8,"Jatropha Black (Jatropha integerrima) 12""",Nos,1000,172.8,172800,Agreement rate 250; NLC rate 216,
+9,Plantation Works (Schedule A),9,"Euphorbia 12""",Nos,2000,172.8,345600,Agreement rate 250; NLC rate 216,7490
+10,Plantation Works (Schedule A),10,"Gul-e-Cheen (Plumeria / Frangipani) 18""",Nos,60,1728,103680,Agreement rate 2000; NLC rate 2160,123
+11,Plantation Works (Schedule A),11,"Lagerstroemia (Lagerstroemia speciosa) 12""",Nos,200,192,38400,Agreement rate 250; NLC rate 240,
+12,Plantation Works (Schedule A),12,Fine Dhaka Grass (carpet),Sft,150000,17.28,2592000,Agreement rate 18; NLC rate 21.6,154405
+13,Plantation Works (Schedule A),13,"Cassia Nodosa (Cassia javanica) 24""",Nos,42,7680,322560,Agreement rate 8000; NLC rate 9600,
+14,Plantation Works (Schedule A),14,"Copernicia 36""",Nos,44,17280,760320,Agreement rate 25000; NLC rate 21600,
+15,Plantation Works (Schedule A),15,"Ficus Amstel King 24""",Nos,11,2400,26400,Agreement rate 2500; NLC rate 3000,
+16,Plantation Works (Schedule A),16,"Ficus Cone (Ficus diversifolia) 18""",Nos,100,2400,240000,Agreement rate 2500; NLC rate 3000,
+17,Plantation Works (Schedule A),17,"Foxtail Palm (Wodyetia bifurcata) 24""",Nos,8,2400,19200,Agreement rate 2500; NLC rate 3000,
+18,Plantation Works (Schedule A),18,Seasonal flowers,Nos,25000,14.4,360000,Agreement rate 15 per pb; NLC rate 18,90424
+19,Plantation Works (Schedule A),19,Water pipe,Kg,39.25,1152,45216,Agreement rate 1500; NLC rate 1440,
+20,Plantation Works (Schedule A),20,Labour charges for development,Sft,75000,14.4,1080000,Agreement rate 15; NLC rate 18 (RAR unit Nos),
+21,Plantation Works (Schedule A),21,"Ficus Spiral 24""",Nos,25,8160,204000,Agreement rate 8500; NLC rate 10200,140
+22,Plantation Works (Schedule A),22,"Ficus Cone 24""",Nos,25,8160,204000,Agreement rate 8500; NLC rate 10200,115
+23,Plantation Works (Schedule A),23,"Ficus Grill 24""",Nos,25,11520,288000,Agreement rate 25000; NLC rate 14400,
+24,Plantation Works (Schedule A),24,"Ficus Topiary 24""",Nos,25,8640,216000,Agreement rate 25000; NLC rate 10800,179

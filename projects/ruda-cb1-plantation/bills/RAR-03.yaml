@@ -1,0 +1,22 @@
+number: RAR-03
+title: RAR No.03 - 70% against approved check requests
+type: measured
+measurement_date:
+submitted_date: 2026-05-01     # submitted to HQ PD Centre NLC in May 2026 (letter 60707/SDO/Chaharbagh/NLC)
+certified_date:
+status: Submitted
+stated:
+  gross_to_date: 13175054.40   # 100% work done up to RAR-03
+  withheld_to_date: 1601696.16 # 30% of this RAR's new work (5,338,987)
+  previous: 7836067.20
+  this_bill: 3737291.04
+  deductions:
+    retention: 186864.55
+  net_payable: 3550426.49
+  to_date:
+    retention: 578667.91
+    income_tax: 0
+    other_deductions: 207249
+    previous_payments: 7237014.84
+notes:
+  - "PMU NLC minute sheet reports progress 99% and recommends 100% payment so the completion certificate can be obtained from RUDA."

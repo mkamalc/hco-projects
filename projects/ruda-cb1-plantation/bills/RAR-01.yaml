@@ -1,0 +1,25 @@
+number: RAR-01
+title: RAR No.01 - 70% work done against check requests (at agreement rates)
+type: measured                 # no item CSV: this RAR was valued at the agreement rates, not the RAR rates used in boq.csv
+measurement_date:
+submitted_date:
+certified_date:
+status: Paid
+mb_reference:
+stated:
+  gross_to_date: 10619690      # 100% work done at agreement rates
+  withheld_to_date: 3185907    # 30% held
+  previous: 0
+  this_bill: 7433783           # 70% certified
+  deductions:
+    retention: 371689.15
+    electricity_recovery: 74295
+  net_payable: 6987798.85
+  to_date:
+    retention: 371689.15
+    income_tax: 0
+    other_deductions: 74295
+    previous_payments: 0
+notes:
+  - "RAR-01 was valued at the agreement rates (e.g. Jasmine 250). From RAR-02 NLC re-rated all work at its client (IPC-19) rate less 20% (Jasmine 144), so the 100% value dropped from 10,619,690 to 7,836,067."
+  - "Paid 6,924,179 against a net of 6,987,799 (per RAR-03 'previous payment' line less RAR-02 payment)."

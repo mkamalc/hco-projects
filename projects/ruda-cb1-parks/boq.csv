@@ -1,0 +1,8 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+1,Parks Development,1,Loose grass,Sft,175355.5,9.6,1683412.8,Agreement rate 10; NLC rate 12
+2,Parks Development,2,Sod grassing,Sft,175355.5,17.28,3030143.04,Agreement rate 18; NLC rate 21.6
+3,Parks Development,3,"Shrubs 18"" (Jatropha, Murraya, Cassia glauca, Tecoma stans, Chandni, Lagerstroemia, Plumeria)",Nos,2000,1440,2880000,Agreement rate 1500; NLC rate 1800
+4,Parks Development,4,"Shrubs 12"" (same species)",Nos,3000,163.2,489600,Agreement rate 250; NLC rate 204
+5,Parks Development,5,"Ficus Spiral 24""",Nos,60,8160,489600,Agreement rate 8500; NLC rate 10200
+6,Parks Development,6,"Ficus Cone 24""",Nos,60,8160,489600,Agreement rate 8500; NLC rate 10200
+7,Parks Development,7,Development charges,Sft,350711,14.4,5050238.4,Agreement rate 15; NLC rate 18
