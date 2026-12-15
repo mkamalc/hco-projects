@@ -1,0 +1,13 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes,revised_qty
+A-1,A - Schedule A (Plantation),1,Date Palm 10 ft,Nos,59,15000,885000,,53
+A-2,A - Schedule A (Plantation),2,Kachnar 6 ft,Nos,16,2500,40000,,17
+A-3,A - Schedule A (Plantation),3,Amaltas 6 ft,Nos,15,2500,37500,,16
+A-4,A - Schedule A (Plantation),4,China Doll 10 ft,Nos,31,2500,77500,,22
+A-5,A - Schedule A (Plantation),5,Cassia Nodosa 6 ft,Nos,14,10000,140000,,10
+A-6,A - Schedule A (Plantation),6,Darek 6 ft,Nos,46,2000,92000,,44
+A-7,A - Schedule A (Plantation),7,Gulmohar 6 ft,Nos,4,3500,14000,,4
+A-8,A - Schedule A (Plantation),8,Banyan Tree 6 ft,Nos,1,2500,2500,,1
+A-9,A - Schedule A (Plantation),9,Lemon Tree 2 ft,Nos,12,2000,24000,,12
+A-10,A - Schedule A (Plantation),10,Orange Tree 2 ft,Nos,12,2000,24000,,12
+M-11,B - Schedule A / Maintenance,10,Maintenance charges,Month,12,100000,1200000,,12
+X-12,C - Extra Work,11,Plantation at Podium and Courtyard,LS,0,85000,0,Extra work - not in original contract,1

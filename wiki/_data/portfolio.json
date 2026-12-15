@@ -1,5 +1,33 @@
 [
   {
+    "slug": "agdc-plantation",
+    "id": "AGDC",
+    "name": "AGDC Plantation",
+    "client": "TODO",
+    "status": "In Progress",
+    "our_role": "TODO",
+    "erpnext_project": "TODO",
+    "original_contract_value": 2512500,
+    "contract_value": 2470000,
+    "boq_total": 2470000,
+    "billed_to_date": 2143500,
+    "pending_to_bill": 326500,
+    "retention_held": 0,
+    "income_tax_deducted": 0,
+    "net_certified": 0,
+    "received": 0,
+    "outstanding": 0,
+    "bills": [
+      "INV-01"
+    ],
+    "items": 12,
+    "errors": [],
+    "warnings": [
+      "Contract value stated 2,512,500 but BOQ x adjustments = 2,536,500",
+      "INV-01: item quantities give 2,167,500, bill states 2,143,500"
+    ]
+  },
+  {
     "slug": "nha-n75-imdc-beautification",
     "id": "NHA-N75-IMDC",
     "name": "NHA N-75 IMDC Beautification",
@@ -7,6 +35,7 @@
     "status": "In Progress",
     "our_role": "TODO",
     "erpnext_project": "TODO",
+    "original_contract_value": 388795612,
     "contract_value": 388795612,
     "boq_total": 356039938,
     "billed_to_date": 227936218,
@@ -33,6 +62,7 @@
     "status": "Awarded",
     "our_role": "Main Contractor",
     "erpnext_project": "TODO",
+    "original_contract_value": 47832600,
     "contract_value": 47832600,
     "boq_total": 47832600,
     "billed_to_date": 0,
@@ -55,6 +85,7 @@
     "status": "Awarded",
     "our_role": "JV Partner",
     "erpnext_project": "TODO",
+    "original_contract_value": 14097819,
     "contract_value": 14097819,
     "boq_total": 13426494,
     "billed_to_date": 0,
@@ -68,5 +99,33 @@
     "items": 30,
     "errors": [],
     "warnings": []
+  },
+  {
+    "slug": "ticer-plantation",
+    "id": "TICER",
+    "name": "TICER Plantation",
+    "client": "TODO",
+    "status": "In Progress",
+    "our_role": "TODO",
+    "erpnext_project": "TODO",
+    "original_contract_value": 6450500,
+    "contract_value": 5119250,
+    "boq_total": 5119250,
+    "billed_to_date": 4396250,
+    "pending_to_bill": 723000,
+    "retention_held": 0,
+    "income_tax_deducted": 0,
+    "net_certified": 0,
+    "received": 0,
+    "outstanding": 0,
+    "bills": [
+      "INV-01"
+    ],
+    "items": 11,
+    "errors": [],
+    "warnings": [
+      "INV-01: A-5 billed 27 Nos exceeds BOQ qty 23",
+      "INV-01: A-9 billed 16 Nos exceeds BOQ qty 14"
+    ]
   }
 ]

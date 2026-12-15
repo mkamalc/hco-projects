@@ -1,0 +1,36 @@
+id: TICER
+name: TICER - Plantation and Maintenance
+short_name: TICER Plantation
+status: In Progress            # Tender | Awarded | In Progress | Defect Liability | Closed
+division: TODO
+erpnext_project: TODO
+client: TODO
+client_office:
+contractor: M/s Horti Group
+our_role: TODO
+location: TODO
+
+contract:
+  number:
+  tender_number:
+  agreement_date:
+  commencement_date:
+  completion_date:
+  adjustments: []
+  contract_value: 6450500      # Schedule A 4,650,500 + maintenance 12 x 150,000
+  boq_basis: Schedule A (from project status report)
+
+terms:
+  retention_percent:
+  income_tax_percent:
+  performance_guarantee:
+  defect_liability:
+  liquidated_damages:
+
+payments_received: []
+
+documents:
+  - TICER & AGDC - Project Status Report 1 (page 1)
+
+notes:
+  - "Schedule A quantities were reduced (revised_qty in boq.csv): 4,650,500 down to 3,177,500. Extra work 141,750 for podium and courtyard plantation was added."

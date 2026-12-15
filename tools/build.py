@@ -7,9 +7,10 @@ and write wiki pages (markdown) plus a JSON roll-up.
 
 Layout read from projects/<slug>/:
     project.yaml        contract header, terms, payments received
-    boq.csv             ref,section,item_no,description,unit,qty,rate,amount,notes
+    boq.csv             ref,section,item_no,description,unit,qty,rate,amount,notes[,revised_qty]
+                        revised_qty (optional) = quantity after reductions / variations / extra work
     bills/<NO>.yaml     one per bill (stated figures from the payment certificate)
-    bills/<NO>.csv      ref,qty_to_date   (cumulative, measured bills only)
+    bills/<NO>.csv      ref,qty_to_date[,damaged,remarks]   (cumulative, measured bills only)
 """
 import csv
 import json
@@ -96,8 +97,13 @@ class Project:
                 amount = qty * rate
             elif not close(qty * rate, amount):
                 self.warn(f"BOQ {ref}: qty x rate = {rs(qty * rate)} but amount = {rs(amount)}")
-            items[ref] = dict(r, ref=ref, qty=qty, rate=rate, amount=amount,
-                              qty_billed=0.0, amount_billed=0.0)
+            item = dict(r, ref=ref, qty=qty, rate=rate, amount=amount,
+                        orig_qty=qty, orig_amount=amount, revised=False,
+                        qty_billed=0.0, amount_billed=0.0, damaged=None, remarks="")
+            rq = num(r.get("revised_qty"))
+            if rq is not None and rq != qty:
+                item.update(qty=rq, amount=rq * rate, revised=True)
+            items[ref] = item
         return items
 
     def _load_bills(self):
@@ -115,6 +121,7 @@ class Project:
                         self.err(f"{y.stem}: item {ref} is not in the BOQ")
                         continue
                     b["qty"][ref] = num(r["qty_to_date"]) or 0
+                    b.setdefault("site", {})[ref] = (num(r.get("damaged")), (r.get("remarks") or "").strip())
             bills.append(b)
         return bills
 
@@ -123,14 +130,18 @@ class Project:
     def _compute(self):
         c = self.meta.get("contract") or {}
         self.boq_total = sum(i["amount"] for i in self.items.values())
+        self.boq_original = sum(i["orig_amount"] for i in self.items.values())
+        self.has_revisions = any(i["revised"] for i in self.items.values())
         self.factor = 1.0
         for a in c.get("adjustments") or []:
             self.factor *= 1 + (num(a.get("percent")) or 0) / 100
-        self.value_computed = self.boq_total * self.factor
+        original_computed = self.boq_original * self.factor
         stated = num(c.get("contract_value"))
-        if stated is not None and not close(self.value_computed, stated, tol_abs=2):
-            self.warn(f"Contract value stated {rs(stated)} but BOQ x adjustments = {rs(self.value_computed)}")
-        self.contract_value = stated if stated is not None else self.value_computed
+        if stated is not None and not close(original_computed, stated, tol_abs=2):
+            self.warn(f"Contract value stated {rs(stated)} but BOQ x adjustments = {rs(original_computed)}")
+        self.original_value = stated if stated is not None else original_computed
+        # value used for billed / pending: the revised BOQ when quantities were changed
+        self.contract_value = (self.boq_total * self.factor) if self.has_revisions else self.original_value
 
         self.billed = 0.0
         self.retention = self.tax = self.net_certified = 0.0
@@ -166,6 +177,8 @@ class Project:
             for r, q in last["qty"].items():
                 self.items[r]["qty_billed"] = q
                 self.items[r]["amount_billed"] = q * self.items[r]["rate"]
+            for r, (dmg, rem) in (last.get("site") or {}).items():
+                self.items[r]["damaged"], self.items[r]["remarks"] = dmg, rem
 
         self.pending = self.contract_value - self.billed
         self.received = sum(num(p.get("amount")) or 0 for p in self.meta.get("payments_received") or [])
@@ -181,6 +194,7 @@ class Project:
             "slug": self.slug, "id": m.get("id"), "name": m.get("short_name") or m.get("name"),
             "client": m.get("client"), "status": m.get("status"), "our_role": m.get("our_role"),
             "erpnext_project": m.get("erpnext_project"),
+            "original_contract_value": round(self.original_value),
             "contract_value": round(self.contract_value), "boq_total": round(self.boq_total),
             "billed_to_date": round(self.billed), "pending_to_bill": round(self.pending),
             "retention_held": round(self.retention), "income_tax_deducted": round(self.tax),
@@ -209,10 +223,13 @@ def project_page(p: Project):
             L.append(f"| {k} | {md_cell(v)} |")
 
     L += ["", "## Money (PKR)", "", "| | Amount | % of contract |", "|---|---:|---:|",
-          f"| BOQ total | {rs(p.boq_total)} | |"]
+          f"| BOQ total{' (revised)' if p.has_revisions else ''} | {rs(p.boq_total)} | |"]
     for a in c.get("adjustments") or []:
         L.append(f"| + {md_cell(a.get('name'))} @ {a.get('percent')}% | | |")
-    L += [f"| **Contract value** | **{rs(p.contract_value)}** | 100% |",
+    if p.has_revisions:
+        L += [f"| Original contract value | {rs(p.original_value)} | |",
+              f"| Change from reduced qty / extra work | {rs(p.contract_value - p.original_value)} | |"]
+    L += [f"| **Contract value{' (revised)' if p.has_revisions else ''}** | **{rs(p.contract_value)}** | 100% |",
           f"| Billed to date (gross) | {rs(p.billed)} | {pct(p.billed, p.contract_value)} |",
           f"| **Pending to bill** | **{rs(p.pending)}** | {pct(p.pending, p.contract_value)} |",
           f"| Retention held | {rs(p.retention)} | |",
@@ -242,13 +259,22 @@ def project_page(p: Project):
     for sec, items in sections.items():
         tot = sum(i["amount"] for i in items)
         done = sum(i["amount_billed"] for i in items)
+        site = any(i["damaged"] is not None or i["remarks"] for i in p.items.values())
+        head = "| Item | Description | Unit |" + (" Orig. qty |" if p.has_revisions else "") + \
+               " BOQ qty | Rate | Amount | Billed qty | Billed amount | Pending qty | Done |" + (" Damaged | Remarks |" if site else "")
         L += [f"### {sec}", "", f"Section total {rs(tot)} · billed {rs(done)} ({pct(done, tot)}) · pending {rs(tot - done)}", "",
-              "| Item | Description | Unit | BOQ qty | Rate | Amount | Billed qty | Billed amount | Pending qty | Done |",
-              "|---|---|---|---:|---:|---:|---:|---:|---:|---:|"]
+              head, "|" + "|".join("---" if k < 3 or (site and k >= head.count("|") - 3) else "---:"
+                                   for k in range(head.count("|") - 1)) + "|"]
         for i in items:
-            L.append(f"| {i['item_no'] or i['ref']} | {md_cell(i['description'])} | {i['unit']} | {i['qty']:,.2f} | "
-                     f"{rs(i['rate'], 2)} | {rs(i['amount'])} | {i['qty_billed']:,.2f} | {rs(i['amount_billed'])} | "
-                     f"{i['qty'] - i['qty_billed']:,.2f} | {pct(i['qty_billed'], i['qty'])} |")
+            row = f"| {i['item_no'] or i['ref']} | {md_cell(i['description'])} | {i['unit']} |"
+            if p.has_revisions:
+                row += f" {i['orig_qty']:,.2f} |"
+            row += (f" {i['qty']:,.2f} | {rs(i['rate'], 2)} | {rs(i['amount'])} | {i['qty_billed']:,.2f} | "
+                    f"{rs(i['amount_billed'])} | {i['qty'] - i['qty_billed']:,.2f} | {pct(i['qty_billed'], i['qty'])} |")
+            if site:
+                d = i["damaged"]
+                row += f" {'' if d is None else f'{d:g}'} | {md_cell(i['remarks'])} |"
+            L.append(row)
         L.append("")
 
     t_rows = [(k.replace("_", " ").capitalize(), v) for k, v in t.items() if v not in (None, "") and not isinstance(v, list)]

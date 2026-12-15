@@ -121,4 +121,4 @@ Section total 1,276,750 · billed 0 (0.0%) · pending 1,276,750
 
 - Contract agreement dated 16-06-2026 (12 pages, e-stamp PB-LHR-4F0D924658EB0799)
 
-_Generated from `projects/pef-head-office-landscape/` on 12-12-2026. Edit the data files, not this page._
+_Generated from `projects/pef-head-office-landscape/` on 15-12-2026. Edit the data files, not this page._

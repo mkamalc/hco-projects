@@ -1,0 +1,36 @@
+id: AGDC
+name: AGDC - Plantation and Maintenance
+short_name: AGDC Plantation
+status: In Progress            # Tender | Awarded | In Progress | Defect Liability | Closed
+division: TODO
+erpnext_project: TODO
+client: TODO
+client_office:
+contractor: M/s Horti Group
+our_role: TODO
+location: TODO
+
+contract:
+  number:
+  tender_number:
+  agreement_date:
+  commencement_date:
+  completion_date:
+  adjustments: []
+  contract_value: 2512500      # as printed: Schedule A 1,312,500 + maintenance 12 x 100,000
+  boq_basis: Schedule A (from project status report)
+
+terms:
+  retention_percent:
+  income_tax_percent:
+  performance_guarantee:
+  defect_liability:
+  liquidated_damages:
+
+payments_received: []
+
+documents:
+  - TICER & AGDC - Project Status Report 1 (page 2; the sheet is headed "TICER" but is the AGDC schedule)
+
+notes:
+  - "Schedule A quantities were revised (revised_qty in boq.csv). Kachnar and Amaltas went up by 1, the rest down. Extra work 85,000 for podium and courtyard plantation was added."

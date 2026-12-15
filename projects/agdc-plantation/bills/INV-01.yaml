@@ -1,0 +1,16 @@
+number: INV-01
+title: Project status report - total invoice to date
+type: measured
+measurement_date:
+submitted_date:
+certified_date:
+status: TODO                   # Draft | Submitted | Certified | Paid | Part Paid
+stated:
+  gross_to_date: 2143500       # as printed: Schedule A on site 1,158,500 + maintenance 9 months 900,000 + extra work 85,000
+  previous:
+  this_bill:
+  deductions: {}
+  net_payable:
+notes:
+  - "The sheet's Schedule A totals leave out one Rs 24,000 row (Orange Tree): contract 1,312,500 should be 1,336,500, reduced 1,161,000 should be 1,185,000, on site 1,158,500 should be 1,182,500. The total invoice 2,143,500 looks Rs 24,000 short (2,167,500)."
+  - "Banyan Tree: reduced qty 1, on site 0, but the sheet shows the difference as -1; it should be +1 pending."

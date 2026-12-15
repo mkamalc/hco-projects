@@ -26,14 +26,19 @@ wiki/                            generated — do not edit by hand
    `ref` must be unique in the project; when a client restarts numbering per
    section (NHA "Bill#1 NSI-1", "Bill#2 NSI-1"), prefix it: `B1/NSI-1`.
    Keep `amount` exactly as printed; the build warns where qty × rate disagrees.
-4. `python3 tools/build.py` — it checks that BOQ total × adjustments = contract value.
+4. If quantities are later reduced, increased or extra work is added, keep the
+   original `qty`/`amount` and put the new quantity in an optional `revised_qty`
+   column. Extra work is a row with `qty` 0 and `revised_qty` 1. Contract value and
+   pending then use the revised quantities; the original value is still shown.
+5. `python3 tools/build.py` — it checks that BOQ total × adjustments = contract value.
 
 ## Adding a bill (IPC / running bill)
 
 1. Copy `bills/IPC-01.yaml` → `bills/IPC-0N.yaml`. Copy the payment-certificate
    figures into `stated:` (gross to date, previous, this bill, retention, tax, net).
 2. For measured bills, list each item's **cumulative** quantity to date in
-   `bills/IPC-0N.csv` (only items with quantity). The build recomputes the gross
+   `bills/IPC-0N.csv` (only items with quantity). Optional `damaged` and `remarks`
+   columns carry site status (e.g. plants damaged, held for client go-ahead). The build recomputes the gross
    from these and warns if it doesn't match the bill.
 3. For monthly service contracts (e.g. CBD Route 47), the BOQ has one line
    `Month × rate`; each invoice is a bill whose CSV gives the months billed to date.

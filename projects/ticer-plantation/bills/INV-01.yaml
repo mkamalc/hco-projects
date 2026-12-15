@@ -1,0 +1,16 @@
+number: INV-01
+title: Project status report - total invoice to date
+type: measured
+measurement_date:
+submitted_date:
+certified_date:
+status: TODO                   # Draft | Submitted | Certified | Paid | Part Paid
+stated:
+  gross_to_date: 4396250       # Schedule A on site 2,904,500 + maintenance 9 months 1,350,000 + extra work 141,750
+  previous:
+  this_bill:
+  deductions: {}
+  net_payable:
+notes:
+  - "Cassia Nodosa (27 vs 23) and Orange Tree (16 vs 14) on site exceed the reduced quantity; the extra trees are included in the invoice."
+  - "Date Palm: 18 pending, held due to construction of hostel - go-ahead needed from client."
