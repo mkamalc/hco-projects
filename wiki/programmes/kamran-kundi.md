@@ -1,6 +1,6 @@
 # M/s Kamran Kundi
 
-8 projects. Client: M/s Kamran Kundi.
+7 projects. Client: M/s Kamran Kundi.
 
 All amounts in PKR. 🔴 = no data entered yet.
 
@@ -12,9 +12,8 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [Faizabad Interchange](kk-faizabad-interchange) | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 0 | 16,646,500 | 0 | 16,646,500 |
 | [🔴 Kundi Home](kk-home) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | [I-12 Markaz](kk-i12-markaz) | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 0 | 752,000 | 0 | 752,000 |
-| [NSIT Gate & Centre Median](kk-nsit-gate-median) | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 | 0 | 0 | 0 |
 | [PWD - Assan Markaz](kk-pwd-assan-markaz) | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 0 | 4,648,510 | 0 | 4,648,510 |
-| **Total** | | **36,085,810** | **32,965,810** | 91.4% | **3,120,000** | **0** | **0** | **32,965,810** | **0** | **32,965,810** |
+| **Total** | | **32,965,810** | **32,965,810** | 100.0% | **0** | **0** | **0** | **32,965,810** | **0** | **32,965,810** |
 | Payments received for the whole account, not split by project | | | | | | | | | 23,500,000 | (23,500,000) |
 | **Total after account payments** | | | | | | | | | **23,500,000** | **9,465,810** |
 
@@ -56,10 +55,6 @@ All amounts in PKR. 🔴 = no data entered yet.
 **I-12 Markaz**
 
 - Invoice HG/I/090226/008C (09-02-2026) was for 680,000; the account statement adds labour 40 x 1,800 = 72,000 (752,000). Issue a supplementary invoice for the labour if it is to be claimed.
-
-**NSIT Gate & Centre Median**
-
-- Quotation 161126-008 dated 16-11-2026 is addressed to Maaksons. Filed under Kamran Kundi as instructed; confirm Maaksons is the Kundi entity and whether the quotation was accepted.
 
 **PWD - Assan Markaz**
 

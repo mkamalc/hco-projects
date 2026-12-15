@@ -17,19 +17,19 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ 🔴 NSIT - Convention Centre Office](hcs-lahore/hcs-nsit-convention-centre-office) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 NSIT - Public Realm](hcs-lahore/hcs-nsit-public-realm) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [🔴 Loftex / Ombre Apparel Park](loftex-ombre-apparel-park) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
-| **[M/s Kamran Kundi](kamran-kundi/overview)** (8 projects) | M/s Kamran Kundi | | **36,085,810** | **32,965,810** | 91.4% | **3,120,000** | **0** | **9,465,810** |
+| **[M/s Kamran Kundi](kamran-kundi/overview)** (7 projects) | M/s Kamran Kundi | | **32,965,810** | **32,965,810** | 100.0% | **0** | **0** | **9,465,810** |
 | [└ 🔴 E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ F-9 Park - Gandhara Centre](kamran-kundi/kk-f9-park-gandhara) | M/s Kamran Kundi | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 10,918,800 |
 | [└ Faizabad Interchange](kamran-kundi/kk-faizabad-interchange) | M/s Kamran Kundi | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 16,646,500 |
 | [└ 🔴 Kundi Home](kamran-kundi/kk-home) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ I-12 Markaz](kamran-kundi/kk-i12-markaz) | M/s Kamran Kundi | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 752,000 |
-| [└ NSIT Gate & Centre Median](kamran-kundi/kk-nsit-gate-median) | M/s Kamran Kundi | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 |
 | [└ PWD - Assan Markaz](kamran-kundi/kk-pwd-assan-markaz) | M/s Kamran Kundi | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 4,648,510 |
 | [🔴 NASTP](nastp) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [Naval HQ Islamabad](naval-hq-islamabad) | Naval Headquarters | TODO | 18,465,000 | 18,465,000 | 100.0% | 0 | 0 | 3,165,000 |
 | [NHA Lahore - N-5 Ring Road to Thokar](nha-lahore-n5-ring-road) | National Highway Authority | In Progress | 49,618,532 | 23,784,342 | 47.9% | 25,834,190 | 0 | 9,714,160 |
 | [NHA N-75 IMDC Beautification](nha-n75-imdc-beautification) | National Highway Authority | In Progress | 388,795,612 | 227,936,218 | 58.6% | 160,859,394 | 5,200,175 | 95,839,216 |
+| [NSIT Gate & Centre Median (Makson)](nsit-gate-centre-median) | Makson | Quotation | 3,120,000 | 0 | 0.0% | 3,120,000 | 0 | 0 |
 | [CBD Route 47 Maintenance](pcbdda-cbd-route-47-maintenance) | Punjab Central Business District Development Authority | Awarded | 47,832,600 | 0 | 0.0% | 47,832,600 | 0 | 0 |
 | [PEF Head Office Landscape](pef-head-office-landscape) | Punjab Education Foundation | Defect Liability | 14,097,819 | 12,688,037 | 90.0% | 1,409,782 | 0 | 4,934,237 |
 | **[QABP - Quaid-e-Azam Business Park, Sheikhupura](qabp/overview)** (5 agreements) | National Logistics Cell (NLC) | | **73,471,108** | **16,766,475** | 22.8% | **56,704,633** | **838,324** | **549,588** |

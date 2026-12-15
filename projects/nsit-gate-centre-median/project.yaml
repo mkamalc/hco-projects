@@ -1,0 +1,26 @@
+id: NSIT-GATE-MEDIAN
+name: NSIT - Gate and Centre Median (Makson)
+short_name: NSIT Gate & Centre Median (Makson)
+division: Projects & Development
+erpnext_project: TODO
+client: Makson
+contractor: M/s Horti Group
+our_role: Main Contractor
+status: Quotation
+location: NSIT (city to confirm)
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value: 3120000
+  boq_basis: "Quotation"
+
+terms: {}
+payments_received: []
+
+documents:
+  - Quotation 161126-008 dated 16-11-2026 (to Maaksons)
+
+notes:
+  - "NSIT project; client Makson (spelt 'Maaksons' on the quotation). Quotation 161126-008 dated 16-11-2026 - confirm whether it was accepted."
