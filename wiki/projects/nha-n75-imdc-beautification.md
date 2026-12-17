@@ -144,4 +144,4 @@ Section total 22,022,500 · billed 5,451,200 (24.8%) · pending 16,571,300
 
 - 3rd Running Bill (IPC-03, Provisional Payment No-01), MB No. 6977
 
-_Generated from `projects/nha-n75-imdc-beautification/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/nha-n75-imdc-beautification/` on 17-12-2026. Edit the data files, not this page._

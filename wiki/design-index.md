@@ -9,4 +9,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [Veranda Executive](design-veranda-executive) | Veranda Executive | Proposal | 1,250,000 | 0 | 0.0% | 1,250,000 | 0 | 0 |
 | **Total** | | | **1,900,000** | **0** | 0.0% | **1,900,000** | **0** | **0** |
 
-_Generated on 15-12-2026._
+_Generated on 17-12-2026._

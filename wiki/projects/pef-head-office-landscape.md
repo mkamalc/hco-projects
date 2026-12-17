@@ -131,4 +131,4 @@ Section total 1,276,750 · billed 1,149,075 (90.0%) · pending 127,675
 - Invoice and sales tax invoice NCHS/PEF/18 0927/008S (milestone 3, 35%)
 - Contract agreement dated 16-06-2026 (12 pages, e-stamp PB-LHR-4F0D924658EB0799)
 
-_Generated from `projects/pef-head-office-landscape/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/pef-head-office-landscape/` on 17-12-2026. Edit the data files, not this page._

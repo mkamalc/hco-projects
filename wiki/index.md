@@ -17,12 +17,12 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ 🔴 NSIT - Convention Centre Office](hcs-lahore/hcs-nsit-convention-centre-office) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 NSIT - Public Realm](hcs-lahore/hcs-nsit-public-realm) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [🔴 Loftex / Ombre Apparel Park](loftex-ombre-apparel-park) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
-| **[M/s Kamran Kundi](kamran-kundi/overview)** (7 projects) | M/s Kamran Kundi | | **32,965,810** | **32,965,810** | 100.0% | **0** | **0** | **9,465,810** |
+| **[M/s Kamran Kundi](kamran-kundi/overview)** (7 projects) | M/s Kamran Kundi | | **35,075,310** | **32,965,810** | 94.0% | **2,109,500** | **0** | **9,465,810** |
 | [└ 🔴 E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ F-9 Park - Gandhara Centre](kamran-kundi/kk-f9-park-gandhara) | M/s Kamran Kundi | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 10,918,800 |
 | [└ Faizabad Interchange](kamran-kundi/kk-faizabad-interchange) | M/s Kamran Kundi | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 16,646,500 |
-| [└ 🔴 Kundi Home](kamran-kundi/kk-home) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ Kundi House (F-11)](kamran-kundi/kk-home) | M/s Kamran Kundi | Pending rate confirmation | 2,109,500 | 0 | 0.0% | 2,109,500 | 0 | 0 |
 | [└ I-12 Markaz](kamran-kundi/kk-i12-markaz) | M/s Kamran Kundi | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 752,000 |
 | [└ PWD - Assan Markaz](kamran-kundi/kk-pwd-assan-markaz) | M/s Kamran Kundi | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 4,648,510 |
 | [NASTP](nastp) | MIDJAC | In Progress | 18,470,772 | 18,470,772 | 100.0% | 0 | 0 | 18,470,772 |
@@ -45,6 +45,6 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [🔴 Supreme Court of Pakistan](supreme-court-of-pakistan) | Supreme Court of Pakistan | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **716,008,770** | **389,050,358** | 54.3% | **326,958,412** | **7,178,003** | **156,080,103** |
+| **Total** | | | **718,118,270** | **389,050,358** | 54.2% | **329,067,912** | **7,178,003** | **156,080,103** |
 
-_Generated on 15-12-2026._
+_Generated on 17-12-2026._

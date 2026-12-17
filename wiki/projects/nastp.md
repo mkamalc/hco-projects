@@ -134,4 +134,4 @@ Section total 4,443,955 · billed 4,443,955 (100.0%) · pending 0
 
 - IPC-01 (resubmission), 28-11-2026: Soil and Malba workbook with summary, five abstracts and rate analysis of additional items
 
-_Generated from `projects/nastp/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/nastp/` on 17-12-2026. Edit the data files, not this page._

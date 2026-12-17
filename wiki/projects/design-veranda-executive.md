@@ -66,4 +66,4 @@ Section total 1,250,000 · billed 0 (0.0%) · pending 1,250,000
 
 - Design fee proposal HG/DES/011026/008 dated 01-10-2026 (4 pages)
 
-_Generated from `projects/design-veranda-executive/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/design-veranda-executive/` on 17-12-2026. Edit the data files, not this page._

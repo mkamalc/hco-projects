@@ -71,4 +71,4 @@ Section total (1,000,000) · billed (1,000,000) (100.0%) · pending 0
 
 - Invoice HG/1012/26 dated 10-12-2026 (photo)
 
-_Generated from `projects/naval-hq-islamabad/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/naval-hq-islamabad/` on 17-12-2026. Edit the data files, not this page._

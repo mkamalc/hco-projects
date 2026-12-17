@@ -10,10 +10,10 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [🔴 F-6](kk-f6) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | [F-9 Park - Gandhara Centre](kk-f9-park-gandhara) | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 0 | 10,918,800 | 0 | 10,918,800 |
 | [Faizabad Interchange](kk-faizabad-interchange) | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 0 | 16,646,500 | 0 | 16,646,500 |
-| [🔴 Kundi Home](kk-home) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
+| [Kundi House (F-11)](kk-home) | Pending rate confirmation | 2,109,500 | 0 | 0.0% | 2,109,500 | 0 | 0 | 0 | 0 | 0 |
 | [I-12 Markaz](kk-i12-markaz) | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 0 | 752,000 | 0 | 752,000 |
 | [PWD - Assan Markaz](kk-pwd-assan-markaz) | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 0 | 4,648,510 | 0 | 4,648,510 |
-| **Total** | | **32,965,810** | **32,965,810** | 100.0% | **0** | **0** | **0** | **32,965,810** | **0** | **32,965,810** |
+| **Total** | | **35,075,310** | **32,965,810** | 94.0% | **2,109,500** | **0** | **0** | **32,965,810** | **0** | **32,965,810** |
 | Payments received for the whole account, not split by project | | | | | | | | | 23,500,000 | (23,500,000) |
 | **Total after account payments** | | | | | | | | | **23,500,000** | **9,465,810** |
 
@@ -47,10 +47,12 @@ All amounts in PKR. 🔴 = no data entered yet.
 - Running bill HG/I/090226/008D (09-02-2026) was for 18,000,350; the account statement carries 16,646,500. The difference (1,353,850) is landscape labour 200,000 sft @ 5 instead of 208,425 @ 10, and grass 200,000 sft instead of 208,425. The BOQ here follows the statement; confirm which was agreed.
 - Running bill: the full scope / contract value is not known, so contract value = billed to date.
 
-**🔴 Kundi Home**
+**Kundi House (F-11)**
 
-- 🔴 No data yet: details to follow.
-- Details not yet received: add the quotation / work order, BOQ and bills when available.
+- Invoice of 16-12-2026 (Rs 2,109,500) is provisional and internal: rates are pending confirmation from Mustafa Kamal. It is NOT entered as a bill, so it is not counted as billed or outstanding. Enter it as a bill once the rates are confirmed and it is issued to the client.
+- Cone Ficus is charged at 5,500 for all three sizes (36, 24 and 18 in). Confirm the size-wise rates.
+- Artificial plants (600,000) and labour (350,000) are lump sums with no quantity.
+- Sizes on the invoice are written with a foot mark (36', 24'...); read here as pot sizes in inches.
 
 **I-12 Markaz**
 
@@ -60,4 +62,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 - Invoice HG/I/090226/008A (09-02-2026) was for 4,649,110 with grass 18,862 sft; the account statement has 18,842 sft (4,648,510). Rs 600 difference.
 
-_Generated on 15-12-2026. Each project has its own page with items and bills._
+_Generated on 17-12-2026. Each project has its own page with items and bills._

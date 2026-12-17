@@ -82,4 +82,4 @@ Section total 14,112,594 · billed 8,535,900 (60.5%) · pending 5,576,695
 - Petty agreement NLC x Horti Group, 14,940,619 (photos; the scope page is not clearly paired with a cover - probably Part A / Petty 55)
 - RAR No.01 Parks (NLC_RUDA / Petty-57)
 
-_Generated from `projects/ruda-cb1-parks/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/ruda-cb1-parks/` on 17-12-2026. Edit the data files, not this page._

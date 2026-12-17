@@ -39,4 +39,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 - 🔴 No data yet: Final bill to be added.
 - Under HCS - Lahore (NSIT is in Lahore).
 
-_Generated on 15-12-2026. Each project has its own page with items and bills._
+_Generated on 17-12-2026. Each project has its own page with items and bills._

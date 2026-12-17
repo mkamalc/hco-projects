@@ -82,4 +82,4 @@ Section total 85,000 · billed 85,000 (100.0%) · pending 0
 
 - TICER & AGDC - Project Status Report 1 (page 2; the sheet is headed "TICER" but is the AGDC schedule)
 
-_Generated from `projects/agdc-plantation/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/agdc-plantation/` on 17-12-2026. Edit the data files, not this page._

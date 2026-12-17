@@ -67,4 +67,4 @@ Section total 10,918,800 · billed 10,918,800 (100.0%) · pending 0
 - Running bill HG/I/090226/008B dated 09-02-2026
 - Kundi Sb account statement
 
-_Generated from `projects/kk-f9-park-gandhara/` on 15-12-2026. Edit the data files, not this page._
+_Generated from `projects/kk-f9-park-gandhara/` on 17-12-2026. Edit the data files, not this page._

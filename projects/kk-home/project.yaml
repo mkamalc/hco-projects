@@ -1,6 +1,6 @@
 id: KK-HOME
-name: Kamran Kundi Home
-short_name: Kundi Home
+name: Kamran House (Kundi House), F-11 Islamabad - Landscape
+short_name: Kundi House (F-11)
 programme: M/s Kamran Kundi
 programme_slug: kamran-kundi
 division: Projects & Development
@@ -8,20 +8,24 @@ erpnext_project: TODO
 client: M/s Kamran Kundi
 contractor: M/s Horti Group
 our_role: Main Contractor
-status: TODO
-location: TODO
+status: Pending rate confirmation
+location: F-11, Islamabad
 
 contract:
   number:
   agreement_date:
   adjustments: []
-  contract_value: 0
-  boq_basis: "Quotation"
+  contract_value:
+  boq_basis: "Provisional internal invoice 16-12-2026 (rates pending confirmation)"
 
 terms: {}
 payments_received: []   # account-level receipts are in projects/_programmes/kamran-kundi.yaml
 
-documents: []
+documents:
+  - "Provisional internal invoice dated 16-12-2026, Rs 2,109,500 (number partly hidden by the logo; reads 1613)"
 
 notes:
-  - "Details not yet received: add the quotation / work order, BOQ and bills when available."
+  - "Invoice of 16-12-2026 (Rs 2,109,500) is provisional and internal: rates are pending confirmation from Mustafa Kamal. It is NOT entered as a bill, so it is not counted as billed or outstanding. Enter it as a bill once the rates are confirmed and it is issued to the client."
+  - "Cone Ficus is charged at 5,500 for all three sizes (36, 24 and 18 in). Confirm the size-wise rates."
+  - "Artificial plants (600,000) and labour (350,000) are lump sums with no quantity."
+  - "Sizes on the invoice are written with a foot mark (36', 24'...); read here as pot sizes in inches."
