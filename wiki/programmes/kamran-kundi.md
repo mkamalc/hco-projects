@@ -7,15 +7,15 @@ All amounts in PKR. 🔴 = no data entered yet.
 | Project | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | [🔴 E-12](kk-e12) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
-| [F-6 Markaz](kk-f6) | In Progress | 5,827,900 | 5,827,900 | 100.0% | 0 | 0 | 0 | 5,827,900 | 0 | 5,827,900 |
+| [F-6 Markaz](kk-f6) | Pending rate confirmation | 5,827,900 | 0 | 0.0% | 5,827,900 | 0 | 0 | 0 | 0 | 0 |
 | [F-9 Park - Gandhara Centre](kk-f9-park-gandhara) | In Progress | 10,918,800 | 10,918,800 | 100.0% | 0 | 0 | 0 | 10,918,800 | 0 | 10,918,800 |
 | [Faizabad Interchange](kk-faizabad-interchange) | In Progress | 16,646,500 | 16,646,500 | 100.0% | 0 | 0 | 0 | 16,646,500 | 0 | 16,646,500 |
 | [Kundi House (F-11)](kk-home) | Pending rate confirmation | 2,109,500 | 0 | 0.0% | 2,109,500 | 0 | 0 | 0 | 0 | 0 |
 | [I-12 Markaz](kk-i12-markaz) | Completed | 752,000 | 752,000 | 100.0% | 0 | 0 | 0 | 752,000 | 0 | 752,000 |
 | [PWD - Assan Markaz](kk-pwd-assan-markaz) | Completed | 4,648,510 | 4,648,510 | 100.0% | 0 | 0 | 0 | 4,648,510 | 0 | 4,648,510 |
-| **Total** | | **40,903,210** | **38,793,710** | 94.8% | **2,109,500** | **0** | **0** | **38,793,710** | **0** | **38,793,710** |
+| **Total** | | **40,903,210** | **32,965,810** | 80.6% | **7,937,400** | **0** | **0** | **32,965,810** | **0** | **32,965,810** |
 | Payments received for the whole account, not split by project | | | | | | | | | 23,500,000 | (23,500,000) |
-| **Total after account payments** | | | | | | | | | **23,500,000** | **15,293,710** |
+| **Total after account payments** | | | | | | | | | **23,500,000** | **9,465,810** |
 
 | Payment | Date | Amount | Reference |
 |---|---|---:|---|
@@ -35,8 +35,7 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 **F-6 Markaz**
 
-- Not on the Kundi Sb account statement (which covers Faizabad, I-12, F-9 and PWD only), so it adds 5,827,900 to the amount outstanding on the account.
-- Running bill / no contract: contract value = billed to date.
+- Invoice 1612 of 16-12-2026 (Rs 5,827,900) is provisional and internal: rates are pending confirmation from Mustafa Kamal. It is NOT entered as a bill, so it is not counted as billed or outstanding. Enter it as a bill once the rates are confirmed and it is issued to the client.
 - Units are not stated on the invoice: soil (600 @ 60) read as Cft, grass (11,200 @ 27) as Sft, waste removal and water trips as trips. Labour (250,000) is a lump sum.
 
 **F-9 Park - Gandhara Centre**

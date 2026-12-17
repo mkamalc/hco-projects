@@ -8,7 +8,7 @@ erpnext_project: TODO
 client: M/s Kamran Kundi
 contractor: M/s Horti Group
 our_role: Main Contractor
-status: In Progress
+status: Pending rate confirmation
 location: F-6 Markaz, Islamabad
 
 contract:
@@ -16,15 +16,14 @@ contract:
   agreement_date:
   adjustments: []
   contract_value:
-  boq_basis: "Billed items, invoice 1612 (no contract or work order on file)"
+  boq_basis: "Provisional internal invoice 1612 of 16-12-2026 (rates pending confirmation)"
 
 terms: {}
 payments_received: []   # account-level receipts are in projects/_programmes/kamran-kundi.yaml
 
 documents:
-  - "Invoice 1612 dated 16-12-2026, Rs 5,827,900"
+  - "Provisional internal invoice 1612 dated 16-12-2026, Rs 5,827,900"
 
 notes:
-  - "Not on the Kundi Sb account statement (which covers Faizabad, I-12, F-9 and PWD only), so it adds 5,827,900 to the amount outstanding on the account."
-  - "Running bill / no contract: contract value = billed to date."
+  - "Invoice 1612 of 16-12-2026 (Rs 5,827,900) is provisional and internal: rates are pending confirmation from Mustafa Kamal. It is NOT entered as a bill, so it is not counted as billed or outstanding. Enter it as a bill once the rates are confirmed and it is issued to the client."
   - "Units are not stated on the invoice: soil (600 @ 60) read as Cft, grass (11,200 @ 27) as Sft, waste removal and water trips as trips. Labour (250,000) is a lump sum."
