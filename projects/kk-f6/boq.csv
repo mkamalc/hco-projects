@@ -1,1 +1,22 @@
 ref,section,item_no,description,unit,qty,rate,amount,notes
+1,F-6 Markaz,1,Soil,Cft,600,60,36000,Unit not stated on invoice
+2,F-6 Markaz,2,Waste Removal,Trip,20,3500,70000,Unit not stated on invoice
+3,F-6 Markaz,3,"Euphorbia 12""",Nos,4000,300,1200000,
+4,F-6 Markaz,4,"Thai Jasmine 12""",Nos,2400,300,720000,
+5,F-6 Markaz,5,"Topiary 24""",Nos,65,10000,650000,
+6,F-6 Markaz,6,"Lollipop 24""",Nos,47,7000,329000,
+7,F-6 Markaz,7,"Panda 3 Step 24""",Nos,7,7000,49000,
+8,F-6 Markaz,8,"Panda Ball 24""",Nos,44,4500,198000,
+9,F-6 Markaz,9,"Cone Buxar 24""",Nos,22,9500,209000,
+10,F-6 Markaz,10,"Melaluca 18""",Nos,126,1500,189000,
+11,F-6 Markaz,11,"Phoenix Palm 18""",Nos,90,1800,162000,
+12,F-6 Markaz,12,Grass,Sft,11200,27,302400,Unit not stated on invoice
+13,F-6 Markaz,13,"Golden Ficus Ball 18""",Nos,210,1800,378000,
+14,F-6 Markaz,14,"Jatropha 18""",Nos,110,1800,198000,
+15,F-6 Markaz,15,"Alpinia 12""",Nos,620,300,186000,
+16,F-6 Markaz,16,"China Doll 18""",Nos,135,1500,202500,
+17,F-6 Markaz,17,"Ficus Starlight 18""",Nos,76,1500,114000,
+18,F-6 Markaz,18,"Ficus Topiary 36""",Nos,10,25000,250000,
+19,F-6 Markaz,19,"Ficus Grill 24""",Nos,6,15000,90000,
+20,F-6 Markaz,20,Water Trips,Trip,15,3000,45000,
+21,F-6 Markaz,21,Labour Charges,L/S,1,250000,250000,No quantity on invoice

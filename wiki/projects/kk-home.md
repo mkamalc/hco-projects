@@ -77,6 +77,6 @@ Section total 1,207,000 · billed 0 (0.0%) · pending 1,207,000
 
 ## Source documents
 
-- Provisional internal invoice dated 16-12-2026, Rs 2,109,500 (number partly hidden by the logo; reads 1613)
+- Provisional internal invoice dated 16-12-2026, Rs 2,109,500 No. 1613 (partly hidden by the logo; F-6 invoice of the same date is 1612)
 
 _Generated from `projects/kk-home/` on 17-12-2026. Edit the data files, not this page._

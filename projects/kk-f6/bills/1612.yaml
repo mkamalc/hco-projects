@@ -1,0 +1,10 @@
+number: "1612"
+title: "Invoice - F-6 Markaz Islamabad"
+type: measured
+submitted_date: 2026-12-16
+status: Submitted
+stated:
+  gross_to_date: 5827900
+  this_bill: 5827900
+  deductions: {}
+  net_payable: 5827900
