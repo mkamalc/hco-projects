@@ -1,0 +1,11 @@
+number: 161000-001
+title: "Invoice - Irrigation 1 (running)"
+type: measured
+submitted_date: 2026-12-16
+status: Submitted
+stated:
+  gross_to_date: 2507234
+  previous: 0
+  this_bill: 2507234
+  deductions: {}
+  net_payable: 2507234

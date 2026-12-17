@@ -1,0 +1,27 @@
+id: LOFTEX-IRR
+name: "Loftex / Ombre Apparel Park - Irrigation"
+short_name: "Irrigation"
+programme: Loftex / Ombre Apparel Park
+programme_slug: loftex
+status: In Progress
+division: Projects & Development
+erpnext_project: TODO
+client: Ombre (Loftex)
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: Ombre, Lahore
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+  boq_basis: "Items billed in running invoice Irrigation 1 (no contract or BOQ on file)"
+
+terms: {}
+payments_received: []
+documents:
+  - "Invoice - Irrigation 1, No. 161000-001 dated 16-12-2026, Rs 2,507,234"
+notes:
+  - "Running bill: the irrigation contract value is not known, so contract value = billed to date. Update when the contract / BOQ is received."
+  - "Invoice shows no retention or tax deductions."

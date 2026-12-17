@@ -16,7 +16,10 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ 🔴 Green Building](hcs-lahore/hcs-green-building) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 NSIT - Convention Centre Office](hcs-lahore/hcs-nsit-convention-centre-office) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 NSIT - Public Realm](hcs-lahore/hcs-nsit-public-realm) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
-| [🔴 Loftex / Ombre Apparel Park](loftex-ombre-apparel-park) | TODO | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| **[Loftex / Ombre Apparel Park](loftex/overview)** (3 contracts) | Ombre (Loftex) | | **2,507,234** | **2,507,234** | 100.0% | **0** | **0** | **2,507,234** |
+| [└ Irrigation](loftex/loftex-irrigation) | Ombre (Loftex) | In Progress | 2,507,234 | 2,507,234 | 100.0% | 0 | 0 | 2,507,234 |
+| [└ 🔴 Plantation and Grassing](loftex/loftex-plantation-grassing) | Ombre (Loftex) | TODO | 0 | 0 | - | 0 | 0 | 0 |
+| [└ 🔴 Soil Work](loftex/loftex-soil-work) | Ombre (Loftex) | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | **[M/s Kamran Kundi](kamran-kundi/overview)** (7 projects) | M/s Kamran Kundi | | **35,075,310** | **32,965,810** | 94.0% | **2,109,500** | **0** | **9,465,810** |
 | [└ 🔴 E-12](kamran-kundi/kk-e12) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 F-6](kamran-kundi/kk-f6) | M/s Kamran Kundi | TODO | 0 | 0 | - | 0 | 0 | 0 |
@@ -45,6 +48,6 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [🔴 Supreme Court of Pakistan](supreme-court-of-pakistan) | Supreme Court of Pakistan | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **718,118,270** | **389,050,358** | 54.2% | **329,067,912** | **7,178,003** | **156,080,103** |
+| **Total** | | | **720,625,504** | **391,557,592** | 54.3% | **329,067,912** | **7,178,003** | **158,587,337** |
 
 _Generated on 17-12-2026._

@@ -1,0 +1,25 @@
+id: LOFTEX-SOIL
+name: "Loftex / Ombre Apparel Park - Soil Work"
+short_name: "Soil Work"
+programme: Loftex / Ombre Apparel Park
+programme_slug: loftex
+status: TODO
+data_pending: "Invoices to follow."
+division: Projects & Development
+erpnext_project: TODO
+client: Ombre (Loftex)
+contractor: M/s Horti Group
+our_role: Main Contractor
+location: Ombre, Lahore
+
+contract:
+  number:
+  agreement_date:
+  adjustments: []
+  contract_value:
+  boq_basis: "Not yet received"
+
+terms: {}
+payments_received: []
+documents: []
+notes: []

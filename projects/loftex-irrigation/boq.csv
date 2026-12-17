@@ -1,0 +1,5 @@
+ref,section,item_no,description,unit,qty,rate,amount,notes
+1,Irrigation,1,Spray Heads,No,759,2755,2091045,
+2,Irrigation,2,Valve Box,No,49,5775,282975,
+3,Irrigation,3,"PVC Ball Valve Simple 2""",No,46,2803.5,128961,
+4,Irrigation,4,"PVC Ball Valve Simple 1.5""",No,3,1417.5,4253,3 x 1417.5 = 4252.5; invoice rounds to 4253
