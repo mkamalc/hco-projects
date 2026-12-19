@@ -8,7 +8,7 @@
 | Status | TODO |
 | Client | Supreme Court of Pakistan |
 | Our role | Main Contractor |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | Islamabad |
 

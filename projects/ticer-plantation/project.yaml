@@ -2,7 +2,7 @@ id: TICER
 name: TICER - Plantation and Maintenance
 short_name: TICER Plantation
 status: In Progress            # Tender | Awarded | In Progress | Defect Liability | Closed
-division: TODO
+division: Garden Service
 erpnext_project: TODO
 client: TODO
 client_office:

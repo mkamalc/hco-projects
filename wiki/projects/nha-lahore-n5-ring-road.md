@@ -8,7 +8,7 @@
 | Client office | Maintenance Unit Lahore (Deputy Director / Assistant Director Maintenance, Lahore) |
 | Contractor | M/s Habib Engineering Services |
 | Our role | TODO |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | N-5, KM 1230-1245 (NBC & SBC), Ring Road to Thokar Niaz Baig Interchange, Lahore |
 | Contract no. | AFFOR-PW-24-05-01 |

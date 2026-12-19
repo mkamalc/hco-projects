@@ -10,7 +10,7 @@
 | End client | Ravi Urban Development Authority (RUDA); consultant NESPAK |
 | Contractor | M/s Horti Group (subcontractor to NLC) |
 | Our role | Subcontractor |
-| Division | Maintenance & Rental |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | Infrastructure Development Works, Chahar Bagh Phase-I, RUDA, Lahore |
 | Contract no. | C/22/P0460/ChaharBagh Scheme Lhr Petty-75 |

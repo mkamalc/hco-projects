@@ -9,7 +9,7 @@
 | Status | TODO |
 | Client | M/s Kamran Kundi |
 | Our role | Main Contractor |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | TODO |
 

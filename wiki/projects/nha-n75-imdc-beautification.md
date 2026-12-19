@@ -8,7 +8,7 @@
 | Client office | Deputy Director (Maint) Murree |
 | Contractor | M/s NLC Engineers |
 | Our role | TODO |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | KM 00+000 ~ 55+700, IMDC, N-75 |
 | Contract no. | SM-AJK-25-75-04 |
