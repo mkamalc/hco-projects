@@ -8,11 +8,11 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 | Project | Status | Contract value | Billed | % | Pending to bill | Withheld | Retention held | Net certified | Received | Outstanding |
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| [CBD Parking Plaza](hcs-cbd-parking-plaza) | In Progress | 2,235,000 | 2,235,000 | 100.0% | 0 | 0 | 0 | 2,235,000 | 0 | 2,235,000 |
+| [CBD Parking Plaza](hcs-cbd-parking-plaza) | Pending rate confirmation | 3,185,000 | 2,235,000 | 70.2% | 950,000 | 0 | 0 | 2,235,000 | 1,500,000 | 735,000 |
 | [🔴 Green Building](hcs-green-building) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | [🔴 NSIT - Convention Centre Office](hcs-nsit-convention-centre-office) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
 | [🔴 NSIT - Public Realm](hcs-nsit-public-realm) | TODO | 0 | 0 | - | 0 | 0 | 0 | 0 | 0 | 0 |
-| **Total** | | **2,235,000** | **2,235,000** | 100.0% | **0** | **0** | **0** | **2,235,000** | **0** | **2,235,000** |
+| **Total** | | **3,185,000** | **2,235,000** | 70.2% | **950,000** | **0** | **0** | **2,235,000** | **1,500,000** | **735,000** |
 
 ## Account notes
 
@@ -22,8 +22,9 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 **CBD Parking Plaza**
 
-- Running invoice: the next bill should carry the cumulative quantities. Add new items to boq.csv and a new bill (bills/11420-2.yaml + .csv) when it is updated.
-- Payment status not known.
+- Invoice 1926 of 19-12-2026 (cumulative 3,185,000) is pending Mustafa Kamal's approval. It is NOT entered as a bill: billed stays at 2,235,000 (invoice 11420-1) and the extra 950,000 shows as pending to bill. Enter it as a bill once approved and issued.
+- Invoice 1926 adds Marigold 8,000 @ 60 (480,000) and Topiary 24 @ 12,500 (300,000), and raises labour 50 to 75, large pots 5 to 7 and medium pots 40 to 60 (together 170,000).
+- HCS has paid 1,500,000 (per invoice 1926). Outstanding on the issued invoice is 735,000; it becomes 1,685,000 once invoice 1926 is issued.
 
 **🔴 Green Building**
 
@@ -39,4 +40,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 - 🔴 No data yet: Final bill to be added.
 - Under HCS - Lahore (NSIT is in Lahore).
 
-_Generated on 17-12-2026. Each project has its own page with items and bills._
+_Generated on 19-12-2026. Each project has its own page with items and bills._

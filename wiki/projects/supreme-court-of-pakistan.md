@@ -14,4 +14,4 @@
 
 Contract value, items and bills will appear here once the documents are received; the red marker then clears.
 
-_Generated from `projects/supreme-court-of-pakistan/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/supreme-court-of-pakistan/` on 19-12-2026. Edit the data files, not this page._

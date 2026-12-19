@@ -120,4 +120,4 @@ Section total 14,821,371
 - NLC contract rate annex, QABP Horticulture Works Parts A-E (Phase-I)
 - RAR No. 02 (100% of IPC #14) and New RAR.xlsx payment summary
 
-_Generated from `projects/qabp-part-d/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/qabp-part-d/` on 19-12-2026. Edit the data files, not this page._

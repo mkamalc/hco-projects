@@ -5,7 +5,9 @@ ref,section,item_no,description,unit,qty,rate,amount,notes
 4,Parking Area,4,Phoenix Palm,Nos,50,1800,90000,
 5,Parking Area,5,Vinca flowers,Nos,3000,60,180000,
 6,Parking Area,6,Soil,Trolley,1,15000,15000,
-7,Parking Area,7,Labour charges,Nos,50,2000,100000,
+7,Parking Area,7,Labour charges,Nos,75,2000,150000,50 on invoice 11420-1; 75 on provisional invoice 1926
 8,Parking Area,8,Grass,Sft,6000,25,150000,
-9,Parking Area,9,Large pots,Nos,5,15000,75000,
-10,Parking Area,10,Medium pots,Nos,40,4500,180000,
+9,Parking Area,9,Large pots,Nos,7,15000,105000,5 on invoice 11420-1; 7 on provisional invoice 1926
+10,Parking Area,10,Medium pots,Nos,60,4500,270000,40 on invoice 11420-1; 60 on provisional invoice 1926
+11,Parking Area,11,Marigold,Nos,8000,60,480000,New on provisional invoice 1926
+12,Parking Area,12,Topiary,Nos,24,12500,300000,New on provisional invoice 1926

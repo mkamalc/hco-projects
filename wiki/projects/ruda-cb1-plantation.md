@@ -110,4 +110,4 @@ Section total 15,834,672 · billed 13,175,054 (83.2%) · pending 2,659,618
 - RUDA IPC No.19 to NLC - Plantation Works (9,795,084)
 - NLC payment statements Horti Group (70% and 100% versions), 20% below BOQ abstract
 
-_Generated from `projects/ruda-cb1-plantation/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/ruda-cb1-plantation/` on 19-12-2026. Edit the data files, not this page._

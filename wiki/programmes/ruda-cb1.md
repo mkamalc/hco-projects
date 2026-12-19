@@ -35,4 +35,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 - No RAR or bill was found for this agreement. If NLC values it like the others (its client rate less 20%), the value will change.
 
-_Generated on 17-12-2026. Each agreement has its own page with items and bills._
+_Generated on 19-12-2026. Each agreement has its own page with items and bills._

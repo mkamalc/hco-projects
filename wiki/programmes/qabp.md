@@ -39,4 +39,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 - Shown as overpaid by 581,194: NLC summary records 4,008,237 paid on IPC 14, but the RAR covering page bills only 3,607,414 gross (3,427,043 net). One of the two documents is out of date - get NLC's final RAR for Part E.
 
-_Generated on 17-12-2026. Each agreement has its own page with items and bills._
+_Generated on 19-12-2026. Each agreement has its own page with items and bills._

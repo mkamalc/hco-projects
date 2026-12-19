@@ -56,4 +56,4 @@ Section total 752,000 · billed 752,000 (100.0%) · pending 0
 - Invoice HG/I/090226/008C dated 09-02-2026
 - Kundi Sb account statement
 
-_Generated from `projects/kk-i12-markaz/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/kk-i12-markaz/` on 19-12-2026. Edit the data files, not this page._

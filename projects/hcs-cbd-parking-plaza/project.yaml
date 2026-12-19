@@ -3,7 +3,7 @@ name: CBD Parking Plaza - Landscape (running invoice)
 short_name: CBD Parking Plaza
 programme: HCS - Lahore
 programme_slug: hcs-lahore
-status: In Progress            # running invoice; more work to be added
+status: Pending rate confirmation   # invoice 1926 awaiting approval
 division: Projects & Development
 erpnext_project: TODO
 client: HCS
@@ -17,14 +17,17 @@ contract:
   agreement_date:
   adjustments: []
   contract_value:              # no contract on file; value = billed to date until the full scope is known
-  boq_basis: Running invoice 11420-1 (no contract or work order on file)
+  boq_basis: "Cumulative quantities on provisional invoice 1926 of 19-12-2026 (no contract or work order on file)"
 
 terms: {}
-payments_received: []
+payments_received:
+  - {date: , bill: "11420-1", amount: 1500000, reference: "Payment received, as shown on invoice 1926 (date not stated)"}
 
 documents:
   - Running invoice 11420-1 dated 08-09-2026
+  - "Provisional invoice 1926 dated 19-12-2026: cumulative 3,185,000, less payment received 1,500,000, outstanding 1,685,000"
 
 notes:
-  - "Running invoice: the next bill should carry the cumulative quantities. Add new items to boq.csv and a new bill (bills/11420-2.yaml + .csv) when it is updated."
-  - "Payment status not known."
+  - "Invoice 1926 of 19-12-2026 (cumulative 3,185,000) is pending Mustafa Kamal's approval. It is NOT entered as a bill: billed stays at 2,235,000 (invoice 11420-1) and the extra 950,000 shows as pending to bill. Enter it as a bill once approved and issued."
+  - "Invoice 1926 adds Marigold 8,000 @ 60 (480,000) and Topiary 24 @ 12,500 (300,000), and raises labour 50 to 75, large pots 5 to 7 and medium pots 40 to 60 (together 170,000)."
+  - "HCS has paid 1,500,000 (per invoice 1926). Outstanding on the issued invoice is 735,000; it becomes 1,685,000 once invoice 1926 is issued."

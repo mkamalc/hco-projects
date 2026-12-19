@@ -62,4 +62,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 - Invoice HG/I/090226/008A (09-02-2026) was for 4,649,110 with grass 18,862 sft; the account statement has 18,842 sft (4,648,510). Rs 600 difference.
 
-_Generated on 17-12-2026. Each project has its own page with items and bills._
+_Generated on 19-12-2026. Each project has its own page with items and bills._

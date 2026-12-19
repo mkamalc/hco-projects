@@ -68,4 +68,4 @@ Section total 49,618,532 · billed 23,784,342 (47.9%) · pending 25,834,190
 
 - NHA Maintenance Unit Lahore - Certificate Summary, 2nd Running Bill (photo)
 
-_Generated from `projects/nha-lahore-n5-ring-road/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/nha-lahore-n5-ring-road/` on 19-12-2026. Edit the data files, not this page._

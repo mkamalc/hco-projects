@@ -11,8 +11,8 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ 🔴 Serena Underpass](hcs-islamabad/hcs-isb-serena-underpass) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 Shaheen Chowk](hcs-islamabad/hcs-isb-shaheen-chowk) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 T Chowk](hcs-islamabad/hcs-isb-t-chowk) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
-| **[HCS - Lahore](hcs-lahore/overview)** (4 projects) | HCS | | **2,235,000** | **2,235,000** | 100.0% | **0** | **0** | **2,235,000** |
-| [└ CBD Parking Plaza](hcs-lahore/hcs-cbd-parking-plaza) | HCS | In Progress | 2,235,000 | 2,235,000 | 100.0% | 0 | 0 | 2,235,000 |
+| **[HCS - Lahore](hcs-lahore/overview)** (4 projects) | HCS | | **3,185,000** | **2,235,000** | 70.2% | **950,000** | **0** | **735,000** |
+| [└ CBD Parking Plaza](hcs-lahore/hcs-cbd-parking-plaza) | HCS | Pending rate confirmation | 3,185,000 | 2,235,000 | 70.2% | 950,000 | 0 | 735,000 |
 | [└ 🔴 Green Building](hcs-lahore/hcs-green-building) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 NSIT - Convention Centre Office](hcs-lahore/hcs-nsit-convention-centre-office) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [└ 🔴 NSIT - Public Realm](hcs-lahore/hcs-nsit-public-realm) | HCS | TODO | 0 | 0 | - | 0 | 0 | 0 |
@@ -48,6 +48,6 @@ All amounts in PKR. 🔴 = no data entered yet.
 | [└ CB-I Road Side Plantation (Petty 56)](ruda-cb1/ruda-cb1-roadside) | National Logistics Cell (NLC) | TODO | 15,000,000 | 0 | 0.0% | 15,000,000 | 0 | 0 |
 | [🔴 Supreme Court of Pakistan](supreme-court-of-pakistan) | Supreme Court of Pakistan | TODO | 0 | 0 | - | 0 | 0 | 0 |
 | [TICER Plantation](ticer-plantation) | TODO | In Progress | 5,119,250 | 4,396,250 | 85.9% | 723,000 | 0 | 0 |
-| **Total** | | | **726,453,404** | **391,557,592** | 53.9% | **334,895,812** | **7,178,003** | **158,587,337** |
+| **Total** | | | **727,403,404** | **391,557,592** | 53.8% | **335,845,812** | **7,178,003** | **157,087,337** |
 
-_Generated on 17-12-2026._
+_Generated on 19-12-2026._

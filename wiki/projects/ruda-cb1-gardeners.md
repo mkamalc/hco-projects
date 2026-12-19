@@ -66,4 +66,4 @@ Section total 14,400,000 · billed 7,488,000 (52.0%) · pending 6,912,000
 
 - RAR No.01 Gardeners (NLC_RUDA / 75 - 1 Petty.xlsx). No agreement copy received.
 
-_Generated from `projects/ruda-cb1-gardeners/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/ruda-cb1-gardeners/` on 19-12-2026. Edit the data files, not this page._

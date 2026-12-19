@@ -67,4 +67,4 @@ Section total 15,000,000 · billed 0 (0.0%) · pending 15,000,000
 
 - Petty agreement NLC x Horti Group dated 20-02-2025, 15,000,000 (photos; cover marked Part B / Petty 56)
 
-_Generated from `projects/ruda-cb1-roadside/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/ruda-cb1-roadside/` on 19-12-2026. Edit the data files, not this page._

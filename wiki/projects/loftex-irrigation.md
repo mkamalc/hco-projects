@@ -56,4 +56,4 @@ Section total 2,507,234 · billed 2,507,234 (100.0%) · pending 0
 
 - Invoice - Irrigation 1, No. 161000-001 dated 16-12-2026, Rs 2,507,234
 
-_Generated from `projects/loftex-irrigation/` on 17-12-2026. Edit the data files, not this page._
+_Generated from `projects/loftex-irrigation/` on 19-12-2026. Edit the data files, not this page._

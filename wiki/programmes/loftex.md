@@ -30,4 +30,4 @@ All amounts in PKR. 🔴 = no data entered yet.
 
 - 🔴 No data yet: Invoices to follow.
 
-_Generated on 17-12-2026. Each agreement has its own page with items and bills._
+_Generated on 19-12-2026. Each agreement has its own page with items and bills._
