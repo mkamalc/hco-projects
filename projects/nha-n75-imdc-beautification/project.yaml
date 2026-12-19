@@ -3,7 +3,7 @@ id: NHA-N75-IMDC
 name: Beautification of 17-Mile Roundabout, Bharakahu Bypass U-Turn, Kashmir Chowk & IMDC (N-75)
 short_name: NHA N-75 IMDC Beautification
 status: In Progress            # Tender | Awarded | In Progress | Defect Liability | Closed
-division: Projects & Development
+division: Garden Service
 erpnext_project: TODO          # exact Project name in ERPNext
 client: National Highway Authority
 client_office: Deputy Director (Maint) Murree

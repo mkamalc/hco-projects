@@ -5,7 +5,7 @@ programme: HCS - Islamabad
 programme_slug: hcs-islamabad
 status: TODO
 data_pending: "No information yet; contract and bills to be collected."   # shown with the red marker until data is entered
-division: Projects & Development
+division: Garden Service
 erpnext_project: TODO
 client: HCS
 contractor: M/s Horti Group

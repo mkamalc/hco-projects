@@ -2,7 +2,7 @@ id: NAVAL-HQ-ISB
 name: Naval Headquarters Islamabad - Landscape Works
 short_name: Naval HQ Islamabad
 status: TODO                   # full scope invoiced 10-12-2026; confirm whether work is complete
-division: Projects & Development
+division: Garden Service
 erpnext_project: TODO
 client: Naval Headquarters
 client_office: Islamabad

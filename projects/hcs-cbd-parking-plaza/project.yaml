@@ -4,7 +4,7 @@ short_name: CBD Parking Plaza
 programme: HCS - Lahore
 programme_slug: hcs-lahore
 status: Pending rate confirmation   # invoice 1926 awaiting approval
-division: Projects & Development
+division: Garden Service
 erpnext_project: TODO
 client: HCS
 client_office:

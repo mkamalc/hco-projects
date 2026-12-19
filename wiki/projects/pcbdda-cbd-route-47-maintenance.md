@@ -8,7 +8,7 @@
 | Client office | Director Procurement, PCBDDA, CBD Complex, Ex Walton Airport, Lahore |
 | Contractor | M/s Horti Group |
 | Our role | Main Contractor |
-| Division | Maintenance & Rental |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | CBD Route 47 (Phases I-III), Lahore |
 | Agreement date | 11-08-2026 |

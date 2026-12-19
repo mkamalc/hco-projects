@@ -8,7 +8,7 @@
 | Client office | Islamabad |
 | Contractor | M/s Horti Group |
 | Our role | Main Contractor |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | Naval Headquarters, Islamabad |
 

@@ -2,7 +2,7 @@ id: AGDC
 name: AGDC - Plantation and Maintenance
 short_name: AGDC Plantation
 status: In Progress            # Tender | Awarded | In Progress | Defect Liability | Closed
-division: TODO
+division: Garden Service
 erpnext_project: TODO
 client: TODO
 client_office:

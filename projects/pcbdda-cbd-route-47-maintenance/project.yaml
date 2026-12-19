@@ -2,7 +2,7 @@ id: PCBDDA-R47-2026
 name: Horticulture & Plantation Maintenance Work at CBD Route 47
 short_name: CBD Route 47 Maintenance
 status: Awarded                # Tender | Awarded | In Progress | Defect Liability | Closed
-division: Maintenance & Rental
+division: Garden Service
 erpnext_project: TODO
 client: Punjab Central Business District Development Authority   # use the ERPNext Customer name
 client_office: Director Procurement, PCBDDA, CBD Complex, Ex Walton Airport, Lahore

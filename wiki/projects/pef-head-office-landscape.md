@@ -8,7 +8,7 @@
 | Client office | Admin Directorate, PEF Head Office, Lahore |
 | Contractor | M/s Nazir Contracting Pvt Ltd & Horti Group (JV) |
 | Our role | JV Partner |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | PEF Head Office, Lahore |
 | Tender no. | PEF/PROC/ADMIN/2025-26/29 |

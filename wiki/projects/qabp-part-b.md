@@ -9,7 +9,7 @@
 | End client | Punjab Industrial Estates Development and Management Company (PIEDMC); consultant NESPAK |
 | Contractor | M/s Horti Group (subcontractor to NLC) |
 | Our role | Subcontractor |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | Quaid-e-Azam Business Park (QABP), Sheikhupura |
 | Contract no. | Horticulture Works Part-B (Phase-I), Annex-A to NLC petty agreement |

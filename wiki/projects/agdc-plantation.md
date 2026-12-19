@@ -7,7 +7,7 @@
 | Client | TODO |
 | Contractor | M/s Horti Group |
 | Our role | TODO |
-| Division | TODO |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | TODO |
 

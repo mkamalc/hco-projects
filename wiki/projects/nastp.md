@@ -8,7 +8,7 @@
 | End client | National Aerospace Science and Technology Park (NASTP) |
 | Contractor | M/s Horti Group |
 | Our role | Subcontractor |
-| Division | Projects & Development |
+| Division | Garden Service |
 | ERPNext project | TODO |
 | Location | NASTP Phase-3, PAF Base, Lahore |
 
